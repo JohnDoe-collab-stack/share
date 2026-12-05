@@ -5,8 +5,7 @@
 This repository publishes only the constructive kernel, the generic layer,
 the Gödel instance, and the directly associated completeness boundary.
 
-- Do not add SAT, Collatz, ConLeche, JEPA, experimental instances, or working
-  plans.
+- Keep every addition within this declared public scope.
 - Preserve the byte-level provenance of exported Lean sources unless a public
   change is explicitly requested and independently audited.
 - Do not weaken definitions, quantifiers, theorem scopes, or positive witness

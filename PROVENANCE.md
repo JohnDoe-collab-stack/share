@@ -27,17 +27,7 @@ README files are specific to this export.
 - the Gödel regression suite;
 - the canonical scientific document in French and English.
 
-## Explicit exclusions
-
-- every SAT and Collatz module and test;
-- ConLeche and all unrelated external case studies;
-- JEPA material;
-- historical compatibility modules;
-- experimental and example modules outside the generic public aggregator;
-- working plans, temporary material, generated artifacts, private attachments,
-  and local execution data.
-
 `scripts/check-public-scope.py` makes this boundary executable: publication
-fails if a forbidden instance appears, a local import is unresolved, a module
-falls outside the declared roots, the graph becomes cyclic, or direct imports
-violate their dependency order.
+fails if a module falls outside the declared scope, a local import is
+unresolved, the graph becomes cyclic, or direct imports violate their
+dependency order.

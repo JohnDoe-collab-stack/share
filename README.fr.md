@@ -1,7 +1,20 @@
 # Constitutive Circularity — noyau public et instance Gödel
 
-Ce dépôt publie un sous-ensemble autonome et vérifiable de
-`constitutive-circularity`. Il contient exclusivement :
+[![Compilation Lean et contrôles formels](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml)
+
+Ce dépôt est le dépôt public de partage du projet
+`constitutive-circularity`. Il permet de partager une partie autonome et
+vérifiable du travail sans publier l’ensemble du dépôt de développement.
+
+Dans son état actuel, ce dépôt partage le noyau, la couche générique et notre
+travail formel autour de Gödel.
+
+## Documentation scientifique sur Gödel
+
+- **[Lire le document en français : Exactitude, complétude et totalisation](docs/exactitude-completude-totalisation.fr.md)**
+- **[Read the English document: Exactness, completeness, and totalization](docs/exactness-completeness-totalization.en.md)**
+
+Le périmètre publié comprend exclusivement :
 
 - le noyau constructif et la couche générique de la théorie ;
 - la théorie générique de l’exactitude, de la complétude productive et de la
@@ -10,9 +23,6 @@ Ce dépôt publie un sous-ensemble autonome et vérifiable de
   les obstructions bilatérales de production ;
 - le raccord classique de complétude du premier ordre strictement isolé ;
 - les tests, documents et contrôles nécessaires à ces résultats.
-
-SAT, Collatz, ConLeche, JEPA, les expériences, les documents de chantier et les
-autres instances du dépôt de développement ne sont pas publiés ici.
 
 ## Résultat central publié
 
@@ -25,11 +35,6 @@ Dans la grammaire positive formalisée, toute représentation exacte qui
 satisfait `formExact` conserve cette factorisation par la correspondance
 antérieure. Le cas complet réalise la totalisation ; le cas gödelien construit
 positivement l’obstruction lorsque la production requise est impossible.
-
-Document canonique :
-
-- [Exactitude, complétude et totalisation — français](docs/exactitude-completude-totalisation.fr.md)
-- [Exactness, completeness, and totalization — English](docs/exactness-completeness-totalization.en.md)
 
 ## Organisation
 

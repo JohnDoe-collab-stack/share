@@ -1,7 +1,20 @@
 # Constitutive Circularity — public core and Gödel instance
 
-This repository publishes an autonomous, verifiable subset of
-`constitutive-circularity`. It contains only:
+[![Lean build and formal checks](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml)
+
+This is the public sharing repository for the `constitutive-circularity`
+project. It makes an autonomous, verifiable part of the work available without
+publishing the entire development repository.
+
+In its current state, this repository shares the kernel, the generic layer,
+and our formal work around Gödel.
+
+## Scientific documentation on Gödel
+
+- **[Read the English document: Exactness, completeness, and totalization](docs/exactness-completeness-totalization.en.md)**
+- **[Lire le document en français : Exactitude, complétude et totalisation](docs/exactitude-completude-totalisation.fr.md)**
+
+The published scope contains only:
 
 - the constructive kernel and the generic theory layer;
 - the generic theory of exactness, productive completeness, and totalization;
@@ -9,9 +22,6 @@ This repository publishes an autonomous, verifiable subset of
   production obstructions;
 - the strictly isolated classical first-order completeness boundary;
 - the tests, documents, and gates required by these results.
-
-SAT, Collatz, ConLeche, JEPA, experiments, working plans, and every other
-development-repository instance are absent.
 
 ## Published central result
 
@@ -24,11 +34,6 @@ For the formalized positive grammar, every exact representation satisfying
 `formExact` preserves this factorization through the prior correspondence. The
 complete regime realizes totalization; the Gödel regime positively constructs
 the obstruction when the required production is impossible.
-
-Canonical document:
-
-- [Exactitude, complétude et totalisation — français](docs/exactitude-completude-totalisation.fr.md)
-- [Exactness, completeness, and totalization — English](docs/exactness-completeness-totalization.en.md)
 
 ## Layout
 
