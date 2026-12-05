@@ -14,6 +14,11 @@ travail formel autour de Gödel.
 - **[Lire le document en français : Exactitude, complétude et totalisation](docs/exactitude-completude-totalisation.fr.md)**
 - **[Read the English document: Exactness, completeness, and totalization](docs/exactness-completeness-totalization.en.md)**
 
+## Fondation constitutive
+
+- **[Lire le document fondateur en français : Critères d’une fondation constitutive](fondation.md)**
+- **[Read the foundational document in English: Criteria for a Constitutive Foundation](foundation.md)**
+
 Le périmètre publié comprend exclusivement :
 
 - le noyau constructif et la couche générique de la théorie ;

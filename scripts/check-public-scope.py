@@ -38,6 +38,10 @@ EXPECTED_DOCUMENTS = {
     "docs/exactitude-completude-totalisation.fr.md",
     "docs/exactness-completeness-totalization.en.md",
 }
+EXPECTED_FOUNDATION_DOCUMENTS = {
+    "fondation.md",
+    "foundation.md",
+}
 
 
 class ScopeError(ValueError):
@@ -189,6 +193,13 @@ def check_document_scope() -> None:
         f"missing={sorted(EXPECTED_DOCUMENTS - actual)} "
         f"extra={sorted(actual - EXPECTED_DOCUMENTS)}",
     )
+    missing_foundation = {
+        path for path in EXPECTED_FOUNDATION_DOCUMENTS if not (ROOT / path).is_file()
+    }
+    require(
+        not missing_foundation,
+        f"missing root foundational documents: {sorted(missing_foundation)}",
+    )
 
 
 def check_paths(inventory: dict[str, Path]) -> None:
@@ -258,7 +269,7 @@ def check() -> None:
         "PUBLIC_SCOPE_OK "
         f"modules={len(inventory)} roots={len(roots)} "
         f"generic={len(generic)} godel={len(godel)} "
-        f"expectedFailures={fixture_count} documents=2 "
+        f"expectedFailures={fixture_count} documents=2 foundationDocuments=2 "
         "foreignInstances=0 cycles=0 directOrder=valid"
     )
 

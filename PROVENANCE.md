@@ -14,7 +14,9 @@ This repository is a scope-restricted public export of
 
 The published Lean source files are byte-for-byte copies of that revision.
 Only repository metadata, build roots, public-scope gates, and the public
-README files are specific to this export.
+README files are specific to this export. The French foundational document is
+also a byte-for-byte copy of that revision; its English translation is
+specific to this public export.
 
 ## Included scope
 
@@ -25,7 +27,9 @@ README files are specific to this export.
 - `FirstOrderCompleteness`;
 - the isolated classical first-order completeness adapter;
 - the Gödel regression suite;
-- the canonical scientific document in French and English.
+- the canonical scientific document in French and English;
+- the foundational criteria document in French and English at repository
+  root.
 
 `scripts/check-public-scope.py` makes this boundary executable: publication
 fails if a module falls outside the declared scope, a local import is

@@ -14,6 +14,11 @@ and our formal work around Gödel.
 - **[Read the English document: Exactness, completeness, and totalization](docs/exactness-completeness-totalization.en.md)**
 - **[Lire le document en français : Exactitude, complétude et totalisation](docs/exactitude-completude-totalisation.fr.md)**
 
+## Constitutive foundation
+
+- **[Read the foundational document in English: Criteria for a Constitutive Foundation](foundation.md)**
+- **[Lire le document fondateur en français : Critères d’une fondation constitutive](fondation.md)**
+
 The published scope contains only:
 
 - the constructive kernel and the generic theory layer;
