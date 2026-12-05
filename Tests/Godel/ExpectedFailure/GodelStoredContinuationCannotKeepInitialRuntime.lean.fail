@@ -1,0 +1,19 @@
+import ConstitutiveCircularity.Instances.Godel.PerimetralRuntimeGroupingInstance
+
+namespace ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelStoredContinuationCannotKeepInitialRuntime
+
+open StrongPerimetralTurning ConstitutiveCircularity.Instances.Godel
+open ConstitutiveCircularity.Instances.Godel.GodelPerimetralRuntimeGrouping
+
+variable (execution : ExecutedGodelProduction coding unprovabilityFormula interpretation)
+
+example :
+    (storedClosureGrouping execution).leftContinued.runtime =
+      (storedClosureGrouping execution).runtime := by
+  rfl
+
+end ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelStoredContinuationCannotKeepInitialRuntime
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.GodelPerimetralRuntimeGrouping.storedClosureGrouping
+/- AXIOM_AUDIT_END -/

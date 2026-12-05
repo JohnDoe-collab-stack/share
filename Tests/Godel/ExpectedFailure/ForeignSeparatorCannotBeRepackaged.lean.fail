@@ -1,0 +1,42 @@
+import ConstitutiveCircularity.Instances.Godel.OperationalClosure
+
+open StrongPerimetralTurning ConstitutiveCircularity.Instances.Godel
+
+variable {coding : GodelDiagonalSyntax} {formula : coding.UnaryFormula}
+  {interpretation : GodelProvabilityInterpretation coding formula}
+  (execution : ExecutedGodelProduction coding formula interpretation)
+
+def repackageForeignSeparator
+    (received rebuilt : GodelOperationalGroupingWithoutRead execution)
+    (leftSame : rebuilt.leftTerminal = received.leftTerminal)
+    (rightSame : rebuilt.rightTerminal = received.rightTerminal) :
+    GodelOperationalSeparationPackage execution :=
+  let foreign := godelTerminalSeparatorFromGrouping execution rebuilt
+  let leftTransported :
+      ConstitutiveSearch.ContinuationSignatures.FutureSeparator
+        (godelClosureContract execution)
+        received.leftTerminal rebuilt.rightTerminal :=
+    Eq.mp
+      (congrArg
+        (fun terminal =>
+          ConstitutiveSearch.ContinuationSignatures.FutureSeparator
+            (godelClosureContract execution) terminal rebuilt.rightTerminal)
+        leftSame)
+      foreign
+  let bothTransported :
+      ConstitutiveSearch.ContinuationSignatures.FutureSeparator
+        (godelClosureContract execution)
+        received.leftTerminal received.rightTerminal :=
+    Eq.mp
+      (congrArg
+        (fun terminal =>
+          ConstitutiveSearch.ContinuationSignatures.FutureSeparator
+            (godelClosureContract execution) received.leftTerminal terminal)
+        rightSame)
+      leftTransported
+  { grouping := received
+    terminalSeparator := bothTransported }
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.GodelOperationalSeparationPackage
+/- AXIOM_AUDIT_END -/

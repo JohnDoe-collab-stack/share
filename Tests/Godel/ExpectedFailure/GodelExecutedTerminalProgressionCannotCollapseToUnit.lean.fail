@@ -1,0 +1,41 @@
+import ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionTransversal
+
+namespace ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelExecutedTerminalProgressionCannotCollapseToUnit
+
+open ConstitutiveSearch.ContinuationSignatures ConstitutiveCircularity.Instances.Godel
+open ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage
+
+def collapsedDynamicReduced :
+    FutureContract (ULift.{1} Unit) (ULift.{1} Unit) (ULift.{1} Unit)
+      GodelTerminalProgressionReadout where
+  next := fun _ _ => ⟨()⟩
+  event := fun _ _ => ⟨()⟩
+  read := fun _ => godelExecutedTerminalProgressionRead
+    (godelExecutedTerminalAfter initial .left 0)
+  Allow := fun _ _ => ULift.{1} Unit
+  decision := fun _ _ => .inl ⟨()⟩
+
+def impossibleDynamicCollapsedRealization :
+    ExactRealization (godelExecutedTerminalProgressionContract initial)
+      (ULift.{1} Unit) where
+  reduced := collapsedDynamicReduced
+  project := fun _ => ⟨()⟩
+  forward := fun _ _ _ => ⟨()⟩
+  backward := fun _ _ _ => ⟨()⟩
+  backward_forward := by
+    intro _ _ witness
+    cases witness with
+    | up value => cases value; rfl
+  forward_backward := by
+    intro _ _ witness
+    cases witness with
+    | up value => cases value; rfl
+  next_exact := by intro _ _; rfl
+  event_exact := by intro _ _; rfl
+  read_exact := by intro source; rfl
+
+end ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelExecutedTerminalProgressionCannotCollapseToUnit
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage.godelExecutedTerminalProgressionContract
+/- AXIOM_AUDIT_END -/

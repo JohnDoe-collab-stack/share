@@ -1,0 +1,14 @@
+import ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionCommonRuntime
+
+open ConstitutiveCircularity.Instances.Godel.HeytingArithmetic ConstitutiveCircularity.Instances.Godel
+open ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage
+
+variable (source : SoundGodelTheoryStage)
+  (step : ExecutedGodelTheoryProgression source.sound)
+
+example : CommonRuntimeStagePackage (progressionTarget step) :=
+  commonRuntimePackage source
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage.commonRuntimePackage
+/- AXIOM_AUDIT_END -/

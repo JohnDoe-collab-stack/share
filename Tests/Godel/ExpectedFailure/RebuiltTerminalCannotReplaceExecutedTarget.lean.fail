@@ -1,0 +1,17 @@
+import ConstitutiveCircularity.Instances.Godel.OperationalClosure
+open StrongPerimetralTurning ConstitutiveSearch ConstitutiveSearch.ContinuationSignatures ConstitutiveCircularity.Instances.Godel
+variable {coding : GodelDiagonalSyntax} {formula : coding.UnaryFormula}
+  {interpretation : GodelProvabilityInterpretation coding formula}
+  (execution : ExecutedGodelProduction coding formula interpretation)
+
+example (step : ExecutedStep (godelClosureContract execution)
+      (semanticSource execution) (godelCloseRequest execution))
+    (rebuilt : GodelClosureSource execution) :
+    ExecutedRun (godelClosureContract execution) (semanticSource execution)
+      [godelCloseRequest execution] rebuilt [step.producedEvent] :=
+  .cons step (.nil rebuilt)
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.godelClosureContract
+#print axioms ConstitutiveCircularity.Instances.Godel.godelExecutedGroupingToEndpointEquality
+/- AXIOM_AUDIT_END -/

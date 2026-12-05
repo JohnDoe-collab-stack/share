@@ -1,0 +1,63 @@
+name = "constitutive-circularity-share"
+version = "0.1.0"
+defaultTargets = [
+  "ConstitutiveCircularity",
+  "CompletenessTotalization",
+  "FirstOrderCompleteness",
+  "ClassicalFirstOrderCompleteness",
+  "CompletenessTotalizationTests",
+  "GodelTests",
+]
+moreLeanArgs = ["--memory=8192"]
+
+[[require]]
+name = "Foundation"
+git = "https://github.com/FormalizedFormalLogic/Foundation.git"
+rev = "653e94fe1cb16eae9eb66b4202398c04844fd9e0"
+
+[[lean_lib]]
+name = "ConstitutiveCircularity"
+roots = [
+  "ConstitutiveCircularity",
+  "ConstitutiveCircularity.Instances.Godel",
+  "ConstitutiveCircularity.Instances.Godel.Bilateral",
+]
+
+[[lean_lib]]
+name = "CompletenessTotalization"
+roots = ["CompletenessTotalization"]
+
+[[lean_lib]]
+name = "FirstOrderCompleteness"
+roots = ["FirstOrderCompleteness"]
+
+[[lean_lib]]
+name = "ClassicalFirstOrderCompleteness"
+srcDir = "case-studies/classical-first-order-completeness/adapter"
+roots = ["ClassicalFirstOrderCompleteness"]
+
+[[lean_lib]]
+name = "CompletenessTotalizationTests"
+roots = ["CompletenessTotalizationTests"]
+
+[[lean_lib]]
+name = "GodelTests"
+roots = [
+  "Tests.Godel.DirectedObstructionDependencies",
+  "Tests.Godel.GodelImplicitAdmissionRegression",
+  "Tests.Godel.GodelOperationalClosureDependencies",
+  "Tests.Godel.GodelOperationalClosureRegression",
+  "Tests.Godel.GodelPerimetralCorrespondenceRegression",
+  "Tests.Godel.GodelPerimetralRuntimeGroupingRegression",
+  "Tests.Godel.GodelTheoryProgressionCommonRuntimeRegression",
+  "Tests.Godel.GodelTheoryProgressionDependencies",
+  "Tests.Godel.GodelTheoryProgressionRegression",
+  "Tests.Godel.GodelTheoryProgressionTransversalDependencies",
+  "Tests.Godel.GodelTheoryProgressionTransversalRegression",
+  "Tests.Godel.GodelUndecidabilityDependencies",
+  "Tests.Godel.HeytingArithmeticGodelInstanceRegression",
+  "Tests.Godel.HeytingArithmeticGodelUndecidabilityRegression",
+  "Tests.Godel.HeytingArithmeticHistoryGodelRegression",
+  "Tests.Godel.HeytingArithmeticOperationalClosureRegression",
+  "Tests.Godel.PrimitiveRecursiveDemandEvaluationRegression",
+]

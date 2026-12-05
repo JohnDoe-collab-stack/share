@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its formalized theory, please cite it using the
+  metadata below.
+title: Constitutive Circularity — Public Core and Gödel Instance
+type: software
+authors:
+  - family-names: Doe
+    given-names: John
+    alias: JohnDoe-collab-stack
+version: "0.1.0"
+date-released: "2026-12-05"
+repository-code: https://github.com/JohnDoe-collab-stack/share
+abstract: >-
+  A constructive Lean formalization of constitutive circularity, exact
+  relational realization, canonical recomposition, productive continuation,
+  and obstruction to readmission in the same regime.
+keywords:
+  - constructive mathematics
+  - Lean
+  - circularity
+  - exact realization
+  - constitutive regimes

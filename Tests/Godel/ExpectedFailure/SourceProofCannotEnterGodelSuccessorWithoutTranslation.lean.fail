@@ -1,0 +1,16 @@
+import ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgression
+open StrongPerimetralTurning ConstitutiveCircularity.Instances.Godel.HeytingArithmetic ConstitutiveCircularity.Instances.Godel
+set_option maxRecDepth 1000000
+
+variable {history : TheoryHistory} {sound : SoundTheoryHistory history}
+  (step : ExecutedGodelTheoryProgression sound)
+
+example (proof : HistoryCheckedProof history
+    step.sourceExecution.witness.production.sentence) :
+    HistoryCheckedProof step.targetHistory
+      step.sourceExecution.witness.production.sentence :=
+  proof
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.historyCheckedProofPreserved
+/- AXIOM_AUDIT_END -/

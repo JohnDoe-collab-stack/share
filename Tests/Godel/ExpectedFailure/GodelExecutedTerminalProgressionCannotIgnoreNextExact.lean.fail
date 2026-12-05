@@ -1,0 +1,45 @@
+import ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionTransversal
+
+namespace ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelExecutedTerminalProgressionCannotIgnoreNextExact
+
+open ConstitutiveSearch.ContinuationSignatures ConstitutiveCircularity.Instances.Godel
+open ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage
+
+def frozenReadoutReduced :
+    FutureContract GodelTerminalProgressionReadout (ULift.{1} Unit)
+      (ULift.{1} Unit) GodelTerminalProgressionReadout where
+  next := fun memory _ => memory
+  event := fun _ _ => ⟨()⟩
+  read := id
+  Allow := fun _ _ => ULift.{1} Unit
+  decision := fun _ _ => .inl ⟨()⟩
+
+def readoutProject
+    (source : GodelExecutedTerminalProgressionSource initial) :
+    GodelTerminalProgressionReadout :=
+  godelExecutedTerminalProgressionRead source
+
+def impossibleFrozenNextRealization :
+    ExactRealization (godelExecutedTerminalProgressionContract initial)
+      GodelTerminalProgressionReadout where
+  reduced := frozenReadoutReduced
+  project := readoutProject
+  forward := fun _ _ _ => ⟨()⟩
+  backward := fun _ _ _ => ⟨()⟩
+  backward_forward := by
+    intro _ _ witness
+    cases witness with
+    | up value => cases value; rfl
+  forward_backward := by
+    intro _ _ witness
+    cases witness with
+    | up value => cases value; rfl
+  next_exact := by intro _ _; rfl
+  event_exact := by intro _ _; rfl
+  read_exact := by intro _; rfl
+
+end ConstitutiveCircularity.Tests.Godel.ExpectedFailure.GodelExecutedTerminalProgressionCannotIgnoreNextExact
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SoundGodelTheoryStage.godelExecutedTerminalProgressionContract
+/- AXIOM_AUDIT_END -/

@@ -1,0 +1,41 @@
+# fixture	category	line	column	expected Lean JSON error diagnostic
+Tests/Godel/ExpectedFailure/AffirmativeContinuationCannotForgeCommonMemory.lean.fail	dependent-type	9	2	OperationalSameRegimeClosureAt execution (godelIdentityRealization execution)
+Tests/Godel/ExpectedFailure/CloseAfterContinuationIsUnauthorized.lean.fail	dependent-type	9	2	GodelRuntimeAllow execution (godelRuntimeNext execution (semanticSource execution) GodelRuntimeRequest.continue)
+Tests/Godel/ExpectedFailure/ClosureCannotChooseItsOwnContractOrRealization.lean.fail	dependent-type	9	60	OperationalSameRegimeClosureAt execution realization
+Tests/Godel/ExpectedFailure/DifferentH1CannotEnterClosureContext.lean.fail	dependent-type	10	48	GodelInitializedAt execution core h1 ClosurePole.left
+Tests/Godel/ExpectedFailure/EmptyRequestCannotWitnessOperationalClosure.lean.fail	semantic-type	7	54	NonemptyRequestTrace GodelRuntimeRequest
+Tests/Godel/ExpectedFailure/EndpointEqualityCannotBeInsertedAsGroupingEvidence.lean.fail	dependent-type	10	64	ExecutedCommonMemoryGrouping (godelIdentityRealization execution)
+Tests/Godel/ExpectedFailure/EqualReadoutCannotReplaceExecutedGrouping.lean.fail	dependent-type	10	64	ExecutedCommonMemoryGrouping (godelIdentityRealization execution)
+Tests/Godel/ExpectedFailure/EqualTruthValueCannotReplaceProducedGodelSentence.lean.fail	dependent-type	14	2	Type mismatch
+Tests/Godel/ExpectedFailure/ForeignExecutionCannotEnterClosureContext.lean.fail	dependent-type	11	69	GodelClosureContextAt execution (godelPositiveExecutionCore execution)
+Tests/Godel/ExpectedFailure/ForeignSeparatorCannotBeRepackaged.lean.fail	semantic-type	38	4	`terminalSeparator` is not a field of structure `GodelOperationalSeparationPackage`
+Tests/Godel/ExpectedFailure/ForeignWitnessCannotEnterClosureSources.lean.fail	dependent-type	8	76	GodelClosureSource execution
+Tests/Godel/ExpectedFailure/GodelCommonRuntimePackageCannotCrossStages.lean.fail	dependent-type	10	2	Type mismatch
+Tests/Godel/ExpectedFailure/GodelExecutedTerminalProgressionCannotCollapseToUnit.lean.fail	semantic-type	35	33	Tactic `rfl` failed
+Tests/Godel/ExpectedFailure/GodelExecutedTerminalProgressionCannotIgnoreNextExact.lean.fail	semantic-type	37	30	Tactic `rfl` failed
+Tests/Godel/ExpectedFailure/GodelHistoryExtensionRequiresTruthWitness.lean.fail	dependent-type	8	2	Type mismatch
+Tests/Godel/ExpectedFailure/GodelStoredContinuationCannotKeepInitialRuntime.lean.fail	dependent-type	13	2	Tactic `rfl` failed
+Tests/Godel/ExpectedFailure/GodelTerminalProgressionCannotCollapseToUnit.lean.fail	semantic-type	34	33	Tactic `rfl` failed
+Tests/Godel/ExpectedFailure/HistoricalH1CannotReplaceOperationalH1.lean.fail	dependent-type	9	2	GodelOperationalH1 (godelPositiveExecutionCore execution)
+Tests/Godel/ExpectedFailure/IndependentGroupingCannotReplaceProducedGrouping.lean.fail	dependent-type	11	93	GodelExecutedCloseAction produced
+Tests/Godel/ExpectedFailure/LeftSourceCannotReplaceRightSource.lean.fail	dependent-type	10	64	(syntacticSource execution)
+Tests/Godel/ExpectedFailure/NonExactProjectionCannotYieldReadEquality.lean.fail	semantic-type	10	75	(godelClosureContract execution).read (syntacticSource execution)
+Tests/Godel/ExpectedFailure/OpenContinuationCannotBeUsedAsTotalClosure.lean.fail	dependent-type	8	2	OperationalSameRegimeClosureAt execution (godelIdentityRealization execution)
+Tests/Godel/ExpectedFailure/OperationalGroupingCannotBeExactRealization.lean.fail	dependent-type	8	2	ExactRealization (godelClosureContract execution) (GodelOperationalMemory execution)
+Tests/Godel/ExpectedFailure/PoleEnrichedEventCannotReplaceCanonicalEvent.lean.fail	dependent-type	8	2	GodelRuntimeEvent × ClosurePole
+Tests/Godel/ExpectedFailure/ProducedCompletenessCannotBeAClosureField.lean.fail	semantic-type	12	41	Grouping.Continuation.run realization.reduced.next
+Tests/Godel/ExpectedFailure/RawCollisionCannotReplaceExecutedRuns.lean.fail	dependent-type	12	103	ExecutedCommonMemoryGrouping realization (semanticSource execution) (syntacticSource execution)
+Tests/Godel/ExpectedFailure/RebuiltProvenanceCannotReplaceTransportedProvenance.lean.fail	semantic-type	9	65	GodelClosureSource.provenance (semanticSource execution) = ⟨independent, h1⟩
+Tests/Godel/ExpectedFailure/RebuiltTerminalCannotReplaceExecutedTarget.lean.fail	dependent-type	12	13	ExecutedRun (godelClosureContract execution) step.target [] rebuilt []
+Tests/Godel/ExpectedFailure/ReceivedContextCannotContainTerminalMemory.lean.fail	dependent-type	9	69	GodelClosureContextAt execution (godelPositiveExecutionCore execution)
+Tests/Godel/ExpectedFailure/RoleIndexedMemoryCannotClaimRoleErasure.lean.fail	semantic-type	8	83	is not definitionally equal to the right-hand side
+Tests/Godel/ExpectedFailure/SameValueCannotIdentifyClosureOccurrences.lean.fail	dependent-type	9	93	(godelOperationalH1 (godelPositiveExecutionCore execution)).certificationOccurrence
+Tests/Godel/ExpectedFailure/SentenceEqualityCannotReplaceMasterGodelExecution.lean.fail	dependent-type	13	2	Type mismatch
+Tests/Godel/ExpectedFailure/SourceGodelExecutionCannotReplaceSuccessorExecution.lean.fail	dependent-type	9	2	Type mismatch
+Tests/Godel/ExpectedFailure/SourceNonprovabilityCannotConsumeSuccessorProof.lean.fail	dependent-type	9	24	Application type mismatch
+Tests/Godel/ExpectedFailure/SourceProofCannotEnterGodelSuccessorWithoutTranslation.lean.fail	dependent-type	12	2	Type mismatch
+Tests/Godel/ExpectedFailure/SourceRuntimeContractCannotReplaceSuccessorContract.lean.fail	dependent-type	10	6	Type mismatch
+Tests/Godel/ExpectedFailure/SuccessorProofCannotReturnWithoutReverseTransport.lean.fail	dependent-type	9	2	Type mismatch
+Tests/Godel/ExpectedFailure/SuccessorProofIsNotSourceTheoryProof.lean.fail	dependent-type	10	2	Type mismatch
+Tests/Godel/ExpectedFailure/TerminalSourceCannotBeAuthorized.lean.fail	dependent-type	9	2	GodelRuntimeAllow execution (godelRuntimeNext execution (semanticSource execution) GodelRuntimeRequest.close)
+Tests/Godel/ExpectedFailure/WeakContractCannotReplaceGodelClosureContract.lean.fail	dependent-type	11	64	ExactRealization (godelClosureContract execution) Memory

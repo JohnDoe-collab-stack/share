@@ -1,0 +1,89 @@
+name: Lean public scope
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-public-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out publication
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Lean
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+          use-mathlib-cache: false
+
+      - name: Check exact public boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B scripts/check-public-scope.py --self-test
+          python3 -B scripts/check-public-scope.py
+          python3 -B scripts/check-constructive-source.py --self-test
+          python3 -B scripts/check-constructive-source.py
+
+      - name: Check constitutive dependency order
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B scripts/stratification_check.py --self-test
+          python3 -B scripts/stratification_check.py
+          python3 -B scripts/check-global-constitutive-order.py --self-test
+          python3 -B scripts/check-global-constitutive-order.py
+
+      - name: Check completeness and totalization
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B scripts/check-completeness-totalization.py --self-test
+          python3 -B scripts/check-completeness-totalization.py
+          python3 -B scripts/check-classical-first-order-completeness.py --self-test
+          python3 -B scripts/check-classical-first-order-completeness.py --static
+
+      - name: Build every published Lean target
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake -K 'moreLeanArgs=["-M=8192"]' build \
+            ConstitutiveCircularity \
+            CompletenessTotalization \
+            FirstOrderCompleteness \
+            CompletenessTotalizationTests \
+            GodelTests \
+            2>&1 | tee lean-build.log
+          if grep -E "depends on axioms:|declaration uses .sorry." lean-build.log; then
+            echo "An autonomous declaration depends on a forbidden axiom."
+            exit 1
+          fi
+
+      - name: Audit isolated classical boundary
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B scripts/check-classical-first-order-completeness.py --lean
+
+      - name: Check Gödel expected failures
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/check-expected-failures.sh

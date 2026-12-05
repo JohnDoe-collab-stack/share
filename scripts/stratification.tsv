@@ -1,0 +1,625 @@
+# module	stratum	status	responsibility
+ConstitutiveCircularity.Foundation.ConstructivePrelude	FOUNDATION	enforced	authority ConstructivePrelude
+ConstitutiveCircularity.Foundation.Contractibility	FOUNDATION	enforced	authority ContractibleSort
+ConstitutiveCircularity.Foundation.ExactTypeTransport	FOUNDATION	enforced	authority ExactTypeTransport
+ConstitutiveCircularity.Foundation.RelationalGlobality	FOUNDATION	enforced	authority relational globalities and exact realizations
+ConstitutiveCircularity.Foundation.PairTotalization	FOUNDATION	enforced	authority exact totalization and obstruction of separated pairs
+ConstitutiveCircularity.Foundation.ExactSortTransport	FOUNDATION	enforced	authority ExactSortTransport
+ConstitutiveCircularity.Foundation.BasedIdentity	FOUNDATION	enforced	authority BasedIdentitySystem
+ConstitutiveCircularity.Foundation.History	FOUNDATION	enforced	authority History
+ConstitutiveCircularity.Foundation.FiniteOccurrencePersistence	FOUNDATION	enforced	authority FiniteOccurrencePersistence
+ConstitutiveCircularity.Foundation.FinitePresentation	FOUNDATION	enforced	authority FinitePresentation
+ConstitutiveCircularity.Foundation.ExactFiniteCarrierPresentation	FOUNDATION	enforced	authority exact finite carrier presentations
+ConstitutiveCircularity.Foundation.ExactFiniteCardinality	FOUNDATION	enforced	constructive finite cardinality algebra from exact presentations
+ConstitutiveCircularity.Foundation.EffectiveQuotientPresentation	FOUNDATION	enforced	constructive proof-relevant quotient presentations and pointwise factorization
+ConstitutiveCircularity.Foundation.TarskiUniverse	FOUNDATION	enforced	exact finite Tarski layers, closures, lifts and successor codes
+ConstitutiveCircularity.Foundation.ClosedTarskiTower	FOUNDATION	enforced	produced closed Tarski towers with exact stage and edge occurrences
+ConstitutiveCircularity.Foundation.PositiveArity	FOUNDATION	enforced	authority strictly positive finite arities and indexed value families
+ConstitutiveCircularity.Foundation.PositiveGrammar	FOUNDATION	enforced	authority many-sorted strictly positive grammars
+ConstitutiveCircularity.Foundation.PolynomialContainer	FOUNDATION	enforced	authority dependent polynomial containers and pointwise layer maps
+ConstitutiveCircularity.Foundation.ProductiveCoalgebra	FOUNDATION	enforced	authority local proof-relevant coalgebra production
+ConstitutiveCircularity.Foundation.CanonicalProductivePrefix	FOUNDATION	enforced	authority finite dependent demands and canonical produced prefixes
+ConstitutiveCircularity.Foundation.ProofRelevantBisimulation	FOUNDATION	enforced	authority proof-relevant productive bisimulation and demand transport
+ConstitutiveCircularity.Foundation.FormationTree	FOUNDATION	enforced	authority generated formation trees, occurrences and exact premise references
+ConstitutiveCircularity.Foundation.FormationHistory	FOUNDATION	enforced	authority canonical proof-relevant formation histories
+ConstitutiveCircularity.Foundation.ExactFormationProjection	FOUNDATION	enforced	authority calculated projections, induction and pointwise uniqueness
+ConstitutiveCircularity.Foundation.UnaryDeploymentSpecification	FOUNDATION	enforced	authority prescribed unary relational deployments
+ConstitutiveCircularity.Foundation.HistoryOccurrencePresentation	FOUNDATION	enforced	authority exact finite presentations of history occurrences
+ConstitutiveCircularity.Theory.Core.CheckedRuleSystem	THEORY	enforced	authority CheckedRuleSystem
+ConstitutiveCircularity.Theory.Core.Derivation	THEORY	enforced	authority indexed finitary derivations
+ConstitutiveCircularity.Theory.Core.DerivedRuleTranslation	THEORY	enforced	authority composable rule realizations with exact ordered premise leaves
+ConstitutiveCircularity.Theory.Core.CertifiedRuleCompilation	THEORY	enforced	authority premise-retaining compiled systems and explicit extensional compilers
+ConstitutiveCircularity.Theory.Core.DerivationCode	THEORY	enforced	authority executable derivation checking
+ConstitutiveCircularity.Theory.Core.TheoryMorphism	THEORY	enforced	authority theory morphisms and derivation transport
+ConstitutiveCircularity.Theory.Construction.ConservativeTranslation	THEORY	enforced	authority derivational conservativity interface
+ConstitutiveCircularity.Theory.Core.CheckedDerivationHistory	THEORY	enforced	authority generic proof-relevant postfix derivation histories
+ConstitutiveCircularity.Theory.Contextual.RuleRegime	THEORY	enforced	authority contextual rule availability
+ConstitutiveCircularity.Theory.Contextual.ContextualSignature	THEORY	enforced	authority contextual signatures
+ConstitutiveCircularity.Theory.Contextual.RawSyntax	THEORY	enforced	authority scope-indexed raw syntax
+ConstitutiveCircularity.Theory.Contextual.Context	THEORY	enforced	authority contextual formation codes
+ConstitutiveCircularity.Theory.Contextual.Renaming	THEORY	enforced	authority exact contextual renaming
+ConstitutiveCircularity.Theory.Contextual.Substitution	THEORY	enforced	authority exact contextual substitution
+ConstitutiveCircularity.Theory.Contextual.SubstitutionView	THEORY	enforced	authority positive substitution classification
+ConstitutiveCircularity.Theory.Contextual.Judgment	THEORY	enforced	authority proof-relevant contextual judgments and exact raw codes
+ConstitutiveCircularity.Theory.Contextual.RawContextualOperations	THEORY	enforced	authority positive raw contextual operations
+ConstitutiveCircularity.Theory.Contextual.ContextualJudgmentView	THEORY	enforced	authority total contextual judgment classification
+ConstitutiveCircularity.Theory.Contextual.SubstitutionTyping	THEORY	enforced	authority exact substitution typing premises
+ConstitutiveCircularity.Theory.Contextual.RuleCode	THEORY	enforced	authority closed contextual rule codes and checker
+ConstitutiveCircularity.Theory.Contextual.Typing	THEORY	enforced	authority contextual typing admissibilities
+ConstitutiveCircularity.Theory.Contextual.Equality	THEORY	enforced	authority contextual equality admissibilities
+ConstitutiveCircularity.Theory.Contextual.FormationConstruction	THEORY	enforced	authority positive contextual formation
+ConstitutiveCircularity.Theory.Contextual.FormationInversion	THEORY	enforced	authority constructive contextual formation inversion
+ConstitutiveCircularity.Theory.Contextual.ContextualPresentation	THEORY	enforced	authority canonical contextual presentation
+ConstitutiveCircularity.Theory.Contextual.FormedObjects	THEORY	enforced	authority formed contexts, types, terms, and substitutions
+ConstitutiveCircularity.Theory.Contextual.SignatureMorphism	THEORY	enforced	authority exact contextual signature morphisms
+ConstitutiveCircularity.Theory.Contextual.RawContextualTranslation	THEORY	enforced	authority raw contextual translation induced by signature morphisms
+ConstitutiveCircularity.Theory.Contextual.ContextualTheoryMorphism	THEORY	enforced	authority ordinary and reflecting contextual theory morphisms
+ConstitutiveCircularity.Theory.Class.LogicRegime	THEORY	enforced	authority source logic regime
+ConstitutiveCircularity.Theory.Class.UniverseRegime	THEORY	enforced	authority source universe regime and positive lifts
+ConstitutiveCircularity.Theory.Class.FinitaryContextualTheory	THEORY	enforced	authority closed source class K0
+ConstitutiveCircularity.Theory.Reconstruction.Sort	THEORY	enforced	authority reconstructible sorts and binding profiles
+ConstitutiveCircularity.Theory.Reconstruction.BindingSignature	THEORY	enforced	authority positive reconstructible relation signatures
+ConstitutiveCircularity.Theory.Reconstruction.FormerRegime	THEORY	enforced	authority closed reconstructible former regime
+ConstitutiveCircularity.Theory.Reconstruction.RawFormation	THEORY	enforced	authority intrinsically scoped K1p formations
+ConstitutiveCircularity.Theory.Reconstruction.Context	THEORY	enforced	authority intrinsically scoped K1p contexts
+ConstitutiveCircularity.Theory.Reconstruction.Substitution	THEORY	enforced	authority exact K1p renaming and substitution
+ConstitutiveCircularity.Theory.Reconstruction.StructuralLaws	THEORY	enforced	authority pointwise K1p renaming and substitution laws
+ConstitutiveCircularity.Theory.Reconstruction.Judgment	THEORY	enforced	authority reified K1p judgments
+ConstitutiveCircularity.Theory.Reconstruction.RuleCode	THEORY	enforced	authority closed K1p formation typing equality and computation rules
+ConstitutiveCircularity.Theory.Reconstruction.SyntaxEncoding	THEORY	enforced	authority exact constructive K1p syntax and judgment equality
+ConstitutiveCircularity.Theory.Reconstruction.Checking	THEORY	enforced	authority executable K1p rule and derivation checking
+ConstitutiveCircularity.Theory.Reconstruction.StructuralNaturality	THEORY	enforced	common K1p indexed judgment actions and raw structural naturality
+ConstitutiveCircularity.Theory.Reconstruction.FormationInversion	THEORY	enforced	authority derivation-consuming K1p formation inversion
+ConstitutiveCircularity.Theory.Reconstruction.ReconstructibleTheory	THEORY	enforced	authority closed reconstructible theory K1p
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Signature	THEORY	enforced	finite family of closed formed coinductive polynomials
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.FormerRegime	THEORY	enforced	exact K1Infinity former inventory
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.RawFormation	THEORY	enforced	intrinsically scoped K1Infinity formations
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Context	THEORY	enforced	intrinsically scoped K1Infinity contexts
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Substitution	THEORY	enforced	structural renaming and substitution for K1Infinity
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.StructuralLaws	THEORY	enforced	structural laws for K1Infinity renaming and substitution
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.BaseSyntaxEmbedding	THEORY	enforced	structural embedding of K1p syntax into K1Infinity
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.BaseSyntaxProjection	THEORY	enforced	positive classification and exact projection of inherited K1p syntax
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Judgment	THEORY	enforced	six exact K1Infinity judgment families
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.SyntaxEncoding	THEORY	enforced	executable raw encoding of K1Infinity syntax and judgments
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.RuleCode	THEORY	enforced	exhaustive calculated K1Infinity rules
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Checking	THEORY	enforced	executable checker for the closed K1Infinity rule inventory
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.FormationInversion	THEORY	enforced	constructive formation inversion for K1Infinity derivations
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.CoiterationFormationReceipt	THEORY	enforced	ordered coiterator formation receipt extracted from accepted premises
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Theory	THEORY	enforced	closed relative K1Infinity theory authority
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.BaseRuleEmbedding	THEORY	enforced	exact TheoryMorphism embedding all 57 K1p rules
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.BaseRuleProjection	THEORY	enforced	total classifier and exact returns for the 57-rule P12 image
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.BaseConservativity	THEORY	enforced	premise-consuming conservative transport of all P12 derivations
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.StructuralNaturality	THEORY	enforced	rule and judgment naturality for all 64 K1Infinity branches
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.WeakeningAdmissibility	THEORY	enforced	premise-consuming weakening for all 64 K1Infinity branches
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.SubstitutionAdmissibility	THEORY	enforced	proof-relevant K1Infinity typed substitutions and derivation admissibility for all 64 branches
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.RenamingAdmissibility	THEORY	enforced	proof-relevant K1Infinity typed renamings derived through substitution
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.SignaturePolynomialTransport	THEORY	enforced	transport of received closed signature polynomial formations through base embedding and typed K1Infinity renaming
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.NuFormation	THEORY	enforced	canonical nu formation, coiteration and destructor computation from received exact authorities
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectSort	THEORY	enforced	exact scoped sorts of the nonidentity K1Infinity target
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectFormer	THEORY	enforced	exact 33-former inventory of the K1Infinity target
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectGrammar	THEORY	enforced	positive object grammar of the K1Infinity target
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectFormation	THEORY	enforced	canonical source-free formations of K1Infinity objects
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectProjection	THEORY	enforced	calculated structural projection of K1Infinity objects
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ConstitutedObject	THEORY	enforced	private canonical receipt packaging for K1Infinity objects
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.CanonicalTarget	THEORY	enforced	nonidentity constituted K1Infinity target API
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ObjectRoundTrip	THEORY	enforced	exact four-sort K1Infinity object returns
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ConstitutedJudgment	THEORY	enforced	six constituted K1Infinity judgments with exact objectwise projection and constitution
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ConstitutedRuleCode	THEORY	enforced	exhaustive 64-branch constituted K1Infinity rule enumeration with exact returns
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ConstitutedChecking	THEORY	enforced	executable checker for the exhaustive constituted K1Infinity rule system
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Encoding	THEORY	enforced	canonical source-to-constituted K1Infinity theory morphism and raw-code map
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Reflection	THEORY	enforced	canonical constituted-to-source K1Infinity theory morphism and raw-code projection
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.RoundTrip	THEORY	enforced	exact returns for K1Infinity rules raw codes and dependent derivations
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.ConstitutedDerivationHistory	THEORY	enforced	postfix histories consuming produced K1Infinity premises and reflecting their root
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Functoriality	THEORY	enforced	canonical composites and bidirectional checker naturality for K1Infinity
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Coverage	THEORY	enforced	law-only reconstruction coverage aggregating canonical K1Infinity authorities
+ConstitutiveCircularity.Theory.Reconstruction.ObjectSort	THEORY	enforced	authority exact scoped K1p object sorts
+ConstitutiveCircularity.Theory.Reconstruction.ObjectFormer	THEORY	enforced	authority exhaustive exact K1p object formers
+ConstitutiveCircularity.Theory.Reconstruction.ObjectGrammar	THEORY	enforced	authority exact scoped positive target grammar after K1p
+ConstitutiveCircularity.Theory.Reconstruction.ObjectFormation	THEORY	enforced	authority canonical exact K1p object formations
+ConstitutiveCircularity.Theory.Reconstruction.ObjectProjection	THEORY	enforced	authority calculated structural K1p source projection
+ConstitutiveCircularity.Theory.Reconstruction.ConstitutedObject	THEORY	enforced	authority private canonical target receipt packaging
+ConstitutiveCircularity.Theory.Reconstruction.CanonicalTarget	THEORY	enforced	authority nonidentity constituted K1p target API
+ConstitutiveCircularity.Theory.Reconstruction.ObjectRoundTrip	THEORY	enforced	authority exact four-sort K1p target isomorphism
+ConstitutiveCircularity.Theory.Reconstruction.ConstitutedJudgment	THEORY	enforced	authority judgments over constituted K1p objects
+ConstitutiveCircularity.Theory.Reconstruction.ConstitutedRuleCode	THEORY	enforced	authority exhaustive constituted K1p rule enumeration
+ConstitutiveCircularity.Theory.Reconstruction.ConstitutedChecking	THEORY	enforced	authority executable checking of constituted K1p derivations
+ConstitutiveCircularity.Theory.Reconstruction.Encoding	THEORY	enforced	authority canonical source-to-constituted theory morphism
+ConstitutiveCircularity.Theory.Reconstruction.Reflection	THEORY	enforced	authority canonical reflection of constituted derivations
+ConstitutiveCircularity.Theory.Reconstruction.RoundTrip	THEORY	enforced	authority exact source and target reconstruction returns
+ConstitutiveCircularity.Theory.Reconstruction.ConstitutedDerivationHistory	THEORY	enforced	authority postfix histories of produced constituted derivations
+ConstitutiveCircularity.Theory.Reconstruction.Functoriality	THEORY	enforced	authority canonical composites and checker naturality
+ConstitutiveCircularity.Theory.Reconstruction.Coverage	THEORY	enforced	authority relative K1p reconstruction coverage
+ConstitutiveCircularity.Theory.Contextual.ContextualTheoryExtension	THEORY	enforced	authority injective contextual theory extensions
+ConstitutiveCircularity.Theory.Contextual.TheoryImport	THEORY	enforced	authority dependent ordinary and reflecting theory imports
+ConstitutiveCircularity.Theory.Construction.ConstitutiveTheory	THEORY	enforced	authority calculated constitutive target
+ConstitutiveCircularity.Theory.Construction.ConstitutiveEnrichment	THEORY	enforced	authority functorial constitutive enrichment and canonical checker reflection
+ConstitutiveCircularity.Theory.Construction.DerivationalCoverage	THEORY	enforced	authority uniform conservative coverage of K0
+ConstitutiveCircularity.Theory.Model.SemanticObject	THEORY	enforced	authority proof-relevant semantic objects and exact transports
+ConstitutiveCircularity.Theory.Model.CheckedRuleModel	THEORY	enforced	authority generic proof-relevant checked-rule models and exact transports
+ConstitutiveCircularity.Theory.Model.PositiveAlgebra	THEORY	enforced	authority exact algebras for strictly positive many-sorted grammars
+ConstitutiveCircularity.Theory.Reconstruction.Model.SemanticAlgebra	THEORY	enforced	authority direct semantic evaluation of source and constituted K1p formations
+ConstitutiveCircularity.Theory.Reconstruction.Model.Interpretation	THEORY	enforced	authority exact proof-relevant interpretation of source and constituted K1p judgments
+ConstitutiveCircularity.Theory.Reconstruction.Model.Satisfaction	THEORY	enforced	authority exact ordered premise and rule satisfaction for K1p
+ConstitutiveCircularity.Theory.Reconstruction.Model.BooleanValidity	THEORY	enforced	concrete Boolean validity algebra and exhaustive 60-rule source model
+ConstitutiveCircularity.Theory.Reconstruction.Model.Soundness	THEORY	enforced	authority recursively calculated K1p derivation correction
+ConstitutiveCircularity.Theory.Reconstruction.Model.ModelTransport	THEORY	enforced	authority canonical extension and reduction of K1p models
+ConstitutiveCircularity.Theory.Reconstruction.Model.ModelEquivalence	THEORY	enforced	authority exact source and constituted K1p model round trips
+ConstitutiveCircularity.Theory.Reconstruction.Model.RelativeNontriviality	THEORY	enforced	authority relative K1p nontriviality from semantic obstruction and reflection
+ConstitutiveCircularity.Theory.Reconstruction.Model.ConcreteNontriviality	THEORY	enforced	concrete semantic obstruction and canonical source and constituted underivability pair
+ConstitutiveCircularity.Theory.Reconstruction.Model.OnePoint	THEORY	enforced	canonical one-point K1p source and constituted models independent of nontriviality
+ConstitutiveCircularity.Theory.Reconstruction.Model.Coverage	THEORY	enforced	authority P11 semantic model and relative nontriviality coverage certificate
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.EnvironmentAlgebra	THEORY	enforced	relative K1Infinity semantic algebra retaining the received K1p source model
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.Interpretation	THEORY	enforced	six exact proof-relevant judgment families over all K1Infinity objects
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.RuleSatisfaction	THEORY	enforced	ordered source and target rule satisfaction over K1Infinity
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.ExtendedBaseRuleSemanticAlgebra	THEORY	enforced	57 specialized semantic corrections for P12-shaped K1Infinity rules
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.NewRuleSemanticAlgebra	THEORY	enforced	seven specialized semantic corrections for coinductive K1Infinity rules
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.Satisfaction	THEORY	enforced	exhaustive 57 plus 7 K1Infinity semantic dispatcher
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.BaseSatisfactionCompatibility	THEORY	enforced	exact transported consumption of the received P12 model on its image
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.Soundness	THEORY	enforced	relative K1Infinity source model with exact base-image law
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.ModelTransport	THEORY	enforced	exact source-target model and derivation satisfaction transport
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.ModelEquivalence	THEORY	enforced	pointwise returns of retained K1Infinity semantic authorities
+ConstitutiveCircularity.Theory.Reconstruction.Coinductive.Model.Coverage	THEORY	enforced	law-only semantic coverage of the constituted K1Infinity reconstruction
+ConstitutiveCircularity.Theory.Reconstruction.WeakeningAdmissibility	THEORY	enforced	generalized K1p weakening through exact context suffix insertion
+ConstitutiveCircularity.Theory.Reconstruction.SubstitutionAdmissibility	THEORY	enforced	proof-relevant K1p typed substitutions and derivation admissibility
+ConstitutiveCircularity.Theory.Reconstruction.RenamingAdmissibility	THEORY	enforced	proof-relevant K1p typed renamings derived through substitution
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Presentation	THEORY	enforced	authority closed internal effective quotient presentations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Signature	THEORY	enforced	authority finite family of closed internal quotient presentations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.FormerRegime	THEORY	enforced	authority exhaustive positive K1q former regime
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.RawFormation	THEORY	enforced	authority intrinsically scoped K1q formations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Context	THEORY	enforced	authority intrinsically scoped K1q contexts
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Substitution	THEORY	enforced	authority structural K1q renaming and substitution
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.StructuralLaws	THEORY	enforced	authority pointwise K1q renaming and substitution laws
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.BaseSyntaxEmbedding	THEORY	enforced	authority structural K1p-to-K1q syntax embedding
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.PresentationInstantiation	THEORY	enforced	authority canonical scoped instantiation of closed quotient presentations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Judgment	THEORY	enforced	authority reified K1q judgments and structural base embedding
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.RuleSupport	THEORY	enforced	authority calculated quotient map respect eliminator and factorization types
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.RuleCode	THEORY	enforced	authority exhaustive K1q base and quotient rule enumeration
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.SyntaxEncoding	THEORY	enforced	authority constructive total encoding and decoding of K1q syntax and judgments
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Checking	THEORY	enforced	authority executable K1q rule and derivation checking
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.FormationInversion	THEORY	enforced	authority formation consequences consumed from exact K1q rule premises
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Theory	THEORY	enforced	authority closed K1q theory generated from a reconstructible base and finite presentations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.BaseRuleEmbedding	THEORY	enforced	exact transport of all K1p rules into the generated K1q theory
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.DerivedFactorization	THEORY	enforced	internal beta witness calculated from quotient presentations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Erasure	THEORY	enforced	total quotient syntax erasure and exact base round trip
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Conservativity	THEORY	enforced	derivation-consuming conservativity of the generated K1q fragment
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectSort	THEORY	enforced	exact scoped K1q target object sorts
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectFormer	THEORY	enforced	exhaustive K1q target object formers
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectGrammar	THEORY	enforced	positive K1q constituted target grammar
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectFormation	THEORY	enforced	canonical exact K1q object formations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectProjection	THEORY	enforced	calculated K1q source projection
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ConstitutedObject	THEORY	enforced	private canonical K1q target receipts
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.CanonicalTarget	THEORY	enforced	nonidentity constituted K1q target API
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ObjectRoundTrip	THEORY	enforced	exact K1q target object round trips
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ConstitutedJudgment	THEORY	enforced	judgments over constituted K1q objects
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ConstitutedRuleCode	THEORY	enforced	exhaustive constituted K1q rule codes
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ConstitutedChecking	THEORY	enforced	executable constituted K1q checking
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Encoding	THEORY	enforced	canonical K1q source-to-target morphism
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Reflection	THEORY	enforced	canonical reflection of constituted K1q derivations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.RoundTrip	THEORY	enforced	exact K1q source and target reconstruction returns
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.ConstitutedDerivationHistory	THEORY	enforced	produced histories of constituted K1q derivations
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Functoriality	THEORY	enforced	K1q composite and checker naturality
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Coverage	THEORY	enforced	relative K1q reconstruction coverage
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.EnvironmentAlgebra	THEORY	enforced	positive K1q semantic environment relative to a base model
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.SemanticPresentation	THEORY	enforced	decoded internal effective quotient presentation
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.Interpretation	THEORY	enforced	relative K1q interpretation
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.Satisfaction	THEORY	enforced	proof-relevant K1q rule satisfaction
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.BaseSatisfactionCompatibility	THEORY	enforced	exact inherited K1q satisfaction transport
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.Soundness	THEORY	enforced	assembled relative K1q model soundness
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.ModelTransport	THEORY	enforced	exact K1q source and target model reducts
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.ModelEquivalence	THEORY	enforced	pointwise K1q model satisfaction returns
+ConstitutiveCircularity.Theory.Reconstruction.Quotient.Model.Coverage	THEORY	enforced	semantic K1q coverage certificate
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Level	THEORY	enforced	unary tower levels with positive boundedness receipts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Signature	THEORY	enforced	finite-height canonical Tarski signatures
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Sort	THEORY	enforced	level-indexed sorts of canonical Tarski codes
+ConstitutiveCircularity.Theory.Reconstruction.Universe.FormerRegime	THEORY	enforced	exhaustive positive K1u former regime
+ConstitutiveCircularity.Theory.Reconstruction.Universe.RawFormation	THEORY	enforced	intrinsically scoped K1u formations and canonical codes
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Context	THEORY	enforced	intrinsically scoped K1u contexts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Substitution	THEORY	enforced	structural K1u renaming and substitution
+ConstitutiveCircularity.Theory.Reconstruction.Universe.StructuralLaws	THEORY	enforced	pointwise K1u renaming and substitution laws
+ConstitutiveCircularity.Theory.Reconstruction.Universe.BaseSyntaxEmbedding	THEORY	enforced	branch-specific structural K1p-to-K1u syntax embedding
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Judgment	THEORY	enforced	reified K1u judgments and exact base embedding
+ConstitutiveCircularity.Theory.Reconstruction.Universe.RuleSupport	THEORY	enforced	calculated support of canonical-universe rules
+ConstitutiveCircularity.Theory.Reconstruction.Universe.RuleCode	THEORY	enforced	exhaustive K1u base and universe rule enumeration
+ConstitutiveCircularity.Theory.Reconstruction.Universe.SyntaxEncoding	THEORY	enforced	constructive total encoding and decoding of K1u syntax
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Checking	THEORY	enforced	executable bounded-level K1u checking
+ConstitutiveCircularity.Theory.Reconstruction.Universe.FormationInversion	THEORY	enforced	formation consequences consumed from exact K1u premises
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Theory	THEORY	enforced	closed canonical-universe theory generated over K1p
+ConstitutiveCircularity.Theory.Reconstruction.Universe.BaseRuleEmbedding	THEORY	enforced	exact transport of inherited K1p rules into K1u
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Erasure	THEORY	enforced	total canonical-universe erasure and exact base round trip
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Conservativity	THEORY	enforced	derivation-consuming conservativity of the canonical K1u fragment
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectSort	THEORY	enforced	exact scoped K1u target object sorts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectFormer	THEORY	enforced	exhaustive K1u target object formers
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectGrammar	THEORY	enforced	positive K1u constituted target grammar
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectFormation	THEORY	enforced	canonical exact K1u object formations
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectProjection	THEORY	enforced	calculated K1u source projection
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ConstitutedObject	THEORY	enforced	private canonical K1u target receipts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.CanonicalTarget	THEORY	enforced	nonidentity constituted K1u target API
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ObjectRoundTrip	THEORY	enforced	exact K1u target object round trips
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ConstitutedJudgment	THEORY	enforced	judgments over constituted K1u objects
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ConstitutedRuleCode	THEORY	enforced	exhaustive constituted K1u rule codes
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ConstitutedChecking	THEORY	enforced	executable bounded-level constituted K1u checking
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Encoding	THEORY	enforced	canonical K1u source-to-target morphism
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Reflection	THEORY	enforced	canonical reflection of constituted K1u derivations
+ConstitutiveCircularity.Theory.Reconstruction.Universe.RoundTrip	THEORY	enforced	exact K1u source and target reconstruction returns
+ConstitutiveCircularity.Theory.Reconstruction.Universe.ConstitutedDerivationHistory	THEORY	enforced	produced histories of constituted K1u derivations
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Functoriality	THEORY	enforced	K1u composite and checker naturality
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Coverage	THEORY	enforced	relative K1u reconstruction coverage
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.EnvironmentAlgebra	THEORY	enforced	positive K1u semantic environment relative to a base model
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.TowerIndexing	THEORY	enforced	receipt-indexed produced closed Tarski tower
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.CanonicalCodeInterpretation	THEORY	enforced	bounded canonical-code interpretation consuming tower receipts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.Interpretation	THEORY	enforced	relative K1u interpretation
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.Satisfaction	THEORY	enforced	proof-relevant accepted K1u rule satisfaction
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.BaseSatisfactionCompatibility	THEORY	enforced	exact inherited K1u satisfaction transport
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.Soundness	THEORY	enforced	assembled relative K1u model soundness
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.ModelTransport	THEORY	enforced	exact K1u source and target model reducts
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.ModelEquivalence	THEORY	enforced	pointwise K1u model satisfaction returns
+ConstitutiveCircularity.Theory.Reconstruction.Universe.Model.Coverage	THEORY	enforced	semantic K1u tower and model coverage certificate
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0Signature	THEORY	enforced	canonical K0 signature injection into K1p relations
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0Syntax	THEORY	enforced	canonical K0 syntax and judgment encoding in K1p
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0ImageSubstitution	THEORY	enforced	positive pointwise K0 substitution receipt compiled to typed K1p substitution
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0RuleCompilation	THEORY	enforced	derived K0 rule compilation consuming received target premises
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0DerivationCompilation	THEORY	enforced	recursive K0 derivation compiler with private generated-image receipts and round trips
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0CompiledHistory	THEORY	enforced	owner-indexed postfix histories for compiled K0 derivations and auxiliary target nodes
+ConstitutiveCircularity.Theory.Reconstruction.Compatibility.K0ConstitutiveComparison	THEORY	enforced	exact comparison of legacy contextual constitution and K0-to-K1p constitution
+ConstitutiveCircularity.Theory.Reconstruction.Derived.InternalNatural	THEORY	enforced	internal K1p natural carrier W of one plus X and constructors
+ConstitutiveCircularity.Theory.Reconstruction.Derived.InternalNaturalDerivation	THEORY	enforced	formation and typing receipts of the internal K1p natural
+ConstitutiveCircularity.Theory.Reconstruction.Derived.InternalNaturalComputation	THEORY	enforced	reified polynomial-map computation chains for the internal K1p natural
+ConstitutiveCircularity.Theory.Model.Interpretation	THEORY	enforced	authority contextual interpretations and structural coherence
+ConstitutiveCircularity.Theory.Model.InterpretationTransport	THEORY	enforced	authority directed model maps and exact interpretation transports
+ConstitutiveCircularity.Theory.Model.Satisfaction	THEORY	enforced	authority proof-relevant satisfaction of contextual derivations
+ConstitutiveCircularity.Theory.Model.Soundness	THEORY	enforced	authority contextual models and derivation soundness
+ConstitutiveCircularity.Theory.Model.OnePoint	THEORY	enforced	canonical one-point interpretation, satisfaction and model for every contextual presentation
+ConstitutiveCircularity.Theory.Model.ModelTransport	THEORY	enforced	authority exact transports of contextual models
+ConstitutiveCircularity.Theory.Model.ModelReduct	THEORY	enforced	contravariant contextual model reduct consuming mapped derivations and exact satisfaction transport
+ConstitutiveCircularity.Theory.Model.EnrichmentModelEquivalence	THEORY	enforced	canonical source and target model round trips of the constitutive enrichment
+ConstitutiveCircularity.Theory.Model.ModelAdequacy	THEORY	enforced	canonical satisfaction adequacy derived from exact model transports
+ConstitutiveCircularity.Theory.Model.ContextualCoverage	THEORY	enforced	uniform contextual, derivational and model coverage of K0
+ConstitutiveCircularity.Theory.Model.RelativeNontriviality	THEORY	enforced	conditional relative non-triviality from soundness and canonical derivation reflection
+ConstitutiveCircularity.Resources.TypedReferences	RESOURCES	enforced	authority TypedReferences
+ConstitutiveCircularity.Resources.ConstructedSupport	RESOURCES	enforced	authority ConstructedSupport
+ConstitutiveCircularity.Semantics.OperationalImage	SEMANTICS	enforced	authority OperationalImage
+ConstitutiveCircularity.Relation.Grouping.Traces	RELATION	enforced	authority Traces
+ConstitutiveCircularity.Relation.Projection.NonFactorization	RELATION	enforced	authority NonFactorization
+ConstitutiveCircularity.Relation.Grouping.Rules	RELATION	enforced	authority Rules
+ConstitutiveCircularity.Relation.Grouping.Normalization	RELATION	enforced	authority Normalization
+ConstitutiveCircularity.Relation.Grouping.AcceptanceAction	RELATION	enforced	authority AcceptanceAction
+ConstitutiveCircularity.Relation.Grouping.HistoricalExtension	RELATION	enforced	authority HistoricalExtension
+ConstitutiveCircularity.Relation.Grouping.Projections	RELATION	enforced	authority Projections
+ConstitutiveCircularity.Relation.Grouping.Reindexing	RELATION	enforced	authority Reindexing
+ConstitutiveCircularity.Execution.ExecutedRelationalOccurrence	EXECUTION	enforced	authority ExecutedRelationalOccurrence
+ConstitutiveCircularity.Execution.FiniteRelationalTower	EXECUTION	enforced	authority FiniteRelationalTower
+ConstitutiveCircularity.Execution.FiniteOccurrenceDemand	EXECUTION	enforced	authority FiniteOccurrenceDemand
+ConstitutiveCircularity.Execution.DemandIndexedSemanticHistory	EXECUTION	enforced	authority DemandIndexedSemanticHistory
+ConstitutiveCircularity.Execution.ParametricOccurrenceDemand	EXECUTION	enforced	authority ParametricOccurrenceDemand
+ConstitutiveCircularity.Execution.ParametricDemandIndexedHistory	EXECUTION	enforced	authority ParametricDemandIndexedHistory
+ConstitutiveCircularity.Runtime.Authority	RUNTIME	enforced	authority Authority
+ConstitutiveCircularity.Runtime.GeneratedHistory	RUNTIME	enforced	authority GeneratedHistory
+ConstitutiveCircularity.Runtime.UnaryProductionRegime	RUNTIME	enforced	authority positive unary production regime
+ConstitutiveCircularity.Runtime.UnaryDeploymentRealization	RUNTIME	enforced	authority exact relational realization of unary deployments
+ConstitutiveCircularity.Runtime.CanonicalUnaryGeneration	RUNTIME	enforced	authority canonical producer-generated unary closure
+ConstitutiveCircularity.Runtime.ProducedNatural	RUNTIME	enforced	authority constituted unary natural before numeric readout
+ConstitutiveCircularity.Runtime.ProducedNaturalRecursion	RUNTIME	enforced	authority internal induction and recursion of produced naturals
+ConstitutiveCircularity.Runtime.ProducedNaturalPositiveGrammar	RUNTIME	enforced	exact specialization of the generic positive grammar to produced naturals
+ConstitutiveCircularity.TheoryBridge.Reconstruction.InternalNaturalComparison	THEORYBRIDGE	enforced	canonical produced-natural trees projected to typed internal K1p numerals
+ConstitutiveCircularity.Runtime.ProducedNaturalOccurrencePresentation	RUNTIME	enforced	authority exact finite presentations transported to produced occurrences
+ConstitutiveCircularity.Runtime.DecoratedUnaryGeneration	RUNTIME	enforced	authority provenance-bearing unary production and exact forgetting
+ConstitutiveCircularity.Runtime.StoredHistory	RUNTIME	enforced	authority StoredHistory
+ConstitutiveCircularity.Runtime.Memory	RUNTIME	enforced	authority Memory
+ConstitutiveCircularity.Runtime.RelationalGeneratedHistory	RUNTIME	enforced	authority RelationalGeneratedHistory
+ConstitutiveCircularity.Runtime.ProducedFormation	RUNTIME	enforced	authority ProducedFormation
+ConstitutiveCircularity.Search.Constitutive.OperationalInterface	SEARCH	enforced	authority OperationalInterface
+ConstitutiveCircularity.Search.Core.ContinuationTransport	SEARCH	enforced	authority ContinuationTransport
+ConstitutiveCircularity.Search.Core.SearchSystem	SEARCH	enforced	authority SearchSystem
+ConstitutiveCircularity.Search.Finite.FiniteExtensiveAddressing	SEARCH	enforced	authority FiniteExtensiveAddressing
+ConstitutiveCircularity.Search.Profiles.RelationalProfileConstitution	SEARCH	enforced	authority RelationalProfileConstitution
+ConstitutiveCircularity.Search.Constitutive.Traversal	SEARCH	enforced	authority Traversal
+ConstitutiveCircularity.Search.Core.AcceptingTransport	SEARCH	enforced	authority AcceptingTransport
+ConstitutiveCircularity.Search.Finite.RegimeConservation	SEARCH	enforced	authority RegimeConservation
+ConstitutiveCircularity.Search.Frontier.FrontierReduction	SEARCH	enforced	authority FrontierReduction
+ConstitutiveCircularity.Search.Profiles.RelationalProfileFiniteCarrier	SEARCH	enforced	authority RelationalProfileFiniteCarrier
+ConstitutiveCircularity.Search.Finite.ExactOperationalImage	SEARCH	enforced	authority ExactOperationalImage
+ConstitutiveCircularity.Search.Frontier.AcceptedSplit	SEARCH	enforced	authority AcceptedSplit
+ConstitutiveCircularity.Search.Frontier.RelationalTransport	SEARCH	enforced	authority RelationalTransport
+ConstitutiveCircularity.Search.Profiles.RelationalRoleExtensiveFamily	SEARCH	enforced	authority RelationalRoleExtensiveFamily
+ConstitutiveCircularity.Search.Finite.ProducedOutputImage	SEARCH	enforced	authority ProducedOutputImage
+ConstitutiveCircularity.Search.Frontier.AcceptedFrontier	SEARCH	enforced	authority AcceptedFrontier
+ConstitutiveCircularity.Search.Frontier.IrreducibleFrontier	SEARCH	enforced	authority IrreducibleFrontier
+ConstitutiveCircularity.Search.Frontier.AcceptedFrontierPreservation	SEARCH	enforced	authority AcceptedFrontierPreservation
+ConstitutiveCircularity.Search.Frontier.AcceptedRelationalTransport	SEARCH	enforced	authority AcceptedRelationalTransport
+ConstitutiveCircularity.Search.Frontier.OperationalFrontierStatus	SEARCH	enforced	authority OperationalFrontierStatus
+ConstitutiveCircularity.Search.Code.TransportCode	SEARCH	enforced	authority TransportCode
+ConstitutiveCircularity.Search.Frontier.AcceptedFrontierNormalization	SEARCH	enforced	authority AcceptedFrontierNormalization
+ConstitutiveCircularity.Search.Code.TransportClosure	SEARCH	enforced	authority TransportClosure
+ConstitutiveCircularity.Search.Code.ClosureSearch	SEARCH	enforced	authority ClosureSearch
+ConstitutiveCircularity.Search.Code.SequentialPrimitiveExecution	SEARCH	enforced	authority SequentialPrimitiveExecution
+ConstitutiveCircularity.Search.Code.SearchableTransportCode	SEARCH	enforced	authority SearchableTransportCode
+ConstitutiveCircularity.Search.Code.LocalSearchableCodeExecution	SEARCH	enforced	authority LocalSearchableCodeExecution
+ConstitutiveCircularity.Search.Code.SearchableTransportCodeValidationCore	SEARCH	enforced	authority SearchableTransportCodeValidationCore
+ConstitutiveCircularity.Search.Code.ConstitutedPrimitivePath	SEARCH	enforced	authority ConstitutedPrimitivePath
+ConstitutiveCircularity.Grouping.HistoricalProfiles	GROUPING	enforced	authority HistoricalProfiles
+ConstitutiveCircularity.Grouping.Dynamics	GROUPING	enforced	authority Dynamics
+ConstitutiveCircularity.Grouping.ProducedFormationScope	GROUPING	enforced	authority ProducedFormationScope
+ConstitutiveCircularity.Grouping.Production	GROUPING	enforced	authority Production
+ConstitutiveCircularity.Grouping.FanGrouping	GROUPING	enforced	canonical grouping derived from a produced fan
+ConstitutiveCircularity.Grouping.SemanticAdmission	GROUPING	enforced	authority SemanticAdmission
+ConstitutiveCircularity.Grouping.SystemNormalization	GROUPING	enforced	authority SystemNormalization
+ConstitutiveCircularity.Grouping.FiniteImage	GROUPING	enforced	authority FiniteImage
+ConstitutiveCircularity.Continuation.Contract	CONTINUATION	enforced	authority Contract
+ConstitutiveCircularity.Continuation.DirectedIncompatibility	CONTINUATION	enforced	authority DirectedIncompatibility
+ConstitutiveCircularity.Continuation.FiniteMemoryPresentation	CONTINUATION	enforced	authority FiniteMemoryPresentation
+ConstitutiveCircularity.Continuation.Reconstruction.GeneralContract	CONTINUATION	enforced	branch-local universe-separated continuation authority for constitutive reconstruction
+ConstitutiveCircularity.Continuation.Behavior	CONTINUATION	enforced	authority Behavior
+ConstitutiveCircularity.Continuation.Execution	CONTINUATION	enforced	authority Execution
+ConstitutiveCircularity.Continuation.ProductiveContractRegime	CONTINUATION	enforced	locally productive continuation regime and unary coalgebra adapter
+ConstitutiveCircularity.Continuation.ExecutedTrace	CONTINUATION	enforced	authority ExecutedTrace
+ConstitutiveCircularity.Continuation.ContinuationComparison	CONTINUATION	enforced	authority ContinuationComparison
+ConstitutiveCircularity.Continuation.FiniteBasis	CONTINUATION	enforced	authority FiniteBasis
+ConstitutiveCircularity.Continuation.Signature	CONTINUATION	enforced	authority Signature
+ConstitutiveCircularity.Continuation.SplitProjection	CONTINUATION	enforced	authority constructively split projections
+ConstitutiveCircularity.Continuation.FiniteCarrierPresentationBridge	CONTINUATION	enforced	exact bridge between finite carrier and finite memory presentations
+ConstitutiveCircularity.Continuation.Minimality	CONTINUATION	enforced	authority Minimality
+ConstitutiveCircularity.Continuation.ExactContinuationComparison	CONTINUATION	enforced	authority ExactContinuationComparison
+ConstitutiveCircularity.Continuation.CommonMemoryGrouping	CONTINUATION	enforced	authority CommonMemoryGrouping
+ConstitutiveCircularity.Continuation.Composition	CONTINUATION	enforced	authority Composition
+ConstitutiveCircularity.Continuation.ExactSeparation	CONTINUATION	enforced	authority ExactSeparation
+ConstitutiveCircularity.Continuation.RepresentationSufficiency	CONTINUATION	enforced	authority contract-relative representation authority of projections
+ConstitutiveCircularity.Continuation.RepresentationNecessity	CONTINUATION	enforced	authority RepresentationNecessity
+ConstitutiveCircularity.Continuation.AdmissibleIdentification	CONTINUATION	enforced	contract-relative admissible pair identifications
+ConstitutiveCircularity.Continuation.OperationalRealization	CONTINUATION	enforced	authority OperationalRealization
+ConstitutiveCircularity.Continuation.CountableFutureSeparation	CONTINUATION	enforced	authority CountableFutureSeparation
+ConstitutiveCircularity.Continuation.Reconstruction.HistoricalAdapter	CONTINUATION	enforced	exact branch-local adapter from historical continuation contracts and separators
+ConstitutiveCircularity.Continuation.RepresentationalInfinity	CONTINUATION	enforced	contract-relative rejection of positively finite exact memories
+ConstitutiveCircularity.Continuation.ProducedFiniteFutureSeparation	CONTINUATION	enforced	authority ProducedFiniteFutureSeparation
+ConstitutiveCircularity.Continuation.ProducedContinuationSeparation	CONTINUATION	enforced	authority ProducedContinuationSeparation
+ConstitutiveCircularity.Continuation.ProducedGroupingSeparation	CONTINUATION	enforced	authority ProducedGroupingSeparation
+ConstitutiveCircularity.Continuation.ProducedGroupingNonFactorization	CONTINUATION	enforced	pairwise exact-memory non-factorization over produced occurrences
+ConstitutiveCircularity.Continuation.ProducedGroupingContinuationComparison	CONTINUATION	enforced	authority ProducedGroupingContinuationComparison
+ConstitutiveCircularity.Continuation.ProducedGroupingFamilySeparation	CONTINUATION	enforced	family separation inside one produced operational fan
+ConstitutiveCircularity.Continuation.ReadoutCorrespondence	CONTINUATION	enforced	authority ReadoutCorrespondence
+ConstitutiveCircularity.Continuation.DirectedObstruction	CONTINUATION	enforced	authority DirectedObstruction
+ConstitutiveCircularity.Continuation.FiniteUnresolvedObstruction	CONTINUATION	enforced	authority FiniteUnresolvedObstruction
+ConstitutiveCircularity.Continuation.ProducedNumericTransversal	CONTINUATION	enforced	authority ProducedNumericTransversal
+ConstitutiveCircularity.TheoryBridge.DerivationHistory	THEORYBRIDGE	enforced	canonical postfix derivation history and exact node occurrence authority
+ConstitutiveCircularity.TheoryBridge.SlotAuthorization	THEORYBRIDGE	enforced	positive decidable equality authorization for derivation slots
+ConstitutiveCircularity.TheoryBridge.Runtime	THEORYBRIDGE	enforced	canonical generated-history runtime view of a derivation history
+ConstitutiveCircularity.TheoryBridge.CertifiedReductionOccurrence	THEORYBRIDGE	enforced	certified internal beta occurrence from exact runtime and premise receipts
+ConstitutiveCircularity.TheoryBridge.ReductionProfiles	THEORYBRIDGE	enforced	constituted reduction fibers and exact focused historical receipts
+ConstitutiveCircularity.TheoryBridge.ReductionOperationalImage	THEORYBRIDGE	enforced	produced operational image retaining certified beta provenance
+ConstitutiveCircularity.TheoryBridge.Grouping	THEORYBRIDGE	enforced	canonical grouping from two produced reductions sharing one constituted beta payload
+ConstitutiveCircularity.TheoryBridge.ModelOperationalAdequacy	THEORYBRIDGE	enforced	model-derived configurations commands and exact semantic reduction adequacy
+ConstitutiveCircularity.TheoryBridge.Continuation	THEORYBRIDGE	enforced	continuation contracts and exact realization derived from model adequacy
+ConstitutiveCircularity.TheoryBridge.ProducedGroupingContinuationAdapter	THEORYBRIDGE	enforced	produced singleton continuations retaining exact grouping productions and receipt readouts
+ConstitutiveCircularity.TheoryBridge.ProducedNaturalReadout	THEORYBRIDGE	enforced	downstream quantitative readout of produced naturals
+ConstitutiveCircularity.TheoryBridge.ProducedNaturalComparison	THEORYBRIDGE	enforced	exact comparison between produced and host naturals
+ConstitutiveCircularity.TheoryBridge.DecoratedUnaryReadout	THEORYBRIDGE	enforced	downstream host-natural readout of decorated unary productions
+ConstitutiveCircularity.TheoryBridge.ProducedNaturalAuthority	THEORYBRIDGE	enforced	exact quantitative contract on provenance-bearing histories
+ConstitutiveCircularity.TheoryBridge.ProducedNaturalForgetting	THEORYBRIDGE	enforced	provenance separator against quantitative forgetting
+ConstitutiveCircularity.TheoryBridge.Reconstruction.FiniteCardinality	THEORYBRIDGE	enforced	exact finite cardinalities as produced and internal natural numerals
+ConstitutiveCircularity.TheoryBridge.Reconstruction.RepresentationalInfinity	THEORYBRIDGE	enforced	produced-natural executed orbits force exact-memory infinity
+ConstitutiveCircularity.TheoryBridge.Reconstruction.ConcreteCoinductiveRealization	THEORYBRIDGE	enforced	conditional concrete realization of one internal coinductive polynomial as a productive coalgebra
+ConstitutiveCircularity.TheoryBridge.Reconstruction.ProductiveOrbit	THEORYBRIDGE	enforced	produced-natural executed orbit derived from the local productive contract producer
+ConstitutiveCircularity.TheoryBridge.Reconstruction.ProductiveRepresentationalInfinity	THEORYBRIDGE	enforced	separated productive orbits force exact-memory representational infinity through P13
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RawSignature	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent finite relation signatures
+ConstitutiveCircularity.Reference.ReconstructiveDependent.ScopedSyntax	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent intrinsically scoped formations
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Context	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent intrinsically scoped contexts
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Substitution	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent renaming substitution and lookup
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RawJudgment	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent six-form judgment enumeration
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RawRuleCode	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent exhaustive 57-rule enumeration and boundaries
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RawSyntax	RECONSTRUCTIVE_REFERENCE_RAW	enforced	serialized syntax judgment codes and rejecting decoders
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RawDerivation	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent derivations raw trees and executable checker
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Adapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	total structural object and judgment maps to K1p
+ConstitutiveCircularity.Reference.ReconstructiveDependent.RuleAdapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	total 57-branch rule adaptation and readback
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Readback	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact bidirectional object judgment and rule returns
+ConstitutiveCircularity.Reference.ReconstructiveDependent.StructuralCompatibility	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact structural operations and rule-boundary commutation
+ConstitutiveCircularity.Reference.ReconstructiveDependent.DerivationAdapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	bidirectional theory morphisms and total derivation transport
+ConstitutiveCircularity.Reference.ReconstructiveDependent.CheckerComparison	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	bidirectional raw-code and checker acceptance commutation
+ConstitutiveCircularity.Reference.ReconstructiveDependent.DerivationRoundTrip	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact bidirectional checked-derivation returns
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Comparison	RECONSTRUCTIVE_REFERENCE_ANALYSIS	enforced	total comparison with the constituted K1p reconstruction
+ConstitutiveCircularity.Reference.ReconstructiveDependent.Nontriviality	RECONSTRUCTIVE_REFERENCE_ANALYSIS	enforced	relative semantic obstruction transported to the reference
+ConstitutiveCircularity.Reference.ReconstructiveDependent	RECONSTRUCTIVE_REFERENCE_ANALYSIS	enforced	internal root of the independent reconstructive reference
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Signature	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent coinductive signature with received base-polynomial formation receipts
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.FormerRegime	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent exact 31-former syntax inventory
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.ScopedSyntax	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent intrinsically scoped coinductive syntax
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Context	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent intrinsically scoped coinductive contexts
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Substitution	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent coinductive renaming substitution and lookup
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.BaseEmbedding	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent structural embedding of the closed P15 syntax
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.RawJudgment	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent six-form coinductive judgment enumeration
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.RawRuleCode	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent exhaustive 64-rule enumeration and calculated boundaries
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.RawSyntax	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent serialized coinductive syntax and rejecting decoders
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.RawDerivation	RECONSTRUCTIVE_REFERENCE_RAW	enforced	independent coinductive derivations raw trees and executable checker
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Adapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	total structural signature object and judgment maps to K1Infinity
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.RuleAdapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	total explicit 64-branch rule adaptation and readback
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Readback	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact bidirectional object judgment and 64-rule returns
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.BaseEmbeddingCompatibility	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact compatibility with the closed P15 base embedding
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.StructuralCompatibility	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact structural operations and 64-rule boundary commutation
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.DerivationAdapter	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	bidirectional theory morphisms and direct total derivation transport
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.CheckerComparison	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	bidirectional raw-code and checker acceptance commutation
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.DerivationRoundTrip	RECONSTRUCTIVE_REFERENCE_ADAPTER	enforced	exact bidirectional checked-derivation returns
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive.Comparison	RECONSTRUCTIVE_REFERENCE_ANALYSIS	enforced	total comparison with the constituted K1Infinity reconstruction
+ConstitutiveCircularity.Reference.ReconstructiveCoinductive	RECONSTRUCTIVE_REFERENCE_ANALYSIS	enforced	public root of the independent coinductive reconstructive reference
+ConstitutiveCircularity.Reference.FinitaryDependent.RawSyntax	REFERENCE_RAW	enforced	independent named syntax and fresh-name generation
+ConstitutiveCircularity.Reference.FinitaryDependent.AlphaEquivalence	REFERENCE_RAW	enforced	independent alpha-equivalence and canonical representatives
+ConstitutiveCircularity.Reference.FinitaryDependent.RawJudgment	REFERENCE_RAW	enforced	independent named judgments
+ConstitutiveCircularity.Reference.FinitaryDependent.RawDerivation	REFERENCE_RAW	enforced	independent named rules, derivations, and executable checker
+ConstitutiveCircularity.Reference.FinitaryDependent.Adapter	REFERENCE_ADAPTER	enforced	adapter from the independent named reference into the common contextual theory
+ConstitutiveCircularity.Reference.FinitaryDependent.Comparison	REFERENCE_ANALYSIS	enforced	bidirectional comparison and contextual coverage of the adapter
+ConstitutiveCircularity.Reference.FinitaryDependent.Nontriviality	REFERENCE_ANALYSIS	enforced	constructive logical model and relative non-triviality of the reference
+ConstitutiveCircularity.Reference.FinitaryDependent.ClosedBetaHistory	REFERENCE_APPLICATION	enforced	closed two-beta derivation and its exact canonical history
+ConstitutiveCircularity.Reference.FinitaryDependent.ClosedBetaNodes	REFERENCE_APPLICATION	enforced	certified beta views and nodes shared independently by produced separation and executable reduction
+ConstitutiveCircularity.Reference.FinitaryDependent.ProducedSeparation	REFERENCE_APPLICATION	enforced	phase-9 produced grouping, separation, and representation necessity
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaNodes	REFERENCE_APPLICATION	enforced	stored executable beta nodes and their exact common empty context
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaIndicator	REFERENCE_APPLICATION	enforced	exact executable-node selection for the stored beta source and target
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaModel	REFERENCE_APPLICATION	enforced	canonical one-point model dedicated to the closed beta execution
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaEnvironment	REFERENCE_APPLICATION	enforced	canonical one-point environment for every admitted execution node
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaScope	REFERENCE_APPLICATION	enforced	executable scope formed from the stored-node indicator and canonical one-point environment
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaSourceConfiguration	REFERENCE_APPLICATION	enforced	executable source configuration consuming the compiled scope admission interface
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaTargetConfiguration	REFERENCE_APPLICATION	enforced	executable target configuration consuming the compiled scope admission interface
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaSourceExact	REFERENCE_APPLICATION	enforced	exact source receipt for the stored executable beta occurrence
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaTargetExact	REFERENCE_APPLICATION	enforced	exact target receipt for the stored executable beta occurrence
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaContextExact	REFERENCE_APPLICATION	enforced	exact source-equality-target context transport for the stored beta reduction
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaEnvironmentExact	REFERENCE_APPLICATION	enforced	one-point environment agreement along the exact context transport
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBetaCertification	REFERENCE_APPLICATION	enforced	exact certification of the executable closed beta configurations
+ConstitutiveCircularity.Reference.FinitaryDependent.ExecutableClosedBeta	REFERENCE_APPLICATION	enforced	executable beta command, exact realization, and nonempty run
+ConstitutiveCircularity.Segmented.Regime	SEGMENTED	enforced	authority Regime
+ConstitutiveCircularity.Segmented.PairTotalization	SEGMENTED	enforced	segmented boundary-continuation pair totalization obstruction
+ConstitutiveCircularity.Segmented.ConstitutedRegime	SEGMENTED	enforced	authority ConstitutedRegime
+ConstitutiveCircularity.Segmented.ResidualRole	SEGMENTED	enforced	authority ResidualRole
+ConstitutiveCircularity.Segmented.ResidualBoundary	SEGMENTED	enforced	authority ResidualBoundary
+ConstitutiveCircularity.Segmented.ResidualCoupling	SEGMENTED	enforced	authority ResidualCoupling
+ConstitutiveCircularity.Perimeter.Presentation	PERIMETER	enforced	authority Presentation
+ConstitutiveCircularity.Perimeter.Contraction	PERIMETER	enforced	authority Contraction
+ConstitutiveCircularity.Perimeter.PairTotalization	PERIMETER	enforced	perimeter contraction-kernel adapters to exact pair totalization
+ConstitutiveCircularity.Perimeter.Cursor	PERIMETER	enforced	authority Cursor
+ConstitutiveCircularity.Perimeter.FreeConstruction	PERIMETER	enforced	authority FreeConstruction
+ConstitutiveCircularity.Perimeter.GeneratedHistory	PERIMETER	enforced	authority GeneratedHistory
+ConstitutiveCircularity.Perimeter.Deployment	PERIMETER	enforced	authority Deployment
+ConstitutiveCircularity.Perimeter.ExactPerimeter	PERIMETER	enforced	authority ExactPerimeter
+ConstitutiveCircularity.Perimeter.GeneratedOccurrencePersistence	PERIMETER	enforced	authority GeneratedOccurrencePersistence
+ConstitutiveCircularity.Perimeter.Extension	PERIMETER	enforced	authority Extension
+ConstitutiveCircularity.Perimeter.Runtime	PERIMETER	enforced	authority Runtime
+ConstitutiveCircularity.Perimeter.Grouping	PERIMETER	enforced	authority Grouping
+ConstitutiveCircularity.Perimeter.ResidualBoundary	PERIMETER	enforced	authority ResidualBoundary
+ConstitutiveCircularity.Perimeter.BilateralClosure	PERIMETER	enforced	authority BilateralClosure
+ConstitutiveCircularity.Perimeter.CircularRefinement	PERIMETER	enforced	authority CircularRefinement
+ConstitutiveCircularity.Perimeter.FinalClosure	PERIMETER	enforced	authority FinalClosure
+ConstitutiveCircularity.Perimeter.ResidualCoupling	PERIMETER	enforced	authority ResidualCoupling
+ConstitutiveCircularity.Perimeter.Classification	PERIMETER	enforced	authority Classification
+ConstitutiveCircularity.Perimeter.RefinementIdentity	PERIMETER	enforced	authority RefinementIdentity
+ConstitutiveCircularity.Perimeter.Certificate	PERIMETER	enforced	authority Certificate
+ConstitutiveCircularity.Specification.Circular	SPECIFICATION	enforced	authority Circular
+ConstitutiveCircularity.Specification.Correspondence	SPECIFICATION	enforced	authority Correspondence
+ConstitutiveCircularity.Interpretation.Concrete	INTERPRETATION	enforced	authority Concrete
+ConstitutiveCircularity.Interpretation.ConstitutiveTransport	INTERPRETATION	enforced	authority ConstitutiveTransport
+ConstitutiveCircularity.Interpretation.RegimeExit	INTERPRETATION	enforced	authority RegimeExit
+ConstitutiveCircularity.Interpretation.PerimetralRegimeExit	INTERPRETATION	enforced	authority PerimetralRegimeExit
+ConstitutiveCircularity.Interpretation.Readout	INTERPRETATION	enforced	authority Readout
+ConstitutiveCircularity.Measure.Execution.ComparisonWork	MEASURE	enforced	authority ComparisonWork
+ConstitutiveCircularity.Measure.FormationDepth	MEASURE	enforced	authority FormationDepth
+ConstitutiveCircularity.Measure.Length	MEASURE	enforced	authority Length
+ConstitutiveCircularity.Measure.Search.ComplexityInterface	MEASURE	enforced	authority ComplexityInterface
+ConstitutiveCircularity.Measure.Search.ConstitutiveWidth	MEASURE	enforced	authority ConstitutiveWidth
+ConstitutiveCircularity.Measure.Search.PolynomialCostEnvelope	MEASURE	enforced	authority PolynomialCostEnvelope
+ConstitutiveCircularity.Measure.Search.RepresentationCost	MEASURE	enforced	authority RepresentationCost
+ConstitutiveCircularity.Measure.Execution.MeasuredValue	MEASURE	enforced	authority MeasuredValue
+ConstitutiveCircularity.Measure.PerimeterLength	MEASURE	enforced	authority PerimeterLength
+ConstitutiveCircularity.Measure.Search.MachineCostInterface	MEASURE	enforced	authority MachineCostInterface
+ConstitutiveCircularity.Measure.Execution.ComparisonBounds	MEASURE	enforced	authority ComparisonBounds
+ConstitutiveCircularity.Measure.Search.ConstitutiveComplexityProfile	MEASURE	enforced	authority ConstitutiveComplexityProfile
+ConstitutiveCircularity.Measure.Execution.MeasuredList	MEASURE	enforced	authority MeasuredList
+ConstitutiveCircularity.Measure.Search.ConstitutiveComplexityComposition	MEASURE	enforced	authority ConstitutiveComplexityComposition
+ConstitutiveCircularity.Measure.Search.ConstitutiveComplexityPolynomial	MEASURE	enforced	authority ConstitutiveComplexityPolynomial
+ConstitutiveCircularity.Measure.Search.ConstitutiveComplexityInputPolynomial	MEASURE	enforced	authority ConstitutiveComplexityInputPolynomial
+ConstitutiveCircularity.Measure.Search.SearchableTransportCodeValidation	MEASURE	enforced	authority SearchableTransportCodeValidation
+ConstitutiveCircularity.Integration.Reconstruction.FoundationalCoverage	INTEGRATION	enforced	P1-P7 foundational reconstruction coverage
+ConstitutiveCircularity.Integration.Reconstruction.TheoryCoverage	INTEGRATION	enforced	structural reconstruction family coverage
+ConstitutiveCircularity.Integration.Reconstruction.SemanticCoverage	INTEGRATION	enforced	relative semantic reconstruction family coverage
+ConstitutiveCircularity.Integration.Reconstruction.ReferenceCoverage	INTEGRATION	enforced	independent reference family coverage
+ConstitutiveCircularity.Integration.Reconstruction.ConditionalCoverage	INTEGRATION	enforced	conditional concrete and infinity interfaces
+ConstitutiveCircularity.Integration.Reconstruction.GlobalCoverage	INTEGRATION	enforced	global reconstruction coverage certificate
+ConstitutiveCircularity.Integration.Reconstruction	INTEGRATION	enforced	public terminal reconstruction integration root
+ConstitutiveCircularity	ROOT	enforced	authority ConstitutiveCircularity
+ConstitutiveCircularity.Instances.Godel.Diagonal	GODEL	enforced	authority Diagonal
+ConstitutiveCircularity.Instances.Godel.Undecidability	GODEL	enforced	authority generic bilateral Godel undecidability
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Syntax	GODEL	enforced	authority Syntax
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Scoping	GODEL	enforced	authority Scoping
+ConstitutiveCircularity.Instances.Godel.PositiveExecutionCore	GODEL	enforced	authority PositiveExecutionCore
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Semantics	GODEL	enforced	authority Semantics
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Negation	GODEL	enforced	authority exact object-language negation for closed HA sentences
+ConstitutiveCircularity.Instances.Godel.OperationalH1	GODEL	enforced	authority OperationalH1
+ConstitutiveCircularity.Instances.Godel.PerimetralCorrespondence	GODEL	enforced	authority PerimetralCorrespondence
+ConstitutiveCircularity.Instances.Godel.AffirmativeUndecidability	GODEL	enforced	authority affirmative admission through bilateral Godel undecidability
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Substitution	GODEL	enforced	authority Substitution
+ConstitutiveCircularity.Instances.Godel.OperationalClosure	GODEL	enforced	authority OperationalClosure
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Coding	GODEL	enforced	authority Coding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GeneralInstantiation	GODEL	enforced	authority GeneralInstantiation
+ConstitutiveCircularity.Instances.Godel.OperationalPerimetralBridge	GODEL	enforced	authority OperationalPerimetralBridge
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.CodeSubstitution	GODEL	enforced	authority CodeSubstitution
+ConstitutiveCircularity.Instances.Godel.PerimetralRuntimeGroupingInstance	GODEL	enforced	authority PerimetralRuntimeGroupingInstance
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursive	GODEL	enforced	authority PrimitiveRecursive
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ArithmeticFormulaTools	GODEL	enforced	authority ArithmeticFormulaTools
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveArithmetic	GODEL	enforced	authority PrimitiveRecursiveArithmetic
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ConstructiveBetaEncoding	GODEL	enforced	authority ConstructiveBetaEncoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveControl	GODEL	enforced	authority PrimitiveRecursiveControl
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveComparison	GODEL	enforced	authority PrimitiveRecursiveComparison
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveUnpair	GODEL	enforced	authority PrimitiveRecursiveUnpair
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Representability	GODEL	enforced	authority Representability
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveTrace	GODEL	enforced	authority PrimitiveRecursiveTrace
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofCalculus	GODEL	enforced	authority ProofCalculus
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveSyntaxCoding	GODEL	enforced	authority PrimitiveRecursiveSyntaxCoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofCoding	GODEL	enforced	authority ProofCoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveEvaluation	GODEL	enforced	authority PrimitiveRecursiveEvaluation
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofChronology	GODEL	enforced	authority ProofChronology
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofDecoding	GODEL	enforced	authority ProofDecoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ArithmeticAxiomChecking	GODEL	enforced	authority ArithmeticAxiomChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveCodeSubstitution	GODEL	enforced	authority PrimitiveRecursiveCodeSubstitution
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveDemandEvaluation	GODEL	enforced	authority PrimitiveRecursiveDemandEvaluation
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveDivision	GODEL	enforced	authority PrimitiveRecursiveDivision
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.TheoryHistoryCoding	GODEL	enforced	authority TheoryHistoryCoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveBetaLookup	GODEL	enforced	authority PrimitiveRecursiveBetaLookup
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveBoolean	GODEL	enforced	authority PrimitiveRecursiveBoolean
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveTermRaising	GODEL	enforced	authority PrimitiveRecursiveTermRaising
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofLeafChecking	GODEL	enforced	authority ProofLeafChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofTheoryTransport	GODEL	enforced	authority ProofTheoryTransport
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.SubstitutionMachine	GODEL	enforced	authority SubstitutionMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.FormulaRaisingMachine	GODEL	enforced	authority FormulaRaisingMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GeneralSubstitutionMachine	GODEL	enforced	authority GeneralSubstitutionMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.HASoundness	GODEL	enforced	authority HASoundness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalNumeralProofs	GODEL	enforced	authority InternalNumeralProofs
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.KeepingScopeSubstitutionMachine	GODEL	enforced	authority KeepingScopeSubstitutionMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveSubstitutionMachine	GODEL	enforced	authority PrimitiveRecursiveSubstitutionMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofRuleChecking	GODEL	enforced	authority ProofRuleChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Diagonal	GODEL	enforced	authority Diagonal
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.HistoryProofChecking	GODEL	enforced	authority HistoryProofChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalExistentialBlocks	GODEL	enforced	authority InternalExistentialBlocks
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalTermNormalization	GODEL	enforced	authority InternalTermNormalization
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveFormulaRaising	GODEL	enforced	authority PrimitiveRecursiveFormulaRaising
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveGeneralSubstitutionMachine	GODEL	enforced	authority PrimitiveRecursiveGeneralSubstitutionMachine
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveSyntaxTrace	GODEL	enforced	authority PrimitiveRecursiveSyntaxTrace
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProofArchiveChecking	GODEL	enforced	authority ProofArchiveChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.TheoryHistorySoundness	GODEL	enforced	authority TheoryHistorySoundness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.HistoryProofRuleChecking	GODEL	enforced	authority HistoryProofRuleChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalConcreteArithmetic	GODEL	enforced	authority InternalConcreteArithmetic
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalPRRepresentability	GODEL	enforced	authority InternalPRRepresentability
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveContextOperations	GODEL	enforced	authority PrimitiveRecursiveContextOperations
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveKeepingScopeSubstitution	GODEL	enforced	authority PrimitiveRecursiveKeepingScopeSubstitution
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.StrictSyntaxCorrectness	GODEL	enforced	authority StrictSyntaxCorrectness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.HistoryProofArchiveChecking	GODEL	enforced	authority HistoryProofArchiveChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalNaturalCases	GODEL	enforced	authority InternalNaturalCases
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveSyntaxRecognition	GODEL	enforced	authority PrimitiveRecursiveSyntaxRecognition
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalDerivationTools	GODEL	enforced	authority InternalDerivationTools
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveTheoryHistory	GODEL	enforced	authority PrimitiveRecursiveTheoryHistory
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalBoundedCases	GODEL	enforced	authority InternalBoundedCases
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalExistentialElimination	GODEL	enforced	authority InternalExistentialElimination
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalInduction	GODEL	enforced	authority InternalInduction
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalScopedSubstitution	GODEL	enforced	authority InternalScopedSubstitution
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCoding	GODEL	enforced	authority PrimitiveRecursiveProofCoding
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalAddition	GODEL	enforced	authority InternalAddition
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalBoundedUniversal	GODEL	enforced	authority InternalBoundedUniversal
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalFormulaVariableReplacement	GODEL	enforced	authority InternalFormulaVariableReplacement
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveArithmeticAxioms	GODEL	enforced	authority PrimitiveRecursiveArithmeticAxioms
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalMultiplication	GODEL	enforced	authority InternalMultiplication
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalOrder	GODEL	enforced	authority InternalOrder
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalPrimitiveRecursionRepresentation	GODEL	enforced	authority InternalPrimitiveRecursionRepresentation
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveAxiomCorrectness	GODEL	enforced	authority PrimitiveRecursiveAxiomCorrectness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofLineChecking	GODEL	enforced	authority PrimitiveRecursiveProofLineChecking
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalPRNumeralwiseCompiler	GODEL	enforced	authority InternalPRNumeralwiseCompiler
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalRemainderFunctionality	GODEL	enforced	authority InternalRemainderFunctionality
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCheck	GODEL	enforced	authority PrimitiveRecursiveProofCheck
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalPRDeterminacy	GODEL	enforced	authority InternalPRDeterminacy
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofSoundness	GODEL	enforced	authority PrimitiveRecursiveProofSoundness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalDiagonal	GODEL	enforced	authority InternalDiagonal
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCompletenessCore	GODEL	enforced	authority PrimitiveRecursiveProofCompletenessCore
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.InternalFixedPoint	GODEL	enforced	authority InternalFixedPoint
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCompletenessUnary	GODEL	enforced	authority PrimitiveRecursiveProofCompletenessUnary
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCompletenessBinary	GODEL	enforced	authority PrimitiveRecursiveProofCompletenessBinary
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.PrimitiveRecursiveProofCorrectness	GODEL	enforced	authority PrimitiveRecursiveProofCorrectness
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.ProvabilityPredicate	GODEL	enforced	authority ProvabilityPredicate
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Godel	GODEL	enforced	authority Godel
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.Undecidability	GODEL	enforced	authority Heyting arithmetic bilateral Godel undecidability
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.HistoryGodel	GODEL	enforced	authority HistoryGodel
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.OperationalClosure	GODEL	enforced	authority OperationalClosure
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgression	GODEL	enforced	authority GodelTheoryProgression
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionCommonRuntime	GODEL	enforced	authority GodelTheoryProgressionCommonRuntime
+ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionTransversal	GODEL	enforced	authority GodelTheoryProgressionTransversal
+ConstitutiveCircularity.Instances.Godel	GODEL	enforced	authority Godel
+ConstitutiveCircularity.Instances.Godel.Bilateral	GODEL	enforced	additive public root for bilateral Godel undecidability
