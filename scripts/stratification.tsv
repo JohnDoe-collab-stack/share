@@ -356,6 +356,7 @@ ConstitutiveCircularity.Continuation.ContinuationComparison	CONTINUATION	enforce
 ConstitutiveCircularity.Continuation.FiniteBasis	CONTINUATION	enforced	authority FiniteBasis
 ConstitutiveCircularity.Continuation.Signature	CONTINUATION	enforced	authority Signature
 ConstitutiveCircularity.Continuation.SplitProjection	CONTINUATION	enforced	authority constructively split projections
+ConstitutiveCircularity.Continuation.EffectiveProjectionQuotient	CONTINUATION	enforced	effective proof-relevant quotient presentation of any split projection
 ConstitutiveCircularity.Continuation.FiniteCarrierPresentationBridge	CONTINUATION	enforced	exact bridge between finite carrier and finite memory presentations
 ConstitutiveCircularity.Continuation.Minimality	CONTINUATION	enforced	authority Minimality
 ConstitutiveCircularity.Continuation.ExactContinuationComparison	CONTINUATION	enforced	authority ExactContinuationComparison
@@ -368,6 +369,7 @@ ConstitutiveCircularity.Continuation.AdmissibleIdentification	CONTINUATION	enfor
 ConstitutiveCircularity.Continuation.OperationalRealization	CONTINUATION	enforced	authority OperationalRealization
 ConstitutiveCircularity.Continuation.CountableFutureSeparation	CONTINUATION	enforced	authority CountableFutureSeparation
 ConstitutiveCircularity.Continuation.Reconstruction.HistoricalAdapter	CONTINUATION	enforced	exact branch-local adapter from historical continuation contracts and separators
+ConstitutiveCircularity.Continuation.Reconstruction.HistoricalExactnessAdapter	CONTINUATION	enforced	exact field-preserving adapter from historical realizations and separators
 ConstitutiveCircularity.Continuation.RepresentationalInfinity	CONTINUATION	enforced	contract-relative rejection of positively finite exact memories
 ConstitutiveCircularity.Continuation.ProducedFiniteFutureSeparation	CONTINUATION	enforced	authority ProducedFiniteFutureSeparation
 ConstitutiveCircularity.Continuation.ProducedContinuationSeparation	CONTINUATION	enforced	authority ProducedContinuationSeparation
@@ -379,6 +381,47 @@ ConstitutiveCircularity.Continuation.ReadoutCorrespondence	CONTINUATION	enforced
 ConstitutiveCircularity.Continuation.DirectedObstruction	CONTINUATION	enforced	authority DirectedObstruction
 ConstitutiveCircularity.Continuation.FiniteUnresolvedObstruction	CONTINUATION	enforced	authority FiniteUnresolvedObstruction
 ConstitutiveCircularity.Continuation.ProducedNumericTransversal	CONTINUATION	enforced	authority ProducedNumericTransversal
+ConstitutiveCircularity.Latent.BehavioralPresentation	LATENT	enforced	finite behavioral presentation constructed from continuation signatures
+ConstitutiveCircularity.Latent.Coverage	LATENT	enforced	positive source coverage constituted before neural dynamics
+ConstitutiveCircularity.Latent.FiniteCarrier	LATENT	enforced	injective finite latent code and duplicate-free capacity bound
+ConstitutiveCircularity.Latent.ObservationalFactorization	LATENT	enforced	direct signature factorization through every exact realization
+ConstitutiveCircularity.Latent.AdmissionPresentation	LATENT	enforced	exact admission presentation over behavioral memory
+ConstitutiveCircularity.Latent.CoveredExactMemory	LATENT	enforced	positive representatives for every exact-memory value
+ConstitutiveCircularity.Latent.FiniteCarrierAdapter	LATENT	enforced	finite presentation adapter to an injective latent code
+ConstitutiveCircularity.Latent.MemoryImage	LATENT	enforced	positive witnessed state and transition-stable contract on the covered image of an exact realization
+ConstitutiveCircularity.Latent.Reachability	LATENT	enforced	inductive closure of neural seeds and predictions
+ConstitutiveCircularity.Latent.BehavioralMinimality	LATENT	enforced	exact minimal realization built from behavioral and admission presentations
+ConstitutiveCircularity.Latent.DynamicFactorization	LATENT	enforced	positive signature dynamics with exact global or witnessed-image outcomes
+ConstitutiveCircularity.Latent.EffectiveRealizationQuotient	LATENT	enforced	effective fiber presentation of any globally covered exact realization
+ConstitutiveCircularity.Latent.FiniteModelInputs	LATENT	enforced	complete duplicate-free model inputs with positive provenance
+ConstitutiveCircularity.Latent.Refinement	LATENT	enforced	latent semiconjugacy into an exact realization
+ConstitutiveCircularity.Latent.ContractMemoryEquivalenceOnImage	LATENT	enforced	witness-indexed equivalence of minimal memories on their covered images
+ConstitutiveCircularity.Latent.ContractMemoryProjection	LATENT	enforced	constructive forgetting from covered fine memory to minimal memory
+ConstitutiveCircularity.Latent.ContractMemoryProjectionOnImage	LATENT	enforced	witness-indexed projection from exact memory to minimal memory on the covered image
+ConstitutiveCircularity.Latent.CoveredContractMemory	LATENT	enforced	independent minimality combined with positive coverage
+ConstitutiveCircularity.Latent.FiniteBehaviorKey	LATENT	enforced	constructive canonical recovery of finite behavioral keys
+ConstitutiveCircularity.Latent.FiniteClosure	LATENT	enforced	executed terminating worklist with positive reachability entries and derived completeness
+ConstitutiveCircularity.Latent.FoundationAdapter	LATENT	enforced	reconstructive representation sufficiency of behavioral minimality
+ConstitutiveCircularity.Latent.ModelInputSufficiency	LATENT	enforced	behavioral sufficiency and collision obstruction for model inputs
+ConstitutiveCircularity.Latent.ReachableRepresentation	LATENT	enforced	positive represented terminal source for every reachable latent
+ConstitutiveCircularity.Latent.Rollout	LATENT	enforced	finite rollout exactness derived from reachable refinement
+ConstitutiveCircularity.Latent.ContractAlignment	LATENT	enforced	exact source-run projection, proof-relevant admission transport and separator-forced latent distinctions
+ConstitutiveCircularity.Latent.ContractMemoryEquivalence	LATENT	enforced	constructive equivalence of covered minimal memories
+ConstitutiveCircularity.Latent.DirectHorizon	LATENT	enforced	direct horizon equality with certified one-step iteration
+ConstitutiveCircularity.Latent.EffectiveBehavioralQuotient	LATENT	enforced	effective presentation of covered behavioral equivalence classes
+ConstitutiveCircularity.Latent.FiniteCertificate	LATENT	enforced	exact duplicate-free reachable-latent action product with positively indexed abstract evaluations
+ConstitutiveCircularity.Latent.FiniteAlignmentCertificate	LATENT	enforced	positive exhaustive receipts for every reachable transition of an exact latent refinement
+ConstitutiveCircularity.Latent.FoundationCompatibilityOnImage	LATENT	enforced	witness-preserving foundation compatibility restricted to covered images
+ConstitutiveCircularity.Latent.ProjectedContractAbstraction	LATENT	enforced	projection-origin contract abstraction
+ConstitutiveCircularity.Latent.CoveredContractMemoryProjectionAdapter	LATENT	enforced	conservative adapters from a covered target bundle to the general projection interfaces
+ConstitutiveCircularity.Latent.EquivalentContractAbstraction	LATENT	enforced	equivalence-origin contract abstraction
+ConstitutiveCircularity.Latent.FoundationCompatibility	LATENT	enforced	global agreement of effective factorization with latent equivalences and projections
+ConstitutiveCircularity.Latent.ContractAbstraction	LATENT	enforced	tagged common contract abstraction
+ConstitutiveCircularity.Latent.Transformation	LATENT	enforced	contract-faithful transformation on reachable latents
+ConstitutiveCircularity.Latent.TransformationAlgebra	LATENT	enforced	identity and composition algebra for certified reachable contract views
+ConstitutiveCircularity.Latent.TransformationNecessity	LATENT	enforced	necessity of source-produced distinctions through faithful transformations
+ConstitutiveCircularity.Latent.DynamicTransformation	LATENT	enforced	strict transport of produced inputs, encoded seeds, reachable predictions and finite latent rollouts
+ConstitutiveCircularity.Latent.AlignmentTransformation	LATENT	enforced	preservation of behavioral and proof-relevant distinctions by faithful and dynamic latent transformations
 ConstitutiveCircularity.TheoryBridge.DerivationHistory	THEORYBRIDGE	enforced	canonical postfix derivation history and exact node occurrence authority
 ConstitutiveCircularity.TheoryBridge.SlotAuthorization	THEORYBRIDGE	enforced	positive decidable equality authorization for derivation slots
 ConstitutiveCircularity.TheoryBridge.Runtime	THEORYBRIDGE	enforced	canonical generated-history runtime view of a derivation history
@@ -623,3 +666,8 @@ ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgression
 ConstitutiveCircularity.Instances.Godel.HeytingArithmetic.GodelTheoryProgressionTransversal	GODEL	enforced	authority GodelTheoryProgressionTransversal
 ConstitutiveCircularity.Instances.Godel	GODEL	enforced	authority Godel
 ConstitutiveCircularity.Instances.Godel.Bilateral	GODEL	enforced	additive public root for bilateral Godel undecidability
+ConstitutiveCircularity.Examples.Latent.FiniteContract	EXAMPLE	enforced	finite nontrivial behavioral quotient and positive representatives
+ConstitutiveCircularity.Examples.Latent.FiniteRefinements	EXAMPLE	enforced	reduced and enriched latent refinements with directional dynamic transport
+ConstitutiveCircularity.Examples.Latent.FiniteObstructions	EXAMPLE	enforced	model-input collision and proof-relevant admission obstructions
+ConstitutiveCircularity.Examples.Latent.FiniteAlignment	EXAMPLE	enforced	finite exact-alignment executions, transformation preservation, exhaustive receipts and proof-relevant obstruction
+ConstitutiveCircularity.Examples.Latent	EXAMPLE	enforced	public finite constitutive latent example

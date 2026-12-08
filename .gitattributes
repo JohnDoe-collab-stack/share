@@ -12,4 +12,5 @@
 *.yaml text eol=lf
 *.json -text whitespace=cr-at-eol
 lean-toolchain -text
+*.pdf binary
 *.zip binary

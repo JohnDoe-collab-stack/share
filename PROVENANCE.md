@@ -3,7 +3,9 @@
 This repository is a scope-restricted public export of
 `JohnDoe-collab-stack/constitutive-circularity`.
 
-## Source authority
+## Source authorities
+
+### Initial public corpus
 
 - source repository: `JohnDoe-collab-stack/constitutive-circularity`;
 - source branch: `main`;
@@ -12,15 +14,56 @@ This repository is a scope-restricted public export of
 - source commit status on GitHub: cryptographically verified;
 - export date: 2026-12-05.
 
-The published Lean source files are byte-for-byte copies of that revision.
-Only repository metadata, build roots, public-scope gates, and the public
-README files are specific to this export. The French foundational document is
-also a byte-for-byte copy of that revision; its English translation is
-specific to this public export.
+### Latent theory and exact alignment extension
+
+- source repository: `JohnDoe-collab-stack/constitutive-circularity`;
+- source branch: `main`;
+- source commit: `383c066b09a0b6a9e7858d1d001e86d05c53c052`;
+- source tree: `1c1e9260ff6c565071a389df9616af34ccea0b92`;
+- signing key: `SHA256:tTk6aJsjsAPscEzblIA31ZnI1bmyAbliPxCzjSqq/mY`;
+- local signature status: good SSH signature;
+- export date: 2026-12-07.
+
+The 41 files under `ConstitutiveCircularity/Latent`, the four files under
+`ConstitutiveCircularity/Examples/Latent`, their import-only aggregator, and
+the two added continuation dependencies are byte-for-byte copies of the
+latent source revision. The 24 pre-existing files in their transitive closure
+are byte-for-byte identical between the initial public corpus and that
+revision.
+
+`ConstitutiveCircularity.lean` is the sole Lean source modified specifically
+for this export: its declarations remain unchanged and its import header now
+exposes the copied latent modules in constitutive order. The finite example
+remains an independent downstream Lake root. Repository metadata, build roots,
+the stratification manifest, public-scope gates, provenance, and public README
+files are likewise export-specific.
+
+The alignment documents, the French latent PDF, and both alignment PDFs are
+byte-for-byte copies of the latent source revision. The French standalone
+latent Markdown differs only by removing a link to the unpublished historical
+JEPA document; its mathematical content is unchanged. The English standalone
+latent Markdown and its audited PDF are public-export translations produced in
+the latent Readback workspace. Their source hashes before the public link
+adaptation are:
+
+- Markdown: `9ca1ac80658b00afe3abc2dc0bc9edd6640a7f523b0098d68f4ca5c48aace4aa`;
+- PDF: `e7ec4326771289148ecd9468c1b6891dd74b3256c2a505cb870c0799bcbcc505`.
+
+Published PDF SHA-256 values:
+
+- French latent theory: `f6e8bc6f6553236ae00ac0cd2fd55ce03298e9c5274065ad3c68a60966947ce4`;
+- English latent theory: `e7ec4326771289148ecd9468c1b6891dd74b3256c2a505cb870c0799bcbcc505`;
+- French exact alignment: `79deb3c325e7e9853b9027161a01966d023bdceaf950d15ec39393d5b52eef67`;
+- English exact alignment: `050acfccde90636e0f1df7e24bc8245e838788ca01268defc5e040dad30755cd`.
+
+The French foundational document remains a byte-for-byte copy of the initial
+revision; its English translation is specific to this public export.
 
 ## Included scope
 
 - the complete public closure of `ConstitutiveCircularity.lean`;
+- the autonomous constitutive latent theory and exact alignment;
+- the finite latent example and its exhaustive alignment certificate;
 - the complete `ConstitutiveCircularity.Instances.Godel` subtree, with
   `ConstitutiveCircularity.Instances.Godel.Bilateral` as an additional root;
 - `CompletenessTotalization` and its regressions;
@@ -28,6 +71,7 @@ specific to this public export.
 - the isolated classical first-order completeness adapter;
 - the Gödel regression suite;
 - the canonical scientific document in French and English;
+- the latent and alignment documents and PDFs in French and English;
 - the foundational criteria document in French and English at repository
   root.
 

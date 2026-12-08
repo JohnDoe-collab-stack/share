@@ -1,4 +1,4 @@
-# Constitutive Circularity — public core and Gödel instance
+# Constitutive Circularity — public core, latent theory, and Gödel instance
 
 [![Lean build and formal checks](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml)
 
@@ -7,7 +7,8 @@ project. It makes an autonomous, verifiable part of the work available without
 publishing the entire development repository.
 
 In its current state, this repository shares the kernel, the generic layer,
-and our formal work around Gödel.
+the autonomous constitutive theory of latent representation and exact
+alignment, and our formal work around Gödel.
 
 ## Scientific documentation on Gödel
 
@@ -19,14 +20,50 @@ and our formal work around Gödel.
 - **[Read the foundational document in English: Criteria for a Constitutive Foundation](foundation.md)**
 - **[Lire le document fondateur en français : Critères d’une fondation constitutive](fondation.md)**
 
+## Constitutive latent theory and exact alignment
+
+- **[Read the standalone latent theory in English](docs/latent/constitutive-latent-theory-standalone.en.md)**
+- **[Lire la théorie autonome du latent en français](docs/latent/theorie-constitutive-du-latent-autonome.fr.md)**
+- **[Read the exact constitutive alignment document in English](docs/latent/exact-constitutive-alignment.en.md)**
+- **[Lire le document d’alignement constitutif exact en français](docs/latent/alignement-constitutif-exact.fr.md)**
+- **[PDF français : théorie constitutive auditée du latent](docs/latent/theorie-constitutive-du-latent-auditee.pdf)**
+- **[PDF français : alignement constitutif exact](docs/latent/alignement-constitutif-exact.fr.pdf)**
+- **[English PDF: audited constitutive latent theory](docs/latent/constitutive-latent-theory-audited.en.pdf)**
+- **[English PDF: exact constitutive alignment](docs/latent/exact-constitutive-alignment.en.pdf)**
+
+The associated finite example is published under
+`ConstitutiveCircularity.Examples.Latent`. It constructs two genuinely
+different latent refinements of the same contract, distinguishes behavioral
+fidelity from dynamic commutation, exhibits input-collision and
+proof-relevant admission obstructions, and produces exhaustive finite
+alignment receipts.
+
 The published scope contains only:
 
 - the constructive kernel and the generic theory layer;
+- the autonomous constitutive latent theory, exact alignment, and its finite
+  constructive example;
 - the generic theory of exactness, productive completeness, and totalization;
 - the Gödel instance, including Heyting arithmetic and the bilateral
   production obstructions;
 - the strictly isolated classical first-order completeness boundary;
 - the tests, documents, and gates required by these results.
+
+## Published latent result
+
+A continuation contract first determines which distinctions are behavioral
+and proof-relevantly admissible. When the required behavioral and admission
+presentations are positively supplied, the theory constructs exact minimal
+contract memory. A latent system is aligned exactly when its reachable
+dynamics refines that memory: encoding and prediction commute with the
+contractual projection, executed runs retain their outcomes and admission
+witnesses, and faithful transformations cannot merge distinctions separated
+by the contract.
+
+The finite layer turns these obligations into an exhaustive certificate over
+all reachable latent-action pairs. The published example realizes this chain
+constructively; it is not a statistical benchmark and introduces no learned
+architecture, weights, dataset, or training procedure.
 
 ## Published central result
 
@@ -45,6 +82,8 @@ the obstruction when the required production is impossible.
 ```text
 ConstitutiveCircularity/Foundation        positive kernel and exact transports
 ConstitutiveCircularity/...               generic layer
+ConstitutiveCircularity/Latent             constitutive latent theory and alignment
+ConstitutiveCircularity/Examples/Latent    finite constructive realization
 ConstitutiveCircularity/Instances/Godel   sole published instance
 CompletenessTotalization                  generic formation theory
 FirstOrderCompleteness                    autonomous complete-regime language
@@ -77,9 +116,10 @@ The classical adapter is the sole boundary locally authorized to use
 
 ## Provenance
 
-The Lean sources are exported without modification from signed development
-commit `f3dde612df73358764514b60c6a271dd9e1da6bd`. The exact source revision and
-publication exclusions are recorded in [PROVENANCE.md](PROVENANCE.md).
+The original public corpus and the latent extension retain byte-level source
+provenance from their respective signed development revisions. The exact
+revisions, export-only integration changes, document origins, and publication
+exclusions are recorded in [PROVENANCE.md](PROVENANCE.md).
 
 Generation provenance is disclosed in [AI_AUTHORSHIP.md](AI_AUTHORSHIP.md).
 No usage license is currently included; public visibility alone does not grant

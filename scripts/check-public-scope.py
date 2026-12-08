@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 from collections import deque
+import hashlib
 from pathlib import Path
 import sys
 import unittest
@@ -27,6 +28,7 @@ FORBIDDEN_PATH_PARTS = {
 }
 FIXED_ROOTS = {
     "ConstitutiveCircularity",
+    "ConstitutiveCircularity.Examples.Latent",
     "ConstitutiveCircularity.Instances.Godel",
     "ConstitutiveCircularity.Instances.Godel.Bilateral",
     "CompletenessTotalization",
@@ -37,11 +39,32 @@ FIXED_ROOTS = {
 EXPECTED_DOCUMENTS = {
     "docs/exactitude-completude-totalisation.fr.md",
     "docs/exactness-completeness-totalization.en.md",
+    "docs/latent/alignement-constitutif-exact.fr.md",
+    "docs/latent/alignement-constitutif-exact.fr.pdf",
+    "docs/latent/audit-alignement-constitutif-exact/rapport-readback.fr.md",
+    "docs/latent/comparaison-alignement-constitutif-exact-etat-art.fr.md",
+    "docs/latent/constitutive-latent-theory-audited.en.pdf",
+    "docs/latent/constitutive-latent-theory-standalone.en.md",
+    "docs/latent/exact-constitutive-alignment.en.md",
+    "docs/latent/exact-constitutive-alignment.en.pdf",
+    "docs/latent/theorie-constitutive-du-latent-auditee.pdf",
+    "docs/latent/theorie-constitutive-du-latent-autonome.fr.md",
+}
+EXPECTED_DOCUMENT_SHA256 = {
+    "docs/latent/alignement-constitutif-exact.fr.pdf":
+        "79deb3c325e7e9853b9027161a01966d023bdceaf950d15ec39393d5b52eef67",
+    "docs/latent/constitutive-latent-theory-audited.en.pdf":
+        "e7ec4326771289148ecd9468c1b6891dd74b3256c2a505cb870c0799bcbcc505",
+    "docs/latent/exact-constitutive-alignment.en.pdf":
+        "050acfccde90636e0f1df7e24bc8245e838788ca01268defc5e040dad30755cd",
+    "docs/latent/theorie-constitutive-du-latent-auditee.pdf":
+        "f6e8bc6f6553236ae00ac0cd2fd55ce03298e9c5274065ad3c68a60966947ce4",
 }
 EXPECTED_FOUNDATION_DOCUMENTS = {
     "fondation.md",
     "foundation.md",
 }
+ALLOWED_EXAMPLE_ROOT = "ConstitutiveCircularity.Examples.Latent"
 
 
 class ScopeError(ValueError):
@@ -87,6 +110,12 @@ def module_inventory() -> dict[str, Path]:
 
 def is_external(module: str) -> bool:
     return module in EXTERNAL_EXACT or module.startswith(EXTERNAL_PREFIXES)
+
+
+def is_allowed_example(module: str) -> bool:
+    return module == ALLOWED_EXAMPLE_ROOT or module.startswith(
+        ALLOWED_EXAMPLE_ROOT + "."
+    )
 
 
 def test_roots(inventory: dict[str, Path]) -> set[str]:
@@ -193,6 +222,12 @@ def check_document_scope() -> None:
         f"missing={sorted(EXPECTED_DOCUMENTS - actual)} "
         f"extra={sorted(actual - EXPECTED_DOCUMENTS)}",
     )
+    for relative, expected in EXPECTED_DOCUMENT_SHA256.items():
+        actual_hash = hashlib.sha256((ROOT / relative).read_bytes()).hexdigest()
+        require(
+            actual_hash == expected,
+            f"public document hash differs: {relative}",
+        )
     missing_foundation = {
         path for path in EXPECTED_FOUNDATION_DOCUMENTS if not (ROOT / path).is_file()
     }
@@ -207,6 +242,12 @@ def check_paths(inventory: dict[str, Path]) -> None:
         relative = path.relative_to(ROOT).as_posix()
         parts = set(path.relative_to(ROOT).parts)
         forbidden = sorted(parts & FORBIDDEN_PATH_PARTS)
+        if "Examples" in forbidden:
+            require(
+                is_allowed_example(module),
+                f"foreign example in public scope: {module}",
+            )
+            forbidden.remove("Examples")
         require(not forbidden, f"forbidden public path {relative}: {forbidden}")
         if module.startswith("ConstitutiveCircularity.Instances."):
             require(
@@ -269,7 +310,9 @@ def check() -> None:
         "PUBLIC_SCOPE_OK "
         f"modules={len(inventory)} roots={len(roots)} "
         f"generic={len(generic)} godel={len(godel)} "
-        f"expectedFailures={fixture_count} documents=2 foundationDocuments=2 "
+        f"expectedFailures={fixture_count} documents={len(EXPECTED_DOCUMENTS)} "
+        f"documentHashes={len(EXPECTED_DOCUMENT_SHA256)} "
+        f"foundationDocuments={len(EXPECTED_FOUNDATION_DOCUMENTS)} "
         "foreignInstances=0 cycles=0 directOrder=valid"
     )
 
@@ -287,6 +330,16 @@ class SelfTests(unittest.TestCase):
         self.assertTrue(is_external("Init.Omega"))
         self.assertTrue(is_external("Foundation.FirstOrder.Completeness.CounterModel"))
         self.assertFalse(is_external("ConstitutiveCircularity.Instances.SAT"))
+
+    def test_only_latent_examples_are_public(self) -> None:
+        self.assertTrue(is_allowed_example("ConstitutiveCircularity.Examples.Latent"))
+        self.assertTrue(
+            is_allowed_example("ConstitutiveCircularity.Examples.Latent.FiniteAlignment")
+        )
+        self.assertFalse(is_allowed_example("ConstitutiveCircularity.Examples.Basic"))
+        self.assertFalse(
+            is_allowed_example("ConstitutiveCircularity.Examples.LatentOther")
+        )
 
 
 def main() -> None:

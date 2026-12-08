@@ -66,6 +66,7 @@ jobs:
           set -euo pipefail
           lake -K 'moreLeanArgs=["-M=8192"]' build \
             ConstitutiveCircularity \
+            ConstitutiveCircularity.Examples.Latent \
             CompletenessTotalization \
             FirstOrderCompleteness \
             CompletenessTotalizationTests \

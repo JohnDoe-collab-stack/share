@@ -20,7 +20,7 @@ COMMON = {
     "RECONSTRUCTIVE_REFERENCE_ADAPTER", "RECONSTRUCTIVE_REFERENCE_ANALYSIS",
     "REFERENCE_RAW", "RESOURCES", "SEMANTICS",
     "RELATION", "EXECUTION", "RUNTIME", "SEARCH", "GROUPING",
-    "CONTINUATION", "THEORYBRIDGE", "REFERENCE_ADAPTER",
+    "CONTINUATION", "LATENT", "THEORYBRIDGE", "REFERENCE_ADAPTER",
     "REFERENCE_ANALYSIS", "REFERENCE_APPLICATION", "SEGMENTED", "PERIMETER",
     "SPECIFICATION", "INTERPRETATION", "MEASURE",
 }
@@ -30,7 +30,7 @@ LAYERS = [
     "RECONSTRUCTIVE_REFERENCE_ADAPTER", "RECONSTRUCTIVE_REFERENCE_ANALYSIS",
     "REFERENCE_RAW", "RESOURCES", "SEMANTICS",
     "RELATION", "EXECUTION", "RUNTIME", "SEARCH", "GROUPING",
-    "CONTINUATION", "THEORYBRIDGE", "REFERENCE_ADAPTER",
+    "CONTINUATION", "LATENT", "THEORYBRIDGE", "REFERENCE_ADAPTER",
     "REFERENCE_ANALYSIS", "REFERENCE_APPLICATION", "SEGMENTED", "PERIMETER",
     "SPECIFICATION", "INTERPRETATION", "MEASURE", "INTEGRATION", "ROOT",
     "GODEL", "SAT", "COLLATZ", "FACADE", "COMPATIBILITY", "EXAMPLE",
@@ -60,6 +60,7 @@ ALLOWED = {
     "GROUPING": {"FOUNDATION", "RELATION", "RUNTIME", "SEARCH",
                  "SEMANTICS", "GROUPING"},
     "CONTINUATION": {"FOUNDATION", "RELATION", "GROUPING", "CONTINUATION"},
+    "LATENT": {"FOUNDATION", "CONTINUATION", "LATENT"},
     "THEORYBRIDGE": {
         "FOUNDATION", "THEORY", "RESOURCES", "SEMANTICS", "RELATION",
         "EXECUTION", "RUNTIME", "SEARCH", "GROUPING", "CONTINUATION",
@@ -99,6 +100,8 @@ ALLOWED = {
 
 ROOTS = {
     "common": ("ConstitutiveCircularity", COMMON | {"INTEGRATION", "ROOT"}, None),
+    "latent-example": (
+        "ConstitutiveCircularity.Examples.Latent", {"EXAMPLE"}, None),
     "godel": ("ConstitutiveCircularity.Instances.Godel.Bilateral", {"GODEL"}, None),
 }
 
@@ -204,7 +207,8 @@ def layer_of(module: str) -> str:
         "Semantics": "SEMANTICS", "Relation": "RELATION",
         "Execution": "EXECUTION", "Runtime": "RUNTIME",
         "Search": "SEARCH", "Grouping": "GROUPING",
-        "Continuation": "CONTINUATION", "Segmented": "SEGMENTED",
+        "Continuation": "CONTINUATION", "Latent": "LATENT",
+        "Segmented": "SEGMENTED",
         "Perimeter": "PERIMETER", "Specification": "SPECIFICATION",
         "Interpretation": "INTERPRETATION", "Measure": "MEASURE",
         "Integration": "INTEGRATION",

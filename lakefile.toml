@@ -19,6 +19,7 @@ rev = "653e94fe1cb16eae9eb66b4202398c04844fd9e0"
 name = "ConstitutiveCircularity"
 roots = [
   "ConstitutiveCircularity",
+  "ConstitutiveCircularity.Examples.Latent",
   "ConstitutiveCircularity.Instances.Godel",
   "ConstitutiveCircularity.Instances.Godel.Bilateral",
 ]
