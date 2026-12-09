@@ -388,11 +388,30 @@ prolongement est ponctuellement unique. L'action sur une détermination possède
 ses lois réflexive et composée ; elle est elle aussi l'unique prolongement
 ponctuel de l'action élémentaire.
 
+La relation publique
+`ConstitutivePersistence action sourceRealization targetRealization` réifie
+ce résultat. Elle conserve le passage produit et l'équation établissant que
+son action sur la réalisation source donne exactement la réalisation cible.
+Le même indice de détermination apparaît dans les deux réalisations, tandis
+que les couches restent distinctes.
+
+La projection `realizations` oublie ce passage et cette exactitude pour ne
+conserver que la paire des réalisations. Cette projection n'est pas inversible
+en général : un contre-modèle constructif à deux couches possède une
+réalisation de la même détermination dans chaque couche, mais aucun passage de
+la source vers la cible. La coexistence constitue donc moins de données que la
+persistance constitutive réalisée.
+
 Dans la présentation circulaire, le certificat terminal conserve ensemble les
 actions sur l'obstruction et la provenance, l'alignement fini des occurrences,
 la jonction terminale positive et la séparation des endpoints. La même
 frontière rejette toute fonction qui transformerait uniformément cette
 jonction en égalité des endpoints.
+
+Les projections `closurePersistence` et `provenancePersistence` consomment
+directement les actions déjà stockées dans ce certificat. Elles conservent
+l'histoire produite comme passage et ne reconstruisent indépendamment ni
+l'obstruction ni la provenance.
 
 Cette identité constitutive reste distincte de l'égalité interne, de
 l'identité basée de `BasedIdentitySystem`, de l'identification contractuelle

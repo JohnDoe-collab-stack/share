@@ -381,11 +381,29 @@ steps extends canonically to histories, and this extension is pointwise
 unique. The action on a determination satisfies its identity and composition
 laws and is likewise the unique pointwise extension of the elementary action.
 
+The public relation
+`ConstitutivePersistence action sourceRealization targetRealization` reifies
+this result. It retains the produced passage and the equation establishing
+that its action on the source realization yields exactly the target
+realization. The same determination index occurs in both realizations while
+the layers remain distinct.
+
+The `realizations` projection forgets that passage and exactness and retains
+only the pair of realizations. This projection is not invertible in general: a
+constructive two-layer countermodel realizes the same determination in both
+layers but contains no passage from source to target. Coexistence therefore
+contains strictly less data than realized constitutive persistence.
+
 For a circular presentation, the terminal certificate retains together the
 actions on obstruction and provenance, finite occurrence alignment, the
 positive terminal junction, and endpoint separation. The same boundary
 rejects every function that would uniformly turn this junction into endpoint
 equality.
+
+The `closurePersistence` and `provenancePersistence` projections directly
+consume the actions already stored in that certificate. They retain the
+produced history as the passage and independently reconstruct neither the
+obstruction nor provenance.
 
 This constitutive identity remains distinct from internal equality, the based
 identity of `BasedIdentitySystem`, contractual identification, and

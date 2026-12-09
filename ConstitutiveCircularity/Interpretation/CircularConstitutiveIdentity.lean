@@ -150,6 +150,38 @@ theorem provenanceAction_uniqueAt
     candidate onStepExact history realized
 
 /--
+The stored closure-obstruction action positively realizes the same
+obstruction along the supplied generated history.
+-/
+def closurePersistence
+    {P : CircularPresentation}
+    (certificate : CircularConstitutiveIdentityCertificate P)
+    {source target : PositiveConstitution P}
+    (history : History (@GeneratedStep P) source target)
+    {obstruction : PositiveClosureObstruction P}
+    (realized : ClosureObstructionAt source obstruction) :
+    ConstitutivePersistence certificate.closureAction realized
+      (certificate.closureAction.carry history realized) :=
+  ConstitutivePersistence.ofCarry
+    certificate.closureAction history realized
+
+/--
+The stored provenance action positively realizes the same historical origin
+along the supplied generated history.
+-/
+def provenancePersistence
+    {P : CircularPresentation}
+    (certificate : CircularConstitutiveIdentityCertificate P)
+    {source target : PositiveConstitution P}
+    (history : History (@GeneratedStep P) source target)
+    {origin : PositiveConstitution P}
+    (realized : HistoricalOriginAt source origin) :
+    ConstitutivePersistence certificate.provenanceAction realized
+      (certificate.provenanceAction.carry history realized) :=
+  ConstitutivePersistence.ofCarry
+    certificate.provenanceAction history realized
+
+/--
 Consume the positively stored junction and its stored separation.  The
 presentation is not reread and no independent separation is reconstructed.
 -/
@@ -175,5 +207,7 @@ end StrongPerimetralTurning
 #print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.provenance_carry_compose
 #print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.closureAction_uniqueAt
 #print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.provenanceAction_uniqueAt
+#print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.closurePersistence
+#print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.provenancePersistence
 #print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.rejectTerminalAsIdentity
 /- AXIOM_AUDIT_END -/

@@ -152,6 +152,120 @@ def toConstitutiveIdentityAction
       intro source middle target first second determination realization
       exact transport.carryAlongHistory_append first second realization }
 
+/--
+Reify the recursively produced transport along one history as a constitutive
+persistence.  The history itself is retained as the productive passage.
+-/
+def persistenceAlongHistory
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source target : Layer}
+    {determination : Determination}
+    (history : History Passage source target)
+    (sourceRealization : At source determination) :
+    ConstitutivePersistence
+      transport.toConstitutiveIdentityAction
+      sourceRealization
+      (transport.carryAlongHistory history sourceRealization) :=
+  ConstitutivePersistence.ofCarry
+    transport.toConstitutiveIdentityAction history sourceRealization
+
+@[simp] theorem persistenceAlongHistory_passage
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source target : Layer}
+    {determination : Determination}
+    (history : History Passage source target)
+    (sourceRealization : At source determination) :
+    (transport.persistenceAlongHistory history sourceRealization).passage =
+      history :=
+  rfl
+
+@[simp] theorem persistenceAlongHistory_targetExact
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source target : Layer}
+    {determination : Determination}
+    (history : History Passage source target)
+    (sourceRealization : At source determination) :
+    transport.toConstitutiveIdentityAction.carry history sourceRealization =
+      transport.carryAlongHistory history sourceRealization :=
+  (transport.persistenceAlongHistory history sourceRealization).targetExact
+
+/--
+The persistence of an appended history is produced by composing the first
+persistence with the second one at the first produced target.
+-/
+def persistenceAlongHistory_append
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source middle target : Layer}
+    {determination : Determination}
+    (first : History Passage source middle)
+    (second : History Passage middle target)
+    (sourceRealization : At source determination) :
+    ConstitutivePersistence
+      transport.toConstitutiveIdentityAction
+      sourceRealization
+      (transport.carryAlongHistory second
+        (transport.carryAlongHistory first sourceRealization)) :=
+  ConstitutivePersistence.compose
+    (transport.persistenceAlongHistory first sourceRealization)
+    (transport.persistenceAlongHistory second
+      (transport.carryAlongHistory first sourceRealization))
+
+@[simp] theorem persistenceAlongHistory_append_passage
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source middle target : Layer}
+    {determination : Determination}
+    (first : History Passage source middle)
+    (second : History Passage middle target)
+    (sourceRealization : At source determination) :
+    (transport.persistenceAlongHistory
+        (History.append first second) sourceRealization).passage =
+      (transport.persistenceAlongHistory_append
+        first second sourceRealization).passage :=
+  rfl
+
+theorem persistenceAlongHistory_append_target
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source middle target : Layer}
+    {determination : Determination}
+    (first : History Passage source middle)
+    (second : History Passage middle target)
+    (sourceRealization : At source determination) :
+    transport.carryAlongHistory
+        (History.append first second) sourceRealization =
+      transport.carryAlongHistory second
+        (transport.carryAlongHistory first sourceRealization) :=
+  transport.carryAlongHistory_append first second sourceRealization
+
 @[simp] theorem carryAlongHistory_single
     {Layer : Type uLayer}
     {Passage : Layer → Layer → Type uPassage}
@@ -521,6 +635,12 @@ end StrongPerimetralTurning
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_root
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_append
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.toConstitutiveIdentityAction
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory_passage
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory_targetExact
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory_append
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory_append_passage
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.persistenceAlongHistory_append_target
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_single
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_uniqueAt
 #print axioms StrongPerimetralTurning.ClosureObstructionAt

@@ -63,6 +63,155 @@ structure ConstitutiveIdentityAction
     carry (system.compose first second) realized =
       carry second (carry first realized)
 
+/-! ## Positively realized constitutive persistence -/
+
+/--
+The proof-relevant realization that one produced passage carries the source
+realization of a determination to the supplied target realization.  The same
+`determination` indexes both layers; no equality of `source` and `target` is
+received or produced.
+-/
+structure ConstitutivePersistence
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    (action : ConstitutiveIdentityAction system Determination At)
+    {source target : State}
+    {determination : Determination}
+    (sourceRealization : At source determination)
+    (targetRealization : At target determination) where
+  passage : Passage source target
+  targetExact :
+    action.carry passage sourceRealization = targetRealization
+
+namespace ConstitutivePersistence
+
+/-- The target realization is positively computed by the supplied passage. -/
+def ofCarry
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    (action : ConstitutiveIdentityAction system Determination At)
+    {source target : State}
+    {determination : Determination}
+    (passage : Passage source target)
+    (sourceRealization : At source determination) :
+    ConstitutivePersistence action sourceRealization
+      (action.carry passage sourceRealization) :=
+  { passage := passage
+    targetExact := rfl }
+
+/-- Persistence along the constituted identity passage. -/
+def identity
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    (action : ConstitutiveIdentityAction system Determination At)
+    (state : State)
+    {determination : Determination}
+    (realized : At state determination) :
+    ConstitutivePersistence action realized realized :=
+  { passage := system.identity state
+    targetExact := action.carry_identity state realized }
+
+/--
+Compose two realized persistences by feeding the first produced realization
+to the second passage.  No intermediate realization is selected afresh.
+-/
+def compose
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    {action : ConstitutiveIdentityAction system Determination At}
+    {source middle target : State}
+    {determination : Determination}
+    {sourceRealization : At source determination}
+    {middleRealization : At middle determination}
+    {targetRealization : At target determination}
+    (first :
+      ConstitutivePersistence action sourceRealization middleRealization)
+    (second :
+      ConstitutivePersistence action middleRealization targetRealization) :
+    ConstitutivePersistence action sourceRealization targetRealization :=
+  { passage := system.compose first.passage second.passage
+    targetExact := by
+      calc
+        action.carry
+              (system.compose first.passage second.passage)
+              sourceRealization =
+            action.carry second.passage
+              (action.carry first.passage sourceRealization) :=
+          action.carry_compose
+            first.passage second.passage sourceRealization
+        _ = action.carry second.passage middleRealization := by
+          rw [first.targetExact]
+        _ = targetRealization := second.targetExact }
+
+/-- Forget the productive passage and retain only the two realizations. -/
+def realizations
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    {action : ConstitutiveIdentityAction system Determination At}
+    {source target : State}
+    {determination : Determination}
+    {sourceRealization : At source determination}
+    {targetRealization : At target determination}
+    (_persistence :
+      ConstitutivePersistence action sourceRealization targetRealization) :
+    At source determination × At target determination :=
+  ⟨sourceRealization, targetRealization⟩
+
+/-- Consume a realized persistence at a boundary rejecting its exact action. -/
+def rejectOfMismatch
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    {action : ConstitutiveIdentityAction system Determination At}
+    {source target : State}
+    {determination : Determination}
+    {sourceRealization : At source determination}
+    {targetRealization : At target determination}
+    (mismatch :
+      (passage : Passage source target) →
+      action.carry passage sourceRealization = targetRealization → Empty)
+    (persistence :
+      ConstitutivePersistence action sourceRealization targetRealization) :
+    Empty :=
+  mismatch persistence.passage persistence.targetExact
+
+/-- Consume the passage stored by a persistence at a passage-free boundary. -/
+def rejectOfNoPassage
+    {State : Type uState}
+    {Passage : State → State → Type uPassage}
+    {system : ConstitutiveIdentitySystem State Passage}
+    {Determination : Type uDetermination}
+    {At : State → Determination → Type uRealization}
+    {action : ConstitutiveIdentityAction system Determination At}
+    {source target : State}
+    {determination : Determination}
+    {sourceRealization : At source determination}
+    {targetRealization : At target determination}
+    (noPassage : Passage source target → Empty)
+    (persistence :
+      ConstitutivePersistence action sourceRealization targetRealization) :
+    Empty :=
+  noPassage persistence.passage
+
+end ConstitutivePersistence
+
 /-- A passage interpretation that fixes the already constituted states. -/
 structure ConstitutiveIdentityMorphism
     {State : Type uState}
@@ -241,6 +390,13 @@ end StrongPerimetralTurning
 /- AXIOM_AUDIT_BEGIN -/
 #print axioms StrongPerimetralTurning.ConstitutiveIdentitySystem
 #print axioms StrongPerimetralTurning.ConstitutiveIdentityAction
+#print axioms StrongPerimetralTurning.ConstitutivePersistence
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.ofCarry
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.identity
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.compose
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.realizations
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.rejectOfMismatch
+#print axioms StrongPerimetralTurning.ConstitutivePersistence.rejectOfNoPassage
 #print axioms StrongPerimetralTurning.ConstitutiveIdentityMorphism
 #print axioms StrongPerimetralTurning.History.constitutiveIdentitySystem
 #print axioms StrongPerimetralTurning.History.single
