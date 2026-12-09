@@ -1,4 +1,5 @@
 import ConstitutiveCircularity.Examples.Latent.FiniteAlignment
+import ConstitutiveCircularity.Examples.Latent.FiniteConstitutivePersistence
 
 /-! Public root of the finite constitutive latent example. -/
 

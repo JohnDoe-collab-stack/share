@@ -413,6 +413,42 @@ directement les actions déjà stockées dans ce certificat. Elles conservent
 l'histoire produite comme passage et ne reconstruisent indépendamment ni
 l'obstruction ni la provenance.
 
+La persistance de l'obstruction est désormais raccordée jusqu'aux deux
+frontières de fermeture bilatérale. `rootedClosurePersistence` la construit
+le long de l'histoire enracinée exacte. `RootedClosurePersistenceTarget`
+reçoit une réalisation terminale explicite ; `target_exact` consomme
+`persistence.targetExact` et `passageExact` pour établir qu'elle procède de
+cette histoire. `FinalBoundaryClosurePersistence` conserve cette production,
+la réalisation réindexée vers la cible de l'interprétation finale et son
+exactitude. `transported_is_produced` consomme l'égalité de production et
+l'égalité de réindexation. `TerminalPersistenceIndex` conserve le passage
+historique, la réalisation terminale et son transport de frontière. Le
+passage en `Type` est la composante discriminante ; les deux réalisations
+restent raccordées par les équations d'exactitude. `storedIndex` les projette du certificat, tandis que
+`producedIndex` les calcule depuis l'histoire effective. Le théorème
+`index_is_produced` identifie les trois champs en consommant `passageExact`,
+`targetIsProduced` et `transported_is_produced`.
+`PersistenceIndexedBilateralClosureAttemptAt` indexe la tentative par ce
+triplet, puis `producedAttempt` transporte son type dépendant de l'index
+stocké vers l'index produit. Le passage est une histoire dans `Type` : ce
+transport ne peut donc pas être effacé par irrélevance des preuves. Les deux
+rejets n'acceptent que `producedIndex` : `storedIndex` ne peut pas les
+atteindre directement. Ils consomment la réalisation de frontière portée par
+l'index produit avant d'atteindre la contradiction.
+Les théorèmes
+`rejectExplicitAttemptThroughClosurePersistence` et
+`rejectImplicitAttemptThroughClosurePersistence` construisent ce certificat
+terminal puis appellent ces rejets certifiés. La provenance constitutive reste
+donc présente dans le même objet
+terminal ; elle n'est pas reconstruite depuis le verdict.
+
+Le résultat est paramétré par toute présentation circulaire. Il est donc
+applicable à la présentation périmétrale de l'instance Gödel, qui construit
+déjà l'histoire, l'interprétation finale et la tentative bilatérale requises.
+Les modules Gödel publics n'exposent cependant pas encore les deux corollaires
+spécialisés ; ce raccord d'instance reste distinct du théorème circulaire
+générique désormais établi.
+
 Cette identité constitutive reste distincte de l'égalité interne, de
 l'identité basée de `BasedIdentitySystem`, de l'identification contractuelle
 et de l'égalité observationnelle. Toute extension de ce statut à l'ensemble

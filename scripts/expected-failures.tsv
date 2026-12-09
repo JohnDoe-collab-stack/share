@@ -1,4 +1,8 @@
 # fixture	category	line	column	expected Lean JSON error diagnostic
+Tests/Common/ExpectedFailure/BareClosureObstructionCannotSupplyProducedBoundaryAttempt.lean.fail	dependent-type	15	33	Application type mismatch
+Tests/Common/ExpectedFailure/StoredPassageCannotMasqueradeAsProducedHistory.lean.fail	dependent-type	17	2	Type mismatch
+Tests/Common/ExpectedFailure/ProducedBoundaryAttemptCannotBeForged.lean.fail	privacy	16	2	constructor for `FinalBoundaryClosurePersistence.PersistenceIndexedBilateralClosureAttemptAt` is marked as private
+Tests/Common/ExpectedFailure/StoredBoundaryAttemptCannotReachProducedRejection.lean.fail	dependent-type	13	2	Application type mismatch
 Tests/Godel/ExpectedFailure/AffirmativeContinuationCannotForgeCommonMemory.lean.fail	dependent-type	9	2	OperationalSameRegimeClosureAt execution (godelIdentityRealization execution)
 Tests/Godel/ExpectedFailure/CloseAfterContinuationIsUnauthorized.lean.fail	dependent-type	9	2	GodelRuntimeAllow execution (godelRuntimeNext execution (semanticSource execution) GodelRuntimeRequest.continue)
 Tests/Godel/ExpectedFailure/ClosureCannotChooseItsOwnContractOrRealization.lean.fail	dependent-type	9	60	OperationalSameRegimeClosureAt execution realization

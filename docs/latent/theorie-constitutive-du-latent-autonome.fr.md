@@ -19,6 +19,8 @@ Le présent texte possède un périmètre plus strict. Il décrit uniquement :
 - le raccord à l’autorité reconstructive générique et aux présentations
   effectives de quotients ;
 - les transformations fidèles et les morphismes dynamiques ;
+- la persistance constitutive de la mémoire le long des histoires de
+  morphismes dynamiques effectivement produites ;
 - la fermeture finie constructive lorsqu’un porteur fini est fourni ;
 - le raccord générique aux productions et au grouping ;
 - les conséquences de cette architecture pour la géométrie et la
@@ -122,6 +124,9 @@ contrat futur
 → raffinement latent
 → exactitude des rollouts
 → transformations fidèles
+→ morphismes dynamiques
+→ histoires produites
+→ persistance constitutive
 → fermeture finie éventuelle
 ```
 
@@ -837,6 +842,80 @@ La théorie distingue donc :
 Le second est plus fort et ne doit pas être exigé lorsque seule la fidélité
 contractuelle est nécessaire.
 
+### 17.1 Persistance constitutive de la détermination contractuelle
+
+Les transformations dynamiques possèdent désormais une action explicite dans
+la fondation de l’identité dirigée. Le module
+[ConstitutivePersistence](../../ConstitutiveCircularity/Latent/ConstitutivePersistence.lean)
+prend comme états des nœuds latents hétérogènes, comme générateurs les
+`DynamicTransformation`, et comme passages leurs histoires finies ordonnées.
+
+Une réalisation est indexée par la mémoire comportementale qu’elle réalise et
+conserve trois données dans leur ordre constitutif : le latent, son témoin
+`ReachableLatent` dans `Type`, puis l’exactitude de son abstraction. L’action
+d’un pas calcule la cible par la transformation reçue, transporte le témoin
+d’atteignabilité par `faithful.reachable` et conserve la mémoire en consommant
+`faithful.contract_exact`. L’action d’une histoire répète cette production ;
+elle ne choisit aucun représentant cible indépendant.
+
+La persistance est la donnée positive suivante :
+
+```text
+réalisation source d’une mémoire
++ histoire produite de transformations dynamiques
++ cible calculée par l’action de cette histoire
++ égalité exacte entre cette action et la cible
+```
+
+Les graines et rollouts calculés par la dynamique cible sont ensuite raccordés
+à cette cible par `seed_target_exact` et `run_from_source_exact`. La
+composition générique consomme la réalisation intermédiaire produite par le
+premier passage. `composedConstitutiveLatentPersistence_passage_exact` et
+`composedConstitutiveLatentPersistence_carry_append` établissent l'accord
+canonique avec `History.append`. Le théorème plus fort
+`composedConstitutiveLatentPersistence_target_exact` reçoit des réalisations
+intermédiaire et terminale explicites ainsi que les deux persistances ; il
+consomme leurs `targetExact` et les deux équations de passage pour atteindre la
+cible fournie. Aucun pas n’est effacé et aucune cible n'est recalculée à la
+place de celle reçue.
+
+Une `PersistentLatentRunTarget` reçoit une réalisation cible, la persistance
+qui prétend la produire et l’égalité entre son passage et le pas dynamique
+attendu. Son théorème `target_run_exact` consomme d’abord
+`persistence.targetExact`, puis `passageExact`, avant d’utiliser
+`run_from_source_exact`. Une cible arbitraire appartenant à la bonne fibre ne
+peut donc pas se substituer au rollout effectivement produit.
+
+Le module terminal
+[ConstitutivePersistenceAlignment](../../ConstitutiveCircularity/Latent/ConstitutivePersistenceAlignment.lean)
+relie cette production aux séparateurs futurs et aux séparateurs d’admission.
+Il reçoit deux `PersistentLatentRunTarget`, obtient leurs rollouts cibles en
+consommant leur persistance et leur passage exact, puis applique les théorèmes
+de séparation existants aux rollouts ainsi obtenus. Deux mémoires
+contractuelles séparées ne peuvent donc pas partager les cibles certifiées de
+ces passages produits.
+
+Cette frontière reste exactement relative à la mémoire. L’instance finie
+conserve comme résultat positif la fusion possible de phases cachées dans une
+même fibre, tout en séparant les fibres distinctes. Elle rejette aussi le
+passage dynamique inverse aligné. Plus généralement, une histoire contenant
+un pas générateur ne se contracte pas en l’histoire vide par concaténation :
+la persistance est dirigée, sans symétrie ajoutée.
+
+La distinction entre les niveaux est maintenant formalisée :
+
+| Niveau | Ressource conservée |
+| --- | --- |
+| coexistence | deux réalisations seulement |
+| fidélité | mémoire contractuelle commune |
+| dynamique stricte | calculs de graines, prédictions et rollouts |
+| histoire | ordre et provenance des pas produits |
+| persistance | cible effectivement calculée pour la même détermination |
+| frontière | impossibilité d’identifier les déterminations séparées |
+
+Ce raccord n’instancie aucun modèle appris. Il fournit l’interface autonome
+qu’une telle instance doit réaliser positivement.
+
 ## 18. Fermeture finie constructive
 
 La théorie générale n’exige pas que le latent soit fini. Lorsqu’une
@@ -1119,6 +1198,8 @@ La contribution propre recherchée réside dans leur articulation constructive :
 - factorisation observationnelle puis dynamique ;
 - équivalences et projections construites depuis des représentants positifs ;
 - transformations fidèles et morphismes dynamiques ;
+- histoires dynamiques, persistance de la détermination et frontières sur les
+  cibles produites ;
 - fermeture finie exécutée ;
 - provenance opérationnelle consommée jusqu’à la séparation ;
 - nécessité des distinctions à travers toute transformation fidèle.
@@ -1128,7 +1209,7 @@ sa conclusion avec un résultat classique.
 
 ## 23. Architecture formelle réalisée
 
-Le noyau commun comprend maintenant trente-huit modules `Latent`, auxquels le
+Le noyau commun comprend maintenant quarante-trois modules `Latent`, auxquels le
 raccord ajoute deux modules génériques `Continuation` placés en amont. Leur
 ordre principal est :
 
@@ -1162,6 +1243,10 @@ Transformation
 TransformationAlgebra
 DynamicTransformation
 TransformationNecessity
+AlignmentTransformation
+ConstitutivePersistence
+ConstitutivePersistenceAlignment
+ContractAlignment
 ObservationalFactorization
 DynamicFactorization
 FoundationCompatibilityOnImage
@@ -1171,6 +1256,7 @@ FiniteCarrierAdapter
 FiniteModelInputs
 FiniteClosure
 FiniteCertificate
+FiniteAlignmentCertificate
 ```
 
 Cette liste est une linéarisation du graphe partiel, pas une affirmation que
@@ -1201,6 +1287,8 @@ Les propriétaires principaux sont :
 | algèbre des transformations | `Latent.TransformationAlgebra` |
 | morphisme dynamique strict | `Latent.DynamicTransformation` |
 | nécessité des distinctions | `Latent.TransformationNecessity` |
+| persistance le long des histoires produites | `Latent.ConstitutivePersistence` |
+| raccord des persistances aux séparateurs | `Latent.ConstitutivePersistenceAlignment` |
 | factorisation observationnelle | `Latent.ObservationalFactorization` |
 | factorisation dynamique | `Latent.DynamicFactorization` |
 | fermeture finie | `Latent.FiniteClosure` |
@@ -1233,14 +1321,18 @@ Le noyau formalisé établit notamment :
 13. l’identité et la composition des transformations fidèles ;
 14. le transport strict des entrées, graines, prédictions et rollouts par les
     morphismes dynamiques ;
-15. le calcul constructif de la fermeture atteignable finie ;
-16. l’énumération exacte et sans doublon des `Z × I` transitions.
-17. la présentation effective des fibres de toute réalisation globalement
+15. la persistance de la mémoire contractuelle le long de toute histoire
+    finie de morphismes dynamiques produits ;
+16. l’exactitude de la cible persistée et sa séparation par les frontières
+    futures ou d’admission ;
+17. le calcul constructif de la fermeture atteignable finie ;
+18. l’énumération exacte et sans doublon des `Z × I` transitions ;
+19. la présentation effective des fibres de toute réalisation globalement
     couverte depuis une unique section positivement construite ;
-18. l’accord bidirectionnel entre fibre comportementale positive et
+20. l’accord bidirectionnel entre fibre comportementale positive et
     équivalence de tous les futurs ;
-19. la descente canonique et l’unicité ponctuelle des applications invariantes ;
-20. l’accord de cette descente avec les équivalences et projections latentes
+21. la descente canonique et l’unicité ponctuelle des applications invariantes ;
+22. l’accord de cette descente avec les équivalences et projections latentes
     existantes, globalement ou sur leur image exacte.
 
 ## 25. Ce que la théorie n’affirme pas
@@ -1293,6 +1385,11 @@ Une réalisation de la théorie satisfait le noyau commun lorsque :
 - toute transformation fidèle conserve l’abstraction contractuelle commune ;
 - tout morphisme dynamique revendiqué transporte les entrées et commute avec
   les calculs produits ;
+- toute persistance revendiquée conserve l’histoire produite, transporte le
+  témoin d’atteignabilité et calcule exactement sa réalisation cible ;
+- toute frontière sur deux cibles persistées reçoit deux
+  `PersistentLatentRunTarget` et consomme leurs `targetExact` ainsi que leurs
+  `passageExact` avant d’appliquer le séparateur correspondant ;
 - toute factorisation dynamique possède sa `SignatureDynamics` ;
 - toute fermeture finie revendiquée est saine, complète, stable, sans doublon
   et constructivement terminée ;
@@ -1334,6 +1431,8 @@ contrat
 → latent atteignable
 → abstraction et rollout
 → transformations fidèles
+→ morphismes dynamiques et histoires produites
+→ persistance constitutive de la détermination
 → géométrie ou localisation éventuelle
 ```
 

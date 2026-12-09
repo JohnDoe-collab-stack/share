@@ -405,6 +405,42 @@ consume the actions already stored in that certificate. They retain the
 produced history as the passage and independently reconstruct neither the
 obstruction nor provenance.
 
+The persistence of the obstruction is now connected all the way to both
+bilateral closure boundaries. `rootedClosurePersistence` constructs it along
+the exact rooted history. `RootedClosurePersistenceTarget` receives an
+explicit terminal realization; `target_exact` consumes
+`persistence.targetExact` and `passageExact` to prove that it proceeds from
+that history. `FinalBoundaryClosurePersistence` retains this production, the
+realization reindexed to the target of the final interpretation, and its
+exactness. `transported_is_produced` consumes both the production equality and
+the reindexing equality. `TerminalPersistenceIndex` retains the historical
+passage, the terminal realization, and its boundary transport. The passage in
+`Type` is the discriminating component; the two obstruction realizations
+remain connected by the exactness equations. `storedIndex` projects them from the certificate, whereas `producedIndex`
+computes them from the actual history. The theorem `index_is_produced`
+identifies all three fields by consuming `passageExact`, `targetIsProduced`,
+and `transported_is_produced`.
+`PersistenceIndexedBilateralClosureAttemptAt` indexes the attempt by this
+complete triple, and `producedAttempt` transports its dependent type from the
+stored index to the produced index. Since the passage is a history in `Type`,
+this transport cannot disappear by proof irrelevance. Both rejections consume
+only `producedIndex`; `storedIndex` cannot reach them directly. They consume
+the boundary realization carried by that produced index before reaching the
+contradiction.
+The theorems
+`rejectExplicitAttemptThroughClosurePersistence` and
+`rejectImplicitAttemptThroughClosurePersistence` construct this terminal
+certificate and invoke those certified rejections. Constitutive provenance
+therefore remains in the same terminal
+object; it is not reconstructed from the verdict.
+
+The result is parameterized by every circular presentation. It therefore
+applies to the perimetral presentation of the Gödel instance, which already
+constructs the required history, final interpretation, and bilateral attempt.
+The public Gödel modules do not yet expose the two specialized corollaries;
+that instance bridge remains distinct from the generic circular theorem now
+established.
+
 This constitutive identity remains distinct from internal equality, the based
 identity of `BasedIdentitySystem`, contractual identification, and
 observational equality. Extending this status to all productive layers

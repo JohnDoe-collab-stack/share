@@ -422,7 +422,9 @@ ConstitutiveCircularity.Latent.Transformation	LATENT	enforced	contract-faithful 
 ConstitutiveCircularity.Latent.TransformationAlgebra	LATENT	enforced	identity and composition algebra for certified reachable contract views
 ConstitutiveCircularity.Latent.TransformationNecessity	LATENT	enforced	necessity of source-produced distinctions through faithful transformations
 ConstitutiveCircularity.Latent.DynamicTransformation	LATENT	enforced	strict transport of produced inputs, encoded seeds, reachable predictions and finite latent rollouts
+ConstitutiveCircularity.Latent.ConstitutivePersistence	LATENT	enforced	proof-relevant directed persistence of reachable contract realizations through dynamic histories
 ConstitutiveCircularity.Latent.AlignmentTransformation	LATENT	enforced	preservation of behavioral and proof-relevant distinctions by faithful and dynamic latent transformations
+ConstitutiveCircularity.Latent.ConstitutivePersistenceAlignment	LATENT	enforced	terminal raccord between persistent targets and future or admission separators
 ConstitutiveCircularity.TheoryBridge.DerivationHistory	THEORYBRIDGE	enforced	canonical postfix derivation history and exact node occurrence authority
 ConstitutiveCircularity.TheoryBridge.SlotAuthorization	THEORYBRIDGE	enforced	positive decidable equality authorization for derivation slots
 ConstitutiveCircularity.TheoryBridge.Runtime	THEORYBRIDGE	enforced	canonical generated-history runtime view of a derivation history
@@ -672,4 +674,5 @@ ConstitutiveCircularity.Examples.Latent.FiniteContract	EXAMPLE	enforced	finite n
 ConstitutiveCircularity.Examples.Latent.FiniteRefinements	EXAMPLE	enforced	reduced and enriched latent refinements with directional dynamic transport
 ConstitutiveCircularity.Examples.Latent.FiniteObstructions	EXAMPLE	enforced	model-input collision and proof-relevant admission obstructions
 ConstitutiveCircularity.Examples.Latent.FiniteAlignment	EXAMPLE	enforced	finite exact-alignment executions, transformation preservation, exhaustive receipts and proof-relevant obstruction
+ConstitutiveCircularity.Examples.Latent.FiniteConstitutivePersistence	EXAMPLE	enforced	finite directed persistence, aligned reverse obstruction and positive admission-sensitive instance
 ConstitutiveCircularity.Examples.Latent	EXAMPLE	enforced	public finite constitutive latent example

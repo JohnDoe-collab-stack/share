@@ -65,6 +65,16 @@ EXPECTED_FOUNDATION_DOCUMENTS = {
     "foundation.md",
 }
 ALLOWED_EXAMPLE_ROOT = "ConstitutiveCircularity.Examples.Latent"
+EXPECTED_COMMON_FAILURES = {
+    "Tests/Common/ExpectedFailure/"
+    "BareClosureObstructionCannotSupplyProducedBoundaryAttempt.lean.fail",
+    "Tests/Common/ExpectedFailure/"
+    "StoredPassageCannotMasqueradeAsProducedHistory.lean.fail",
+    "Tests/Common/ExpectedFailure/"
+    "ProducedBoundaryAttemptCannotBeForged.lean.fail",
+    "Tests/Common/ExpectedFailure/"
+    "StoredBoundaryAttemptCannotReachProducedRejection.lean.fail",
+}
 
 
 class ScopeError(ValueError):
@@ -188,8 +198,9 @@ def check_expected_failures(
     for path in fixtures:
         relative = path.relative_to(ROOT).as_posix()
         require(
-            relative.startswith("Tests/Godel/ExpectedFailure/"),
-            f"expected-failure fixture outside Gödel scope: {relative}",
+            relative.startswith("Tests/Godel/ExpectedFailure/") or
+            relative in EXPECTED_COMMON_FAILURES,
+            f"expected-failure fixture outside public scope: {relative}",
         )
         dependencies = imports(path.read_text(encoding="utf-8-sig"))
         local_dependencies: list[str] = []

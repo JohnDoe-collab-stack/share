@@ -10,11 +10,16 @@ remains outside the strict scope of this publication.
 The present text has a stricter scope. It describes only:
 
 - the behavioral contract that constitutes distinctions;
-- exact and minimal behavioral memory;
+- exact and minimal behavioral memory when a presentation of future classes
+  and a compatible exact presentation of admissions are supplied;
 - the latent representation as a computational refinement of that memory;
 - the positive scope of reachable latent states;
 - observational and dynamic factorizations;
+- the connection to generic reconstructive authority and effective quotient
+  presentations;
 - faithful transformations and dynamic morphisms;
+- constitutive persistence of memory along actually produced histories of
+  dynamic morphisms;
 - constructive finite closure when a finite carrier is provided;
 - the generic connection to productions and grouping;
 - the consequences of this architecture for geometry and localization.
@@ -23,6 +28,12 @@ It fixes no network, loss function, weights, dataset, executable, or training
 protocol. A concrete realization comes downstream and must provide the
 resources required by the generic interfaces; it does not constitute the
 theory.
+
+The existence of exact and minimal memory is not derived from an arbitrary
+contract. It positively requires two compatible resources: a behavioral
+presentation of future classes and an exact presentation of admission types.
+The kernel determines what follows when these resources exist; it does not
+claim to manufacture them for every contract.
 
 Statements presented as implemented refer to the Lean modules of the common
 kernel. Geometric and categorical readings that go beyond these types are
@@ -40,8 +51,10 @@ predictive, stable, geometrically regular, or learned. Its authority comes
 from an independent contract that determines what finite continuations make
 observable.
 
-The contract first constitutes a behavioral memory. The latent representation
-then comes as a computational refinement of that memory.
+When a presentation of future classes and a compatible exact presentation of
+admissions are supplied, they constitute exact and minimal behavioral memory.
+The latent representation then comes as a computational refinement of that
+memory.
 
 The raw latent representation may:
 
@@ -106,6 +119,9 @@ future contract
 → latent refinement
 → rollout exactness
 → faithful transformations
+→ dynamic morphisms
+→ produced histories
+→ constitutive persistence
 → optional finite closure
 ```
 
@@ -739,6 +755,80 @@ The theory therefore distinguishes:
 The latter is stronger and must not be required when only contractual
 faithfulness is needed.
 
+### 17.1 Constitutive persistence of contractual determination
+
+Dynamic transformations now have an explicit action in the foundation of
+directed identity. The module
+[ConstitutivePersistence](../../ConstitutiveCircularity/Latent/ConstitutivePersistence.lean)
+takes heterogeneous latent nodes as states, `DynamicTransformation` values as
+generators, and their ordered finite histories as passages.
+
+A realization is indexed by the behavioral memory it realizes and preserves
+three data in their constitutive order: the latent state, its
+`ReachableLatent` witness in `Type`, and then the exactness of its abstraction.
+The action of one step calculates the target through the supplied
+transformation, transports reachability through `faithful.reachable`, and
+preserves memory by consuming `faithful.contract_exact`. The action of a
+history repeats this production; it chooses no independent target
+representative.
+
+Persistence is the following positive datum:
+
+```text
+source realization of one memory
++ produced history of dynamic transformations
++ target calculated by the action of that history
++ exact equality between this action and the target
+```
+
+Seeds and rollouts calculated by the target dynamics are then connected to
+this target by `seed_target_exact` and `run_from_source_exact`. Generic
+composition consumes the intermediate realization produced by the first
+passage. `composedConstitutiveLatentPersistence_passage_exact` and
+`composedConstitutiveLatentPersistence_carry_append` establish canonical
+agreement with `History.append`. The stronger theorem
+`composedConstitutiveLatentPersistence_target_exact` receives explicit
+intermediate and terminal realizations together with the two persistences; it
+consumes both `targetExact` fields and both passage equations to reach the
+supplied target. No step is erased and no target is recalculated in place of
+the one received.
+
+A `PersistentLatentRunTarget` receives a target realization, the persistence
+claimed to produce it, and the equality between its passage and the expected
+dynamic step. Its theorem `target_run_exact` first consumes
+`persistence.targetExact`, then `passageExact`, before using
+`run_from_source_exact`. An arbitrary target in the correct fiber therefore
+cannot replace the rollout that was actually produced.
+
+The terminal module
+[ConstitutivePersistenceAlignment](../../ConstitutiveCircularity/Latent/ConstitutivePersistenceAlignment.lean)
+connects this production to future and admission separators. It receives two
+`PersistentLatentRunTarget` values, obtains their target rollouts by consuming
+their persistences and exact passages, and only then applies the existing
+separation theorems. Two separated contractual memories therefore cannot
+share the certified targets of those produced passages.
+
+This boundary remains exactly relative to memory. The finite instance keeps
+as a positive result the possible collapse of hidden phases inside one fiber,
+while separating distinct fibers. It also rejects the aligned reverse dynamic
+passage. More generally, a history containing a generating step cannot be
+contracted into the empty history by concatenation: persistence is directed,
+with no added symmetry.
+
+The levels are now formally distinguished:
+
+| Level | Preserved resource |
+| --- | --- |
+| coexistence | two realizations only |
+| faithfulness | common contractual memory |
+| strict dynamics | seed, prediction, and rollout computations |
+| history | order and provenance of produced steps |
+| persistence | target actually calculated for the same determination |
+| boundary | impossibility of identifying separated determinations |
+
+This connection instantiates no learned model. It supplies the autonomous
+interface that such an instance must realize positively.
+
 ## 18. Constructive finite closure
 
 The general theory does not require the latent carrier to be finite. When a
@@ -998,6 +1088,8 @@ The specific contribution sought lies in their constructive articulation:
 - observational and then dynamic factorization;
 - equivalences and projections constructed from positive representatives;
 - faithful transformations and dynamic morphisms;
+- dynamic histories, persistence of determination, and boundaries on produced
+  targets;
 - executed finite closure;
 - operational provenance consumed through to separation;
 - necessity of distinctions through every faithful transformation.
@@ -1007,7 +1099,8 @@ conclusion to a classical result.
 
 ## 23. Implemented formal architecture
 
-The common kernel contains thirty-three `Latent` modules. Their principal
+The common kernel now contains forty-three `Latent` modules, to which the
+connection adds two generic upstream `Continuation` modules. Their principal
 order is:
 
 ```text
@@ -1015,19 +1108,23 @@ BehavioralPresentation
 Coverage
 AdmissionPresentation
 CoveredExactMemory
+EffectiveRealizationQuotient
 Reachability
 BehavioralMinimality
+FoundationAdapter
 MemoryImage
 Refinement
 ReachableRepresentation
 ModelInputSufficiency
 CoveredContractMemory
+EffectiveBehavioralQuotient
 Rollout
 DirectHorizon
 ContractMemoryEquivalenceOnImage
 ContractMemoryProjectionOnImage
 ContractMemoryEquivalence
 ContractMemoryProjection
+FoundationCompatibility
 EquivalentContractAbstraction
 ProjectedContractAbstraction
 CoveredContractMemoryProjectionAdapter
@@ -1036,14 +1133,20 @@ Transformation
 TransformationAlgebra
 DynamicTransformation
 TransformationNecessity
+AlignmentTransformation
+ConstitutivePersistence
+ConstitutivePersistenceAlignment
+ContractAlignment
 ObservationalFactorization
 DynamicFactorization
+FoundationCompatibilityOnImage
 FiniteBehaviorKey
 FiniteCarrier
 FiniteCarrierAdapter
 FiniteModelInputs
 FiniteClosure
 FiniteCertificate
+FiniteAlignmentCertificate
 ```
 
 This list is a linearization of the partial graph, not a claim that every
@@ -1056,6 +1159,13 @@ The principal owners are:
 | positive coverage | `Latent.Coverage` |
 | reachable scope | `Latent.Reachability` |
 | minimal realization | `Latent.BehavioralMinimality` |
+| generic fiber relation | `Continuation.EffectiveProjectionQuotient` |
+| exact historical adapter | `Continuation.Reconstruction.HistoricalExactnessAdapter` |
+| effective presentation of a covered memory | `Latent.EffectiveRealizationQuotient` |
+| effective behavioral presentation | `Latent.EffectiveBehavioralQuotient` |
+| reconstructive sufficiency | `Latent.FoundationAdapter` |
+| global agreement with factorizations | `Latent.FoundationCompatibility` |
+| agreement strictly on the image | `Latent.FoundationCompatibilityOnImage` |
 | covered image of a memory | `Latent.MemoryImage` |
 | semiconjugacy | `Latent.Refinement` |
 | rollout exactness | `Latent.Rollout` |
@@ -1067,6 +1177,8 @@ The principal owners are:
 | transformation algebra | `Latent.TransformationAlgebra` |
 | strict dynamic morphism | `Latent.DynamicTransformation` |
 | necessity of distinctions | `Latent.TransformationNecessity` |
+| persistence along produced histories | `Latent.ConstitutivePersistence` |
+| connection from persistences to separators | `Latent.ConstitutivePersistenceAlignment` |
 | observational factorization | `Latent.ObservationalFactorization` |
 | dynamic factorization | `Latent.DynamicFactorization` |
 | finite closure | `Latent.FiniteClosure` |
@@ -1077,6 +1189,10 @@ boundaries, and public aggregator. Their direct import order follows the
 constitutive graph.
 
 ## 24. What the theory asserts
+
+Results that use exact and behaviorally minimal memory are conditional on the
+compatible construction of a `BehavioralPresentation` and an
+`AdmissionPresentation`.
 
 The formalized kernel establishes in particular:
 
@@ -1095,8 +1211,19 @@ The formalized kernel establishes in particular:
 13. identity and composition of faithful transformations;
 14. strict transport of inputs, seeds, predictions, and rollouts by dynamic
     morphisms;
-15. constructive computation of the finite reachable closure;
-16. exact duplicate-free enumeration of the `Z × I` transitions.
+15. persistence of contractual memory along every finite history of produced
+    dynamic morphisms;
+16. exactness of the persisted target and its separation by future or
+    admission boundaries;
+17. constructive computation of the finite reachable closure;
+18. exact duplicate-free enumeration of the `Z × I` transitions;
+19. effective presentation of the fibers of every globally covered
+    realization from one positively constructed section;
+20. bidirectional agreement between positive behavioral fiber and equivalence
+    of all futures;
+21. canonical descent and pointwise uniqueness of invariant maps;
+22. agreement of that descent with the existing latent equivalences and
+    projections, globally or on their exact image.
 
 ## 25. What the theory does not assert
 
@@ -1123,6 +1250,8 @@ common theory and its possible realizations.
 
 A realization of the theory satisfies the common kernel when:
 
+- a presentation of future classes is positively supplied;
+- a compatible exact presentation of admission types is positively supplied;
 - `q` is an `ExactRealization`;
 - the fibers of `q` are exactly the future-equivalence classes;
 - admissions are transported by `ExactTypeTransport`;
@@ -1135,9 +1264,20 @@ A realization of the theory satisfies the common kernel when:
 - every finite rollout is exact;
 - memory equivalences or projections are constructed from positive
   representatives;
+- every global effective presentation consumes a positively constructed
+  section, while an on-image result preserves its witness;
+- every admissible identification consumes a `RepresentationSufficient` and
+  preserves exact transports of the `Allow` types;
+- every factorization of an invariant map consumes the common presentation
+  and its pointwise uniqueness without reconstructing representatives;
 - every faithful transformation preserves the common contractual abstraction;
 - every claimed dynamic morphism transports inputs and commutes with the
   produced computations;
+- every claimed persistence preserves the produced history, transports the
+  reachability witness, and calculates its target realization exactly;
+- every boundary on two persisted targets receives two
+  `PersistentLatentRunTarget` values and consumes both their `targetExact` and
+  `passageExact` fields before applying the corresponding separator;
 - every dynamic factorization has its `SignatureDynamics`;
 - every claimed finite closure is sound, complete, stable, duplicate-free,
   and constructively terminated;
@@ -1153,10 +1293,12 @@ The constitutive theory of latent representation is autonomous with respect
 to any particular family of models.
 
 It starts from a contract that produces continuations, outcomes, and
-separators. It then constructs a behavioral memory whose fibers are the
-future-equivalence classes. The latent representation comes as a computational
-refinement above that memory; its dynamics is exact after abstraction
-throughout its reachable scope.
+separators. When a presentation of future classes and a compatible exact
+presentation of admissions are positively supplied, they constitute a
+behavioral memory whose fibers are exactly the future-equivalence classes.
+The latent representation comes as a computational refinement above that
+memory; its dynamics is exact after abstraction throughout its reachable
+scope.
 
 Coordinate changes, internal details, and latent geometries remain free
 within fibers. Separation between fibers is necessary. Faithful
@@ -1169,10 +1311,15 @@ The final constitutive order is:
 contract
 → observable finite behavior
 → separators
+→ behavioral presentation
+→ compatible exact presentation of admissions
 → exact and minimal memory
+→ effective presentation and reconstructive authority
 → reachable latent representation
 → abstraction and rollout
 → faithful transformations
+→ dynamic morphisms and produced histories
+→ constitutive persistence of determination
 → optional geometry or localization
 ```
 

@@ -1,0 +1,19 @@
+import ConstitutiveCircularity.Interpretation.CircularConstitutiveIdentity
+
+open StrongPerimetralTurning
+open StrongPerimetralTurning.CircularConstitutiveIdentityCertificate
+
+example
+    {P : CircularPresentation}
+    (certificate : CircularConstitutiveIdentityCertificate P)
+    {history : RootedGeneratedHistory P}
+    {interpretation : FinalClosureInterpretation P history}
+    (transported : ClosureObstructionAt interpretation.boundary.target
+      P.positiveClosureObstruction)
+    (attempt : BilateralClosureAttemptAt interpretation) :=
+  FinalBoundaryClosurePersistence.producedAttempt
+    (certificate := certificate) transported attempt
+
+/- AXIOM_AUDIT_BEGIN -/
+#print axioms StrongPerimetralTurning.CircularConstitutiveIdentityCertificate.FinalBoundaryClosurePersistence.producedAttempt
+/- AXIOM_AUDIT_END -/

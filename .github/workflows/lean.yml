@@ -41,6 +41,10 @@ jobs:
           python3 -B scripts/check-public-scope.py
           python3 -B scripts/check-constructive-source.py --self-test
           python3 -B scripts/check-constructive-source.py
+          python3 -B scripts/check-latent-constitutive-persistence.py --self-test
+          python3 -B scripts/check-latent-constitutive-persistence.py
+          python3 -B scripts/check-circular-persistence-consumption.py --self-test
+          python3 -B scripts/check-circular-persistence-consumption.py
 
       - name: Check constitutive dependency order
         shell: bash
