@@ -260,6 +260,27 @@ structure RawJunctionWithSeparatedEndpoints
   junction : FinalJunctionCompatibility P
   separated : P.leftEndpoint ≠ P.rightEndpoint
 
+namespace CircularPresentation
+
+/-- The terminal junction is positively present while the endpoint
+identification remains rejected by the closure interface. -/
+def junctionWithSeparatedEndpoints
+    (P : CircularPresentation) :
+    RawJunctionWithSeparatedEndpoints P :=
+  { junction := P.finalJunction
+    separated := P.endpointsSeparated }
+
+/-- Terminal compatibility cannot uniformly be consumed as endpoint
+identification inside the same circular presentation. -/
+def rejectFinalJunctionAsIdentification
+    (P : CircularPresentation)
+    (identify :
+      FinalJunctionCompatibility P →
+        P.leftEndpoint = P.rightEndpoint) : False :=
+  P.endpointsSeparated (identify P.finalJunction)
+
+end CircularPresentation
+
 end StrongPerimetralTurning
 
 /- AXIOM_AUDIT_BEGIN -/
@@ -277,4 +298,6 @@ end StrongPerimetralTurning
 #print axioms StrongPerimetralTurning.CircularPresentation.endpointsSeparated
 #print axioms StrongPerimetralTurning.FinalJunctionCompatibility
 #print axioms StrongPerimetralTurning.RawJunctionWithSeparatedEndpoints
+#print axioms StrongPerimetralTurning.CircularPresentation.junctionWithSeparatedEndpoints
+#print axioms StrongPerimetralTurning.CircularPresentation.rejectFinalJunctionAsIdentification
 /- AXIOM_AUDIT_END -/

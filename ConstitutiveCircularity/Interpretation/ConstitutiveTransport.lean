@@ -1,3 +1,4 @@
+import ConstitutiveCircularity.Foundation.ConstitutiveIdentity
 import ConstitutiveCircularity.Perimeter.Certificate
 
 /-!
@@ -5,8 +6,9 @@ import ConstitutiveCircularity.Perimeter.Certificate
 
 An algorithmic proof has as its result the exact transport of one and the same
 constitutive determination across distinct layers, while preserving their
-differences in status. Identity is the persistence of that determination
-through these transports, without erasing those differences.
+differences in status. Constitutive identity is the persistence of that same
+determination despite the change of layer, under the composed action of the
+passages actually produced.
 
 The constructive form of the result is:
 
@@ -89,6 +91,124 @@ def carryAlongHistory
       transport.carry step
         (transport.carryAlongHistory prior realization)
 
+@[simp] theorem carryAlongHistory_root
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    (state : Layer)
+    {determination : Determination}
+    (realization : At state determination) :
+    transport.carryAlongHistory
+        (.root : History Passage state state) realization = realization :=
+  rfl
+
+theorem carryAlongHistory_append
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source middle target : Layer}
+    {determination : Determination}
+    (first : History Passage source middle)
+    (second : History Passage middle target)
+    (realization : At source determination) :
+    transport.carryAlongHistory (History.append first second) realization =
+      transport.carryAlongHistory second
+        (transport.carryAlongHistory first realization) := by
+  induction second with
+  | root => rfl
+  | extend prior step inductionHypothesis =>
+      change
+        transport.carry step
+            (transport.carryAlongHistory
+              (History.append first prior) realization) =
+          transport.carry step
+            (transport.carryAlongHistory prior
+              (transport.carryAlongHistory first realization))
+      rw [inductionHypothesis]
+
+/-- Package the existing recursive transport as an action of histories. -/
+def toConstitutiveIdentityAction
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At) :
+    ConstitutiveIdentityAction
+      (History.constitutiveIdentitySystem Passage) Determination At :=
+  { carry := by
+      intro source target history determination realization
+      exact transport.carryAlongHistory history realization
+    carry_identity := by
+      intro state determination realization
+      rfl
+    carry_compose := by
+      intro source middle target first second determination realization
+      exact transport.carryAlongHistory_append first second realization }
+
+@[simp] theorem carryAlongHistory_single
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    {source target : Layer}
+    (step : Passage source target)
+    {determination : Determination}
+    (realization : At source determination) :
+    transport.carryAlongHistory (History.single step) realization =
+      transport.carry step realization :=
+  rfl
+
+/--
+Any history action agreeing with the elementary transport is pointwise equal
+to the recursively produced action.
+-/
+theorem carryAlongHistory_uniqueAt
+    {Layer : Type uLayer}
+    {Passage : Layer → Layer → Type uPassage}
+    {Determination : Type uDetermination}
+    {At : Layer → Determination → Type uRealization}
+    (transport :
+      ConstitutiveDeterminationTransport Passage Determination At)
+    (candidate :
+      ConstitutiveIdentityAction
+        (History.constitutiveIdentitySystem Passage) Determination At)
+    (onStepExact : {source target : Layer} →
+      (step : Passage source target) →
+      {determination : Determination} →
+      (realization : At source determination) →
+      candidate.carry (History.single step) realization =
+        transport.carry step realization)
+    {source target : Layer}
+    {determination : Determination}
+    (history : History Passage source target)
+    (realization : At source determination) :
+    candidate.carry history realization =
+      transport.carryAlongHistory history realization := by
+  induction history generalizing realization with
+  | root =>
+      exact candidate.carry_identity _ realization
+  | extend prior step inductionHypothesis =>
+      calc
+        candidate.carry (.extend prior step) realization =
+            candidate.carry (History.single step)
+              (candidate.carry prior realization) :=
+          candidate.carry_compose prior (History.single step) realization
+        _ = transport.carry step (candidate.carry prior realization) :=
+          onStepExact step (candidate.carry prior realization)
+        _ = transport.carry step
+              (transport.carryAlongHistory prior realization) := by
+          rw [inductionHypothesis realization]
+        _ = transport.carryAlongHistory (.extend prior step) realization := rfl
+
 end ConstitutiveDeterminationTransport
 
 /-! ## Two determinations already carried by generated steps -/
@@ -127,6 +247,22 @@ def historicalOriginTransport
   { carry := by
       intro source target step origin record
       exact preserveHistoricalProvenanceAlongStep step record }
+
+def closureObstructionIdentityAction
+    (P : CircularPresentation) :
+    ConstitutiveIdentityAction
+      (History.constitutiveIdentitySystem (@GeneratedStep P))
+      (PositiveClosureObstruction P)
+      (@ClosureObstructionAt P) :=
+  (closureObstructionTransport P).toConstitutiveIdentityAction
+
+def historicalOriginIdentityAction
+    (P : CircularPresentation) :
+    ConstitutiveIdentityAction
+      (History.constitutiveIdentitySystem (@GeneratedStep P))
+      (PositiveConstitution P)
+      (@HistoricalOriginAt P) :=
+  (historicalOriginTransport P).toConstitutiveIdentityAction
 
 /-! ## Productive one-step results -/
 
@@ -382,10 +518,17 @@ end StrongPerimetralTurning
 /- AXIOM_AUDIT_BEGIN -/
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport
 #print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_root
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_append
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.toConstitutiveIdentityAction
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_single
+#print axioms StrongPerimetralTurning.ConstitutiveDeterminationTransport.carryAlongHistory_uniqueAt
 #print axioms StrongPerimetralTurning.ClosureObstructionAt
 #print axioms StrongPerimetralTurning.HistoricalOriginAt
 #print axioms StrongPerimetralTurning.closureObstructionTransport
 #print axioms StrongPerimetralTurning.historicalOriginTransport
+#print axioms StrongPerimetralTurning.closureObstructionIdentityAction
+#print axioms StrongPerimetralTurning.historicalOriginIdentityAction
 #print axioms StrongPerimetralTurning.generateWithClosureObstruction
 #print axioms StrongPerimetralTurning.generateWithHistoricalOrigin
 #print axioms StrongPerimetralTurning.closureObstructionAlongHistory

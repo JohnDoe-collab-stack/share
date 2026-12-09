@@ -322,6 +322,23 @@ Une `CircularPresentation` constitue :
 - la contraction des pôles produite par toute boucle totale ;
 - le rejet de la contraction des pôles.
 
+Ces données séparent trois interfaces : la spine relationnelle, la jonction
+terminale compatible et la fermeture des endpoints. Le témoin canonique
+`junctionWithSeparatedEndpoints` conserve ensemble la jonction terminale et
+la séparation des endpoints. Leur non-substitution est explicite :
+
+```text
+rejectFinalJunctionAsIdentification P :
+  (FinalJunctionCompatibility P →
+    P.leftEndpoint = P.rightEndpoint) → Empty
+```
+
+La compatibilité terminale ne peut donc pas être consommée uniformément comme
+identification des endpoints dans la même présentation. Ce résultat ne
+redéfinit pas l'égalité. Il expose le point exact où une identification
+fermante produirait une boucle totale, contracterait la différence initiale et
+serait rejetée.
+
 La réalisation exacte quantifie ensuite structurellement les rôles et les
 occurrences. Pour une continuation positive portant un `CircularRefinement`,
 le champ `realizesFinal` fournit une `BilateralClosureAttemptAt`. Cette
@@ -334,6 +351,20 @@ transportée, puis fournit les deux readouts de rejet qui consomment ce raccord.
 La présentation, la réalisation exacte, le raffinement et la tentative
 bilatérale forment donc quatre étapes distinctes de la chaîne circulaire.
 
+La classification exacte obtenue est internalisée comme un système d'identité
+basé. Pour toute histoire engendrée `H`, le noyau construit :
+
+```text
+ExactSortTransport
+  (perimeterDeployment P = H)
+  (ConstitutedCircularRefinement P H)
+```
+
+avec des applications explicites dans les deux sens et leurs deux lois
+d'aller-retour. Le reçu constitué d'admission circulaire est donc exactement
+la fibre d'identité au déploiement canonique du périmètre ; le type brut
+`CircularRefinement` continue de conserver ses données de preuve plus riches.
+
 ### C19 — Persistance d'une détermination
 
 Un passage produit transporte la même détermination indexante vers une couche
@@ -341,8 +372,32 @@ nouvelle. La détermination persiste, tandis que les témoins propres à chaque
 couche se renouvellent. Le noyau commun fournit l'interface générique
 `ConstitutiveDeterminationTransport`. Sa réalisation actuellement établie
 transporte l'obstruction de fermeture et l'origine historique le long des pas
-périmétraux produits. Toute extension de ce statut à l'ensemble des couches
-productives demande une réalisation propre à ces passages.
+périmétraux produits.
+
+La définition canonique est donc : **l'identité constitutive est la
+persistance de la même détermination malgré le changement de couche, sous
+l'action composée des passages effectivement produits.** Les couches source
+et cible restent distinctes ; c'est la détermination qui demeure identique,
+et non les couches.
+
+Ces passages forment en outre un `ConstitutiveIdentitySystem` dirigé : ils ont
+une identité, une composition, les deux unités et l'associativité. Les
+histoires sont le système libre engendré par les pas produits. Toute
+interprétation des pas se prolonge canoniquement aux histoires, et ce
+prolongement est ponctuellement unique. L'action sur une détermination possède
+ses lois réflexive et composée ; elle est elle aussi l'unique prolongement
+ponctuel de l'action élémentaire.
+
+Dans la présentation circulaire, le certificat terminal conserve ensemble les
+actions sur l'obstruction et la provenance, l'alignement fini des occurrences,
+la jonction terminale positive et la séparation des endpoints. La même
+frontière rejette toute fonction qui transformerait uniformément cette
+jonction en égalité des endpoints.
+
+Cette identité constitutive reste distincte de l'égalité interne, de
+l'identité basée de `BasedIdentitySystem`, de l'identification contractuelle
+et de l'égalité observationnelle. Toute extension de ce statut à l'ensemble
+des couches productives demande une réalisation propre à leurs passages.
 
 ### C20 — Spécification et interprétation
 
@@ -843,7 +898,7 @@ reconstructif. Elle ne décrit plus à elle seule la couverture actuelle.
 | nécessité représentationnelle dirigée | établi | `Continuation` |
 | frontières et régimes obstrués | établi | `Segmented` |
 | circularité constitutive conditionnelle | établi | `Perimeter` |
-| interface de transport d'une détermination | établie ; réalisation périmétrale établie | `Interpretation` |
+| identité constitutive dirigée et transport d'une détermination | établis ; lois, propriétés universelles ponctuelles et certificat circulaire établis | `Foundation`, `Interpretation` |
 | mesures quantitatives aval | établi | `Measure` |
 | syntaxe réifiée, contextes et jugements | établi pour la classe finitaire `K₀` | `Theory/Core`, `Theory/Contextual` |
 | substitution et métathéorie interne | établi pour `K₀` | `Theory/Contextual` |
@@ -902,7 +957,7 @@ reconstructif. Elle ne décrit plus à elle seule la couverture actuelle.
 | C16 | `Segmented/ResidualRole.lean`, `Segmented/ResidualBoundary.lean` | détermination et unicité du résidu sous hypothèses explicites |
 | C17 | `Segmented/Regime.lean`, `Segmented/ResidualCoupling.lean` | classification et exclusion du même régime |
 | C18 | `Perimeter/Presentation.lean`, `Perimeter/ExactPerimeter.lean`, `Perimeter/CircularRefinement.lean`, `Perimeter/BilateralClosure.lean` | quatre étapes distinctes de la circularité constituée |
-| C19 | `Interpretation/ConstitutiveTransport.lean` | interface générique et réalisation périmétrale actuelle |
+| C19 | `Foundation/ConstitutiveIdentity.lean`, `Interpretation/ConstitutiveTransport.lean`, `Interpretation/CircularConstitutiveIdentity.lean` | système dirigé libre, action unique sur les déterminations et frontière circulaire |
 | C20 | `Semantics/OperationalImage.lean`, `Specification/Circular.lean`, `Specification/Correspondence.lean`, `Interpretation/RegimeExit.lean` | statuts sémantiques et interprétatifs séparés |
 | C21 | `Measure/` | lectures quantitatives aval |
 | C22 | `ConstitutiveCircularity.lean`, graphe d'imports commun | surface publique et stratification descendante |
