@@ -1,6 +1,21 @@
 # Exactness, completeness, totalization, and bilateral production obstructions
 
+[Home](../README.md) · [Version française](exactitude-completude-totalisation.fr.md)
+
 ## Introduction
+
+Two authorized executions reach the same operational target. Can that
+target serve as shared memory while preserving everything the contract
+requires us to observe? In the Gödel instance, the answer turns on the
+difference between **producing a true sentence** and **producing a proof of
+that sentence in the theory that generated it**.
+
+We ask this question at three scales, starting with
+[grouping and terminal separation](#grouping-and-terminal-separation),
+then following the [progression of theories](#theory-progression) and
+examining [exact memory for the progression](#exact-memory-for-the-progression).
+The theory of formation first specifies which conversions each construction
+can use.
 
 An exact correspondence may be reciprocal without both directions of its
 constitution having the same origin. Likewise, a totalization may allow the
@@ -23,9 +38,9 @@ produces no reverse formation edge.
 The complete and incomplete regimes provide two opposite realizations of this
 same structure. In the complete regime, soundness and completeness constitute
 the two directions of correspondence and thereby make totalization possible.
-In the incomplete regime, the executed Gödel witness together with the exact
-negation contract constitutes the truth of the sentence, the unprovability of
-that sentence, and the unprovability of its negation. Any function purporting
+In the incomplete regime, the Gödel execution supplies the truth of G
+and its unprovability. The exact negation contract then allows us to
+certify the unprovability of its negation. Any function purporting
 to produce the opposite proof from either obstruction positively computes
 `Empty`.
 
@@ -64,8 +79,43 @@ The following must also be distinguished:
 - T ⊨ₜ φ: φ is true in every model of T;
 - ℕ ⊨ φ: φ is true in the standard model of the natural numbers.
 
-Classical completeness concerns the first regime. Arithmetical incompleteness
-concerns the second.
+Classical completeness concerns the first regime. In the arithmetic
+instance studied here, the truth of G has the second meaning.
+
+### The three poles in the construction of G
+
+The [foundations of Share](../foundation.md) distinguish three
+responsibilities within a single construction.
+
+| Architectural pole | What to follow in the instance |
+| --- | --- |
+| Syntax and explicit execution | Diagonalization and self-application produce G. The history retains the executed steps. |
+| Identity and admissibility | The interpretation specifies the meaning of truth. The contract specifies authorized actions, `Allow` witnesses, and the readouts to preserve. |
+| Certification at each stratum | The fixed point relates the produced sentence to the assertion of its own unprovability. Operational certification then establishes which distinctions every exact memory must preserve. |
+
+In [the witness construction](../ConstitutiveCircularity/Instances/Godel/Diagonal.lean#L219-L242),
+`certifyExecutedGodelWitness` takes the production, establishes the fixed
+point, derives unprovability using soundness, and then uses that
+unprovability to construct the truth witness. Both results concern the
+sentence of the received production. The
+[effective system for Heyting arithmetic](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/Godel.lean#L481-L511)
+supplies the coding operations, checkers, and interpretation.
+
+The word *pole* also has a local use for the two endpoints of a
+correspondence. Here, `Truth(G)` and `Proof(G)` are the two readouts under
+study. The three historical roles of production, certification, and
+continuation specify requirements that occurrences must realize. Pairwise
+distinctness applies to the occurrences in that particular history.
+
+### Scope of the comparison with Gödel
+
+The [first incompleteness theorem](https://plato.stanford.edu/entries/goedel-incompleteness/)
+concerns the ability to prove or refute a sentence within a fixed system.
+The original 1931 proof uses ω-consistency to rule out a proof of the
+negation. The instance here uses soundness in the standard model and exact
+negation. The memory results ask a further question about which
+representations preserve the observations of a given contract. Their scope
+therefore depends on that contract.
 
 ## Central thesis and contribution
 
@@ -546,6 +596,161 @@ dependencies.
 This result does not refute classical completeness. The calculi and semantic
 regimes are different.
 
+## Grouping and terminal separation
+
+### What converges
+
+Fix a Gödel execution and the sentence G it produces. The
+[closure contract](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L58-L74)
+assigns each source a readout that is itself a type. On the left, an
+inhabitant of `Truth(G)` witnesses the truth of G. On the right, an
+inhabitant of `Proof(G)` would be an internal proof of G. Both readouts
+concern the same sentence in the same regime.
+
+In the initial state, the additional depth is zero and both sides authorize
+the request `close`. The construction
+[`godelOperationalGroupingWithoutRead`](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L590-L603)
+obtains both authorizations, executes both steps, and retains their
+witnesses. The operational projection keeps the side during the active
+phase and drops it in the terminal phase. We can now compare the two
+executions point by point.
+
+| Data | Semantic side | Syntactic side |
+| --- | --- | --- |
+| Source | `semanticSource` | `syntacticSource` |
+| Executed trace | `[close]` | `[close]` |
+| Events | Same sequence | Same sequence |
+| Target in reduced memory | Same target | Same target |
+| Terminal readout before projection | `Truth(G)` | `Proof(G)` |
+
+The [operational realization](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L199-L253)
+transports `Allow` witnesses in both directions with round-trip laws.
+It also preserves `next` and `event`. Its reduced readout is constant.
+These laws alone do not supply `read_exact`.
+
+### Why the common target is insufficient
+
+Suppose only that shared memory could carry a witness of the left readout
+to the right readout. This is the condition expressed by
+[`DirectedTerminalReadoutPreservation`](../ConstitutiveCircularity/Continuation/ReadoutCorrespondence.lean#L12-L41).
+Map the left witness into the readout of its memory, transport it along
+the equality of memories, then map it back to the right readout.
+No reverse conversion is required.
+
+This would give `Truth(G) → Proof(G)`. Applying it to `trueWitness` would
+produce a proof of G that `unprovable` would send to `Empty`. This is the
+computation in
+[`rejectGodelComputedGroupingToEmpty`](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L617-L636).
+The obstruction already applies to this directed transport. The operational
+convergence still holds.
+
+An obligation follows for **every** exact realization of the closure
+contract. The [terminal separator](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L643-L705)
+uses both executions retained in the grouping. After the nonempty trace
+`[close]`, the additional experiment `[]` suffices. Without taking another
+step, we observe two distinct types. Equality between them would transport
+the truth witness to a proof of G.
+
+Thus the operational projection sends the two terminals L and R to the
+same target, while every exact projection for the contract sends them to
+distinct memories. If the latter projection factored through the common
+target alone, it would take the same value on L and R. This proves the
+claimed failure of factorization.
+
+The [Heyting arithmetic instance](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/OperationalClosure.lean#L39-L61)
+makes the scope precise. Even replacing the constant readout with an
+arbitrary one cannot make the computed projection exact. The
+[identity realization](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L151-L165)
+retains the sources and satisfies the contract.
+
+### How the proof uses generic grouping
+
+The [transport of occurrences](../ConstitutiveCircularity/Instances/Godel/OperationalPerimetralBridge.lean#L112-L162)
+relates the operational and perimetral histories while preserving the order
+of production, certification, and continuation. Then
+[`executedGroupingOfStored`](../ConstitutiveCircularity/Instances/Godel/PerimetralRuntimeGroupingInstance.lean#L268-L292)
+retains both productions in a single operational image.
+For each production,
+[`contractSemanticsOfStored`](../ConstitutiveCircularity/Instances/Godel/PerimetralRuntimeGroupingInstance.lean#L398-L431)
+recovers the trace, events, and execution of the corresponding branch. The
+[separation theorem](../ConstitutiveCircularity/Instances/Godel/PerimetralRuntimeGroupingInstance.lean#L623-L636)
+applies [generic representational necessity](../ConstitutiveCircularity/Continuation/ProducedGroupingSeparation.lean#L184-L211)
+to those occurrences.
+
+The choice of contract matters. The [constant-readout test](../Tests/Godel/GodelOperationalClosureRegression.lean#L9-L49)
+constructs an exact realization on `Unit` for another contract, together
+with an executed grouping from two distinct origins. A common target can
+therefore suffice when the required observations permit it.
+
+## Theory progression
+
+How can the construction continue when truth cannot be converted into a
+proof in the current theory? The [local contract](../ConstitutiveCircularity/Instances/Godel/OperationalClosure.lean#L344-L358)
+authorizes no further requests after `close`. Progression operates at a
+different scale by extending the theory itself.
+
+Fix an initial stage of type `SoundGodelTheoryStage`. Write Tₙ for the theory
+reached after n extensions and Gₙ for the sentence produced at that depth. The
+[progression step](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgression.lean#L40-L112)
+uses two pieces of data from the same execution.
+
+1. The sentence Gₙ becomes the newest axiom of Tₙ₊₁. That axiom occurrence
+   supplies a checked proof of Gₙ in Tₙ₊₁.
+2. The truth witness for Gₙ establishes the soundness of this extension.
+   The Gödel execution on the extended theory then produces Gₙ₊₁.
+
+The proof of Gₙ belongs to the extended theory. Its unprovability in Tₙ
+still holds. Since proofs carry forward to extensions, every later stage
+proves Gₙ. Its own sentence is unprovable there. This difference establishes
+that [distinct depths produce distinct sentences](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L46-L84).
+
+The construction supplies a trace at any requested finite depth. Each stage
+retains the grouping of its own execution. The theorem
+[`executedCommonRuntimeTrace_separatesTerminalStage`](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionCommonRuntime.lean#L236-L255)
+recovers separation at the reached stage from the data retained in the
+trace. There is no need to identify the contracts of successive stages.
+
+## Exact memory for the progression
+
+Separation at each stage alone does not force any single memory to have
+infinitely many states. To ask this further question, Share constructs
+[a single transversal contract](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L417-L477),
+`godelExecutedTerminalProgressionContract`. Its transition extends the
+received trace by one step and retains the selected side. Its readout pairs
+the sentence actually produced with the terminal readout on that side.
+
+**The proof uses two distinctions.** At different depths the sentences
+differ. At the same depth the separator derived from the retained grouping
+distinguishes the two sides. Hence the
+[readout on executed positions is injective](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L540-L588).
+The depth itself is absent from the readout.
+
+For every exact realization of this contract, `next_exact` relates iteration
+in reduced memory to projection of the source execution. Then `read_exact`
+forces equal memories to yield equal readouts. The
+[injectivity theorem](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L641-L695)
+therefore concerns the memory states actually reached.
+
+```text
+Nat × ClosurePole → Memory
+(depth, side) ↦ memory reached after that many steps from that side
+```
+
+Already at depths 0, 1, and 2, such a realization must distinguish six
+states. Across all depths, even one side supplies an injection of the
+natural numbers. The [impossibility theorem](../ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L697-L741)
+rules out any exact realization on a memory equipped with a
+[`FiniteMemoryPresentation`](../ConstitutiveCircularity/Continuation/FiniteMemoryPresentation.lean#L10-L21),
+with decidable equality and an exhaustive list without duplicates.
+The identity realization supplies an exact realization on the sources.
+
+The conclusion concerns this contract over all depths. It measures no
+physical cost and does not rule out finite memory for a bounded depth.
+The [progression tests](../Tests/Godel/GodelTheoryProgressionTransversalRegression.lean#L209-L269)
+isolate the role of the dynamics. Replacing the transition with the identity
+collapses depths 0 and 1. Resetting the side collapses the two sides after
+one step.
+
 ## Scope of the Formalization
 
 The autonomous branch constructs:
@@ -564,6 +769,11 @@ The autonomous branch constructs:
 - a scoped first-order syntax;
 - structures, evaluation, and Tarskian consequence;
 - a calculus of positive derivations.
+
+The autonomous Gödel branch also includes the Heyting arithmetic instance,
+executed grouping, terminal separation in every exact realization of the
+closure contract, and the obstruction to finite memory for the transversal
+progression contract.
 
 The external boundary contains, on the one hand, the rule-by-rule soundness
 proof for the autonomous calculus and, on the other, the pinned general
@@ -610,10 +820,13 @@ occurrences remain distinct. In the formation theory, no exact representation
 of the grammar can erase this order or bypass factorization through the
 upstream constituted correspondence.
 
-In the incomplete case, the terminal term of type `False` is obtained only
-after the affirmative route has produced the impossible decision and that
-decision has computed `Empty`. The terminal propositional result is therefore
-downstream of the positive constitution that gives it its content.
+On the affirmative admission route, the produced decision leads to
+`Empty`, from which `Empty.elim` derives the propositional result `False`.
+On the operational route, the computed convergence stands and the
+certificate forces every exact memory to preserve a distinction. At the
+next stage, the new theory can prove the earlier sentence and produces
+its own unprovable sentence. These results specify what can continue after
+an obstruction and what must remain distinct throughout that continuation.
 
 > **Constitution is therefore foundationally prior to totalization. This
 > priority has the demonstrated form of formation-theoretic constitutive

@@ -1,110 +1,111 @@
-# Constitutive Circularity — noyau public, théorie du latent et instance Gödel
+# Constitutive Circularity
 
-[![Compilation Lean et contrôles formels](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml)
+[![Lean 4.33.1](https://img.shields.io/badge/Lean-4.33.1-315F83)](lean-toolchain)
+[![Compilation et contrôles](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/JohnDoe-collab-stack/share/actions/workflows/lean.yml)
+**Français** · [English](README.md)
 
-Ce dépôt est le dépôt public de partage du projet
-`constitutive-circularity`. Il permet de partager une partie autonome et
-vérifiable du travail sans publier l’ensemble du dépôt de développement.
+**Une architecture constitutive pour les fondements des mathématiques, formalisée en Lean 4.**
 
-Dans son état actuel, ce dépôt partage le noyau, la couche générique, la
-théorie constitutive autonome du latent et de l’alignement exact, ainsi que
-notre travail formel autour de Gödel.
+[Résultats](#résultats-principaux) · [Documentation](#documentation-scientifique) · [Vérifier les preuves](#vérification-formelle)
 
-## Documentation scientifique sur Gödel
+## Vue d’ensemble
 
-- **[Lire le document en français : Exactitude, complétude et totalisation](docs/exactitude-completude-totalisation.fr.md)**
-- **[Read the English document: Exactness, completeness, and totalization](docs/exactness-completeness-totalization.en.md)**
+Constitutive Circularity étudie comment se forment les objets mathématiques,
+quelles distinctions une représentation doit conserver et comment certifier
+ces obligations. Share en publie le noyau constructif, la couche générique,
+la théorie du latent et l’instance de Gödel.
 
-## Fondation constitutive
+**Quand deux exécutions convergent, leur cible commune suffit-elle à
+restituer ce que le contrat exige ?**
 
-- **[Lire le document fondateur en français : Critères d’une fondation constitutive](fondation.md)**
-- **[Read the foundational document in English: Criteria for a Constitutive Foundation](foundation.md)**
+## Fondements
 
-## Théorie constitutive du latent et alignement exact
+L’architecture triadique de Share articule trois pôles interdépendants
+aux rôles irréductibles. L’exécution ne présuppose ni la prédictibilité
+ni une clôture finie fixée à l’avance.
 
-- **[Lire la théorie autonome du latent en français](docs/latent/theorie-constitutive-du-latent-autonome.fr.md)**
-- **[Read the standalone latent theory in English](docs/latent/constitutive-latent-theory-standalone.en.md)**
-- **[Lire le document d’alignement constitutif exact en français](docs/latent/alignement-constitutif-exact.fr.md)**
-- **[Read the exact constitutive alignment document in English](docs/latent/exact-constitutive-alignment.en.md)**
-- **[PDF français : théorie constitutive auditée du latent](docs/latent/theorie-constitutive-du-latent-auditee.pdf)**
-- **[PDF français : alignement constitutif exact](docs/latent/alignement-constitutif-exact.fr.pdf)**
-- **[PDF anglais : théorie constitutive auditée du latent](docs/latent/constitutive-latent-theory-audited.en.pdf)**
-- **[PDF anglais : alignement constitutif exact](docs/latent/exact-constitutive-alignment.en.pdf)**
+1. **Syntaxe et exécution explicite.** Les grammaires libres, les dérivations
+   et les transitions conservent l’histoire de formation, sans quotients de
+   type ni règles de réflexion d’égalité.
+2. **Identité et admissibilité.** Hors syntaxe, les transports réversibles,
+   la persistance dirigée, les congruences et les bisimulations
+   preuve-pertinentes précisent ce qui se conserve. Les contrats de
+   continuation et leurs familles fixent les observations et les témoins
+   d’autorisation `Allow`.
+3. **Certification par strate.** Les certificats relient dérivations et
+   exécutions à leur sémantique dans les modèles considérés. Ils établissent
+   aussi des obstructions, des séparations et des non-factorisations.
 
-L’exemple fini associé est publié sous
-`ConstitutiveCircularity.Examples.Latent`. Il construit deux raffinements
-latents réellement distincts d’un même contrat, distingue la fidélité
-comportementale de la commutation dynamique, expose les obstructions par
-collision d’entrée et par admissions proof-relevant, puis produit des reçus
-exhaustifs d’alignement fini.
+### Grouping et convergence sans quotients
 
-Le périmètre publié comprend exclusivement :
+Lorsque deux exécutions convergent, le [grouping](ConstitutiveCircularity/Grouping/Production.lean)
+conserve chaque origine et son témoin de production. L’égalité des cibles
+ne décide pas de l’identité des origines.
 
-- le noyau constructif et la couche générique de la théorie ;
-- la théorie constitutive autonome du latent, l’alignement exact et leur
-  exemple constructif fini ;
-- la théorie générique de l’exactitude, de la complétude productive et de la
-  totalisation ;
-- l’instance de Gödel, y compris l’instanciation en arithmétique de Heyting et
-  les obstructions bilatérales de production ;
-- le raccord classique de complétude du premier ordre strictement isolé ;
-- les tests, documents et contrôles nécessaires à ces résultats.
-
-## Résultat latent publié
-
-Un contrat de continuations détermine d’abord les distinctions
-comportementales et les admissions proof-relevant. Lorsque les présentations
-comportementales et d’admission requises sont fournies positivement, la
-théorie construit une mémoire contractuelle exacte et minimale. Un système
-latent est exactement aligné lorsque sa dynamique atteignable raffine cette
-mémoire : l’encodage et la prédiction commutent avec la projection
-contractuelle, les exécutions conservent leurs outcomes et leurs témoins
-d’admission, et les transformations fidèles ne peuvent fusionner les
-distinctions séparées par le contrat.
-
-La couche finie transforme ces obligations en certificat exhaustif sur toutes
-les paires latent-action atteignables. L’exemple publié réalise
-constructivement cette chaîne ; il ne constitue ni un benchmark statistique,
-ni une architecture apprise, ni un jeu de poids, de données ou
-d’entraînement.
-
-## Résultat central publié
-
-La contribution distingue trois niveaux : exactitude relationnelle,
-complétude productive et totalisation. La correspondance exacte est constituée
-avant la totalisation qui la consomme. Une lecture inverse peut retrouver le
-contenu de cette correspondance sans devenir rétroactivement sa source.
-
-Dans la grammaire positive formalisée, toute représentation exacte qui
-satisfait `formExact` conserve cette factorisation par la correspondance
-antérieure. Le cas complet réalise la totalisation ; le cas gödelien construit
-positivement l’obstruction lorsque la production requise est impossible.
-
-## Organisation
-
-```text
-ConstitutiveCircularity/Foundation        noyau positif et transports exacts
-ConstitutiveCircularity/...               couche générique
-ConstitutiveCircularity/Latent             théorie constitutive du latent et alignement
-ConstitutiveCircularity/Examples/Latent    réalisation constructive finie
-ConstitutiveCircularity/Instances/Godel   unique instance publiée
-CompletenessTotalization                  théorie générique de formation
-FirstOrderCompleteness                    langage autonome du cas complet
-case-studies/classical-first-order-completeness/adapter
-                                           frontière classique isolée
-Tests/Godel                               régressions de l’instance
+```mermaid
+flowchart TD
+    S["1 · Syntaxe et exécution"]
+    S --> A["Origine A et témoin A"]
+    S --> B["Origine B et témoin B"]
+    A --> G(["Grouping · Cible commune"])
+    B --> G
+    I["2 · Identité et admissibilité"]
+    G -->|Productions conservées| C["3 · Certification par strate"]
+    I -->|Contrat et autorisations| C
+    C -->|Projection exacte| M["Mémoire commune"]
+    C -->|Séparation certifiée| D["États mémoire distincts"]
+    classDef pole fill:#174664,stroke:#174664,color:#fff
+    classDef grouping fill:#FFE7AD,stroke:#996015,color:#392704
+    classDef dataNode fill:#EDF5F7,stroke:#548093,color:#153F51
+    class S,I,C pole
+    class A,B,M,D dataNode
+    class G grouping
 ```
 
-L’ordre des imports est l’ordre constitutif de la théorie. Le contrôle de
-portée refuse toute autre instance, tout import local manquant, tout cycle et
-toute inversion textuelle entre imports directs.
+La cible peut servir de mémoire commune lorsque la projection vers elle
+réalise exactement le contrat. Un [séparateur certifié](ConstitutiveCircularity/Continuation/ProducedGroupingSeparation.lean)
+oblige toute réalisation exacte à distinguer les deux terminaux. La mémoire
+ne peut alors dépendre de la seule cible commune.
 
-## Reproduction
+## Résultats principaux
 
-Lean est fixé par `lean-toolchain` et la dépendance Foundation par révision.
+| Domaine | Résultat et preuve Lean |
+| --- | --- |
+| Exactitude, complétude productive et totalisation | Dans la grammaire positive de Share, toute représentation exacte satisfaisant `formExact` [préserve la factorisation de la totalisation par la correspondance antérieure](CompletenessTotalization/FoundationalPriority.lean#L466-L478). |
+| Incomplétude en arithmétique de Heyting | Pour une même phrase G, Share construit un témoin de vérité dans le modèle standard et [exclut toute preuve interne de G ou de sa négation](ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/Undecidability.lean). |
+| Théorie du latent | Les présentations compatibles des classes de futurs et des admissions, avec transport exact des témoins, fournissent une [mémoire contractuelle exacte et minimale](ConstitutiveCircularity/Latent/BehavioralMinimality.lean). |
+| Alignement exact | Un [raffinement exact](ConstitutiveCircularity/Latent/ContractAlignment.lean) préserve les observations et les témoins d’autorisation. L’[exemple fini](ConstitutiveCircularity/Examples/Latent/FiniteAlignment.lean) certifie toutes les paires état latent–action atteignables. |
+
+**Le cas de Gödel.** Les deux branches lisent respectivement le type des
+témoins de vérité et celui des preuves internes de G. Les deux exécutions
+autorisées de `close` produisent les mêmes événements et convergent en
+mémoire réduite.
+Le [contrat de clôture](ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/OperationalClosure.lean#L22-L61)
+impose pourtant de distinguer leurs terminaux. Les identifier convertirait un
+témoin de vérité en preuve interne de G.
+
+Après ajout de G comme axiome, la [théorie étendue](docs/exactitude-completude-totalisation.fr.md#progression-des-théories)
+prouve G et produit une nouvelle phrase indémontrable à ce stade. Pour le
+contrat qui observe la phrase produite et la lecture terminale à chaque
+stade, [aucune mémoire finie ne réalise exactement toute la progression](ConstitutiveCircularity/Instances/Godel/HeytingArithmetic/GodelTheoryProgressionTransversal.lean#L670-L714).
+
+## Documentation scientifique
+
+| Sujet | Français | English |
+| --- | --- | --- |
+| Fondation constitutive | [Lire](fondation.md) | [Read](foundation.md) |
+| Gödel, exactitude et totalisation | [Lire](docs/exactitude-completude-totalisation.fr.md) | [Read](docs/exactness-completeness-totalization.en.md) |
+| Théorie constitutive du latent | [Lire](docs/latent/theorie-constitutive-du-latent-autonome.fr.md) · [PDF](docs/latent/theorie-constitutive-du-latent-auditee.pdf) | [Read](docs/latent/constitutive-latent-theory-standalone.en.md) · [PDF](docs/latent/constitutive-latent-theory-audited.en.pdf) |
+| Alignement constitutif exact | [Lire](docs/latent/alignement-constitutif-exact.fr.md) · [PDF](docs/latent/alignement-constitutif-exact.fr.pdf) | [Read](docs/latent/exact-constitutive-alignment.en.md) · [PDF](docs/latent/exact-constitutive-alignment.en.pdf) |
+
+## Vérification formelle
+
+Prérequis — Git, Python 3 et [Lean avec Elan](https://lean-lang.org/install/).
+Le dépôt fixe la [version de Lean](lean-toolchain) et la [révision de Foundation](lakefile.toml).
 
 ```bash
-lake update
+git clone https://github.com/JohnDoe-collab-stack/share.git
+cd share
 python3 -B scripts/check-public-scope.py
 python3 -B scripts/check-constructive-source.py --self-test
 python3 -B scripts/check-constructive-source.py
@@ -113,19 +114,27 @@ python3 -B scripts/stratification_check.py
 lake -K 'moreLeanArgs=["-M=8192"]' build
 ```
 
-Le raccord classique est la seule frontière autorisant localement
-`Classical.choice`, `propext`, `Quot.sound` et les sélections `noncomputable`
-inventoriées. Aucun module autonome du noyau ou de l’instance Gödel ne peut
-l’importer.
+La [vérification continue](.github/workflows/lean.yml) contrôle aussi les
+dépendances axiomatiques et les échecs attendus.
 
-## Provenance
+## Organisation du dépôt
 
-Le corpus public initial et l’extension latente conservent la provenance
-octet par octet de leurs révisions de développement signées respectives. Les
-révisions exactes, les changements d’intégration propres à l’export, l’origine
-des documents et les exclusions de publication sont consignés dans
-[PROVENANCE.md](PROVENANCE.md).
+| Chemin | Contenu |
+| --- | --- |
+| [ConstitutiveCircularity](ConstitutiveCircularity/) | [Noyau](ConstitutiveCircularity/Foundation/), couche générique, [latent](ConstitutiveCircularity/Latent/) et [instance de Gödel](ConstitutiveCircularity/Instances/Godel/) |
+| [CompletenessTotalization](CompletenessTotalization/) | Grammaire de formation et priorité de la correspondance |
+| [FirstOrderCompleteness](FirstOrderCompleteness/) | Langage et calcul autonomes du premier ordre |
+| [Adaptateur classique](case-studies/classical-first-order-completeness/adapter/) | Raccord isolé à Foundation |
+| [Tests/Godel](Tests/Godel/) | Tests de régression de l’instance |
 
-La provenance de génération est décrite dans [AI_AUTHORSHIP.md](AI_AUTHORSHIP.md).
-Le dépôt ne contient actuellement aucune licence d’utilisation ; sa mise en
-ligne publique ne constitue pas, à elle seule, une concession de licence.
+## Provenance et licence
+
+L’ordre des imports suit l’ordre constitutif. Le noyau autonome et
+l’instance de Gödel n’importent pas l’adaptateur classique. Lui seul
+autorise les usages inventoriés de `Classical.choice`, `propext`, `Quot.sound`
+et `noncomputable`.
+
+[Provenance des sources](PROVENANCE.md) · [Rédaction par IA](AI_AUTHORSHIP.md) · [Citer le projet](CITATION.cff)
+
+Le dépôt ne fournit actuellement aucune licence. Sa publication ne vaut
+pas, à elle seule, concession de licence.
